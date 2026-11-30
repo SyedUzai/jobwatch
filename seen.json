@@ -785,6 +785,7 @@
    "https://jobs.apple.com/en-us/details/200695274-0836/software-engineer-data-quality-tools-automation-aiml-data-operations?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200695278-3956/senior-perception-architect?team=MLAI",
    "https://jobs.apple.com/en-us/details/200695344-0836/cellular-field-design-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200695436-0865/senior-electrical-technician?team=CORSV",
    "https://jobs.apple.com/en-us/details/200695436-0865/senior-technician-israel?team=CORSV",
    "https://jobs.apple.com/en-us/details/200695580-2494/embedded-os-software-engineer-separation-kernel-core-os?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200695623-0157/gpu-silicon-triage-engineer?team=HRDWR",
@@ -883,7 +884,9 @@
    "https://jobs.apple.com/en-us/details/200696918-3631/environment-health-and-safety-ehs-lead-apple-retail-korea?team=CORSV",
    "https://jobs.apple.com/en-us/details/200696942-6482/technical-product-marketing-specialist-japan?team=MKTG",
    "https://jobs.apple.com/en-us/details/200696958-0865/junior-design-verification-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200696958-1451/junior-design-verification-engineer?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200696958-1451/junior-design-verification-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200697012-0865/cad-physical-design?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200697012-1451/cad-physical-design?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -1594,6 +1597,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/122993602241405638-senior-product-manager-ai-models-and-agentic-platform-google-distributed-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/123094508203057862-embedded-software-engineer-quantum-control-quantum-ai",
    "https://www.google.com/about/careers/applications/jobs/results/123205146560602822-data-cloud-sales-specialist-manager-iii-power-and-energy-google-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/123567962849190598-silicon-test-engineering-manager-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/123778327126123206-software-engineer-ii-ai-security",
    "https://www.google.com/about/careers/applications/jobs/results/124040766807777990-asic-design-engineer-cloud-tpu",
    "https://www.google.com/about/careers/applications/jobs/results/124063727702942406-product-deployment-engineer-measurement-gtech-ads-northern-europe",
@@ -1785,6 +1789,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/81888102338962118-senior-forward-deployed-engineer-genai-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/82281023127069382-data-center-facilities-technician-controls",
    "https://www.google.com/about/careers/applications/jobs/results/82474897950810822-silicon-high-volume-ramp-manufacturing-operations-lead",
+   "https://www.google.com/about/careers/applications/jobs/results/82681386019758790-senior-dft-designmicro-architect-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/82861178719478470-senior-fpga-engineer-neutral-atoms-control-quantum-ai",
    "https://www.google.com/about/careers/applications/jobs/results/82908435170894534-data-center-facilities-technician-mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/82927011978191558-it-infrastructure-engineer-ii-technicien-systmes-et-rseaux",
@@ -3358,6 +3363,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557103515",
    "https://apply.careers.microsoft.com/careers/job/1970393557103755",
    "https://apply.careers.microsoft.com/careers/job/1970393557104426",
+   "https://apply.careers.microsoft.com/careers/job/1970393557106155",
    "https://apply.careers.microsoft.com/careers/job/1970393557106187",
    "https://apply.careers.microsoft.com/careers/job/1970393557106849"
   ],
@@ -7793,6 +7799,7 @@
    "https://jobs.apple.com/en-us/details/200695201-3760/ml-data-operations-engineer?team=HRDWR": "ML Data Operations Engineer",
    "https://jobs.apple.com/en-us/details/200695238-0157/senior-engineering-manager-people-engineering-g-a-solutions-engineering?team=SFTWR": "Senior Engineering Manager, People Engineering - G&A Solutions Engineering",
    "https://jobs.apple.com/en-us/details/200695344-0836/cellular-field-design-engineer?team=HRDWR": "Cellular Field Design Engineer",
+   "https://jobs.apple.com/en-us/details/200695436-0865/senior-electrical-technician?team=CORSV": "Senior Electrical Technician",
    "https://jobs.apple.com/en-us/details/200695436-0865/senior-technician-israel?team=CORSV": "Senior Technician- Israel",
    "https://jobs.apple.com/en-us/details/200695580-2494/embedded-os-software-engineer-separation-kernel-core-os?team=SFTWR": "Embedded OS Software Engineer, Separation Kernel, Core OS",
    "https://jobs.apple.com/en-us/details/200695716-3760/signal-integrity-engineer?team=HRDWR": "Signal Integrity Engineer",
@@ -7879,7 +7886,9 @@
    "https://jobs.apple.com/en-us/details/200696918-3631/environment-health-and-safety-ehs-lead-apple-retail-korea?team=CORSV": "Environment, Health and Safety (EHS) Lead, Apple Retail - Korea",
    "https://jobs.apple.com/en-us/details/200696942-6482/technical-product-marketing-specialist-japan?team=MKTG": "Technical Product Marketing Specialist - Japan",
    "https://jobs.apple.com/en-us/details/200696958-0865/junior-design-verification-engineer?team=HRDWR": "Junior Design Verification Engineer",
-   "https://jobs.apple.com/en-us/details/200696958-1451/junior-design-verification-engineer?team=HRDWR": "Junior Design Verification Engineer"
+   "https://jobs.apple.com/en-us/details/200696958-1451/junior-design-verification-engineer?team=HRDWR": "Junior Design Verification Engineer",
+   "https://jobs.apple.com/en-us/details/200697012-0865/cad-physical-design?team=HRDWR": "CAD -Physical Design",
+   "https://jobs.apple.com/en-us/details/200697012-1451/cad-physical-design?team=HRDWR": "CAD -Physical Design"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -8535,6 +8544,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/122853689386771142-staff-software-engineer-learning-frontiers": "Staff Software Engineer, Learning Frontiers",
    "https://www.google.com/about/careers/applications/jobs/results/122993602241405638-senior-product-manager-ai-models-and-agentic-platform-google-distributed-cloud": "Senior Product Manager, AI Models and Agentic Platform, Google Distributed Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/123094508203057862-embedded-software-engineer-quantum-control-quantum-ai": "Embedded Software Engineer, Quantum Control, Quantum AI",
+   "https://www.google.com/about/careers/applications/jobs/results/123567962849190598-silicon-test-engineering-manager-google-cloud": "Silicon Test Engineering Manager, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/123778327126123206-software-engineer-ii-ai-security": "Software Engineer II, AI Security",
    "https://www.google.com/about/careers/applications/jobs/results/124040766807777990-asic-design-engineer-cloud-tpu": "ASIC Design Engineer, Cloud TPU",
    "https://www.google.com/about/careers/applications/jobs/results/124063727702942406-product-deployment-engineer-measurement-gtech-ads-northern-europe": "Product Deployment Engineer, Measurement, gTech Ads, Northern Europe -",
@@ -8683,6 +8693,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/81888102338962118-senior-forward-deployed-engineer-genai-google-cloud": "Senior Forward Deployed Engineer, GenAI, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/82281023127069382-data-center-facilities-technician-controls": "Data Center Facilities Technician, Controls",
    "https://www.google.com/about/careers/applications/jobs/results/82474897950810822-silicon-high-volume-ramp-manufacturing-operations-lead": "Silicon High Volume Ramp Manufacturing Operations Lead",
+   "https://www.google.com/about/careers/applications/jobs/results/82681386019758790-senior-dft-designmicro-architect-engineer-google-cloud": "Senior DFT Design/Micro Architect Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/82861178719478470-senior-fpga-engineer-neutral-atoms-control-quantum-ai": "Senior FPGA Engineer, Neutral Atoms Control, Quantum AI",
    "https://www.google.com/about/careers/applications/jobs/results/82908435170894534-data-center-facilities-technician-mechanical": "Data Center Facilities Technician, Mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/82927011978191558-it-infrastructure-engineer-ii-technicien-systmes-et-rseaux": "IT Infrastructure Engineer II (Technicien Syst\u00e8mes et R\u00e9seaux)",
@@ -10086,6 +10097,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557103515": "Digital Cloud & AI Solution Engineer - Azure Platform",
    "https://apply.careers.microsoft.com/careers/job/1970393557103755": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557104426": "Cloud Solution Architect - Cloud & AI App",
+   "https://apply.careers.microsoft.com/careers/job/1970393557106155": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557106187": "Security Sales Specialist",
    "https://apply.careers.microsoft.com/careers/job/1970393557106849": "Solution Engineer - Cloud & AI Infrastructure"
   },
