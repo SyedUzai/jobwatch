@@ -974,6 +974,7 @@
    "https://jobs.apple.com/en-us/details/200696630-3957/account-manager-apple-news-ad-sales-uk-au?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200696645-1466/sales-business-development-manager-affordability-indonesia?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200696660-2248/sales-business-development-manager-affordability-eligibility-philippines?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200696670-2605/business-affairs-app-clearance-manager?team=MKTG",
    "https://jobs.apple.com/en-us/details/200696706-6526/apple-channel-store-advisor-utrecht-part-time?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200696709-2114/client-partner-real-money-gaming-vertical-apple-ads?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200696721-3715/strategic-engineering-program-manager-epm?team=HRDWR",
@@ -1016,7 +1017,8 @@
    "https://jobs.apple.com/en-us/details/200697159-3749/soc-physical-design-engineer-pnr?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697173-0157/cpu-clock-implementation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697176-0157/cpu-clock-implementation-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200697187-3278/frontend-engineer-g-a-solutions-engineering?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200697187-3278/frontend-engineer-g-a-solutions-engineering?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200697191-0836/simulation-synthetic-data-engineer-special-projects?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -2386,6 +2388,7 @@
    "/job/US-New-Mexico-Albuquerque/WPM-Integration--Process-Integration-Defect-Development-Engineer_JR0289442",
    "/job/US-New-Mexico-Albuquerque/WPM-Integration-Engineer_JR0286802-1",
    "/job/US-New-Mexico-Albuquerque/WPM-NM-C4-Electroplating-Module-Engineer_JR0288660",
+   "/job/US-New-Mexico-Albuquerque/WPM-NM-Singulation-Module-Equipment-Contract-Technician_JR0289446",
    "/job/US-New-Mexico-Albuquerque/XMLNAME-2026-Fall-Recruiting-New-Mexico-Graduate-Intern_JR0286496",
    "/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136",
    "/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139",
@@ -8575,6 +8578,7 @@
    "https://jobs.apple.com/en-us/details/200696630-3957/account-manager-apple-news-ad-sales-uk-au?team=SLDEV": "Account Manager, Apple News Ad Sales, UK & AU",
    "https://jobs.apple.com/en-us/details/200696645-1466/sales-business-development-manager-affordability-indonesia?team=SLDEV": "Sales - Business Development Manager, Affordability (Indonesia)",
    "https://jobs.apple.com/en-us/details/200696660-2248/sales-business-development-manager-affordability-eligibility-philippines?team=SLDEV": "Sales - Business Development Manager, Affordability & Eligibility (Philippines)",
+   "https://jobs.apple.com/en-us/details/200696670-2605/business-affairs-app-clearance-manager?team=MKTG": "Business Affairs App Clearance Manager",
    "https://jobs.apple.com/en-us/details/200696706-6526/apple-channel-store-advisor-utrecht-part-time?team=SLDEV": "Apple Channel Store Advisor, Utrecht (Part-time)",
    "https://jobs.apple.com/en-us/details/200696709-2114/client-partner-real-money-gaming-vertical-apple-ads?team=SLDEV": "Client Partner - Real Money Gaming Vertical (Apple Ads)",
    "https://jobs.apple.com/en-us/details/200696721-3715/strategic-engineering-program-manager-epm?team=HRDWR": "Strategic Engineering Program Manager (EPM)",
@@ -8617,7 +8621,8 @@
    "https://jobs.apple.com/en-us/details/200697159-3749/soc-physical-design-engineer-pnr?team=HRDWR": "SoC Physical Design Engineer, PnR",
    "https://jobs.apple.com/en-us/details/200697173-0157/cpu-clock-implementation-engineer?team=HRDWR": "CPU Clock Implementation Engineer",
    "https://jobs.apple.com/en-us/details/200697176-0157/cpu-clock-implementation-engineer?team=HRDWR": "CPU Clock Implementation Engineer",
-   "https://jobs.apple.com/en-us/details/200697187-3278/frontend-engineer-g-a-solutions-engineering?team=SFTWR": "Frontend Engineer - G&A Solutions Engineering"
+   "https://jobs.apple.com/en-us/details/200697187-3278/frontend-engineer-g-a-solutions-engineering?team=SFTWR": "Frontend Engineer - G&A Solutions Engineering",
+   "https://jobs.apple.com/en-us/details/200697191-0836/simulation-synthetic-data-engineer-special-projects?team=SFTWR": "Simulation Synthetic Data Engineer - Special Projects"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -9837,6 +9842,7 @@
    "/job/US-New-Mexico-Albuquerque/WPM-Integration--Process-Integration-Defect-Development-Engineer_JR0289442": "WPM Integration: Process Integration Defect Development Engineer",
    "/job/US-New-Mexico-Albuquerque/WPM-Integration-Engineer_JR0286802-1": "WPM Integration Engineer",
    "/job/US-New-Mexico-Albuquerque/WPM-NM-C4-Electroplating-Module-Engineer_JR0288660": "WPM NM C4 Electroplating Module Engineer",
+   "/job/US-New-Mexico-Albuquerque/WPM-NM-Singulation-Module-Equipment-Contract-Technician_JR0289446": "WPM-NM Singulation Module Equipment Contract Technician",
    "/job/US-New-Mexico-Albuquerque/XMLNAME-2026-Fall-Recruiting-New-Mexico-Graduate-Intern_JR0286496": "2026 Fall Recruiting New Mexico Graduate Intern",
    "/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136": "AI Data Science / Software Engineering PhD Intern New 2027",
    "/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288139": "AI Data Science / Software Engineering PhD Intern New 2027",
