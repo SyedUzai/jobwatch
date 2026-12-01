@@ -5776,6 +5776,7 @@
    "https://careers.qualcomm.com/careers/job/446718942593",
    "https://careers.qualcomm.com/careers/job/446719060554",
    "https://careers.qualcomm.com/careers/job/446719083049",
+   "https://careers.qualcomm.com/careers/job/446719107425",
    "https://careers.qualcomm.com/careers/job/446719107884",
    "https://careers.qualcomm.com/careers/job/446719116875",
    "https://careers.qualcomm.com/careers/job/446719120659",
@@ -5786,6 +5787,7 @@
    "https://careers.qualcomm.com/careers/job/446719193315",
    "https://careers.qualcomm.com/careers/job/446719283054",
    "https://careers.qualcomm.com/careers/job/446719364252",
+   "https://careers.qualcomm.com/careers/job/446719364433",
    "https://careers.qualcomm.com/careers/job/446719374093",
    "https://careers.qualcomm.com/careers/job/446719388254",
    "https://careers.qualcomm.com/careers/job/446719389233",
@@ -5946,6 +5948,7 @@
    "https://careers.qualcomm.com/careers/job/446720845275",
    "https://careers.qualcomm.com/careers/job/446720845276",
    "https://careers.qualcomm.com/careers/job/446720845422",
+   "https://careers.qualcomm.com/careers/job/446720858537",
    "https://careers.qualcomm.com/careers/job/446720858824",
    "https://careers.qualcomm.com/careers/job/446720863657",
    "https://careers.qualcomm.com/careers/job/446720864847",
@@ -6366,7 +6369,8 @@
    "https://careers.qualcomm.com/careers/job/446722431289",
    "https://careers.qualcomm.com/careers/job/446722433802",
    "https://careers.qualcomm.com/careers/job/446722434953",
-   "https://careers.qualcomm.com/careers/job/446722436087"
+   "https://careers.qualcomm.com/careers/job/446722436087",
+   "https://careers.qualcomm.com/careers/job/446722436517"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -13040,6 +13044,7 @@
    "https://careers.qualcomm.com/careers/job/446718942593": "Senior Engineer - Linux Kernel Development",
    "https://careers.qualcomm.com/careers/job/446719060554": "Video Codec Design Engineer, up to Staff",
    "https://careers.qualcomm.com/careers/job/446719083049": "Marketing Communications Specialist - Qualcomm - Hammersmith, London - Contract role",
+   "https://careers.qualcomm.com/careers/job/446719107425": "Firmware Engineer, Principal",
    "https://careers.qualcomm.com/careers/job/446719107884": "Machine Learning Researcher",
    "https://careers.qualcomm.com/careers/job/446719116875": "Agentic AI Developer, Senior - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446719120659": "NoC Interconnect Design Engineer and Architect",
@@ -13049,6 +13054,7 @@
    "https://careers.qualcomm.com/careers/job/446719176816": "Software Engineer - Qualcomm - Cambridge, UK",
    "https://careers.qualcomm.com/careers/job/446719193315": "Sr. Staff CPU Software Test Engineer",
    "https://careers.qualcomm.com/careers/job/446719283054": "Software Engineer, Senior \u2013 Virtual Platforms",
+   "https://careers.qualcomm.com/careers/job/446719364433": "Camera Firmware Engineer",
    "https://careers.qualcomm.com/careers/job/446719374093": "Data Center Supplier Quality Engineer, Staff to Snr Staff",
    "https://careers.qualcomm.com/careers/job/446719388254": "DFT Engineer, Principal",
    "https://careers.qualcomm.com/careers/job/446719389233": "Modem Architecture and Modeling Engineer \u2013 Qualcomm, Hod HaSharon",
@@ -13194,6 +13200,7 @@
    "https://careers.qualcomm.com/careers/job/446720845273": "SoC Physical Design Engineer (Senior to Principal)",
    "https://careers.qualcomm.com/careers/job/446720845275": "Physical Design Engineer, Senior Lead",
    "https://careers.qualcomm.com/careers/job/446720845276": "Physical Design Engineer, Senior Lead",
+   "https://careers.qualcomm.com/careers/job/446720858537": "Camera Firmware Engineer",
    "https://careers.qualcomm.com/careers/job/446720858824": "Engineer, Senior- AI,embedded, C++ with ML",
    "https://careers.qualcomm.com/careers/job/446720863657": "RTL Design (SOC) Engineer-Principal/Manager",
    "https://careers.qualcomm.com/careers/job/446720864847": "Staff Engineer ( Platform FW integration)",
@@ -13260,6 +13267,7 @@
    "https://careers.qualcomm.com/careers/job/446721116783": "Camera ISP System Architecture Engineer, up to Staff",
    "https://careers.qualcomm.com/careers/job/446721118847": "WLAN Linux Networking Engineer Staff (Software)",
    "https://careers.qualcomm.com/careers/job/446721118880": "WLAN Linux Networking Engineer Senior Staff (Software)",
+   "https://careers.qualcomm.com/careers/job/446721125876": "Firmware Engineer, Edge AI Silicon Validation (Embedded C)",
    "https://careers.qualcomm.com/careers/job/446721129043": "Display Software Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446721129959": "SOC Design Engineer",
    "https://careers.qualcomm.com/careers/job/446721130481": "Senior Director, Project Engineering - Taiwan",
@@ -13572,7 +13580,8 @@
    "https://careers.qualcomm.com/careers/job/446722431289": "Functional Safety Engineering Lead (FuSA) - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446722433802": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
    "https://careers.qualcomm.com/careers/job/446722434953": "Machine Learning / Computer Vision Engineer",
-   "https://careers.qualcomm.com/careers/job/446722436087": "ASIC Verification Engineer/Sr"
+   "https://careers.qualcomm.com/careers/job/446722436087": "ASIC Verification Engineer/Sr",
+   "https://careers.qualcomm.com/careers/job/446722436517": "Physical Design Engineer, Sr Staff"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
