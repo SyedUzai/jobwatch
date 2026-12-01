@@ -249,6 +249,7 @@
    "https://careers-amd.icims.com/jobs/99954/login",
    "https://careers.amd.com/careers-home/jobs/100021?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/100152?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/100186?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/100318?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/100350?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/100416?lang=en-us",
@@ -408,6 +409,7 @@
    "https://careers.amd.com/careers-home/jobs/99756?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/99954?lang=en-us",
    "https://global-external-amd.icims.com/jobs/100152/login",
+   "https://global-external-amd.icims.com/jobs/100186/login",
    "https://global-external-amd.icims.com/jobs/100416/login",
    "https://global-external-amd.icims.com/jobs/100450/login",
    "https://global-external-amd.icims.com/jobs/100680/login",
@@ -1007,7 +1009,8 @@
    "https://jobs.apple.com/en-us/details/200697138-0670/business-development-associate?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697159-3749/soc-physical-design-engineer-pnr?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697173-0157/cpu-clock-implementation-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200697176-0157/cpu-clock-implementation-engineer?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200697176-0157/cpu-clock-implementation-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200697187-3278/frontend-engineer-g-a-solutions-engineering?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -4444,6 +4447,7 @@
    "893398396758",
    "893398396886",
    "893398397089",
+   "893398397345",
    "893398399214",
    "893398399470",
    "893398399501",
@@ -7858,6 +7862,7 @@
    "https://careers-amd.icims.com/jobs/99954/login": "ESD Technical Lead and Engineering Manager",
    "https://careers.amd.com/careers-home/jobs/100021?lang=en-us": "AI Performance and Debug Engineer",
    "https://careers.amd.com/careers-home/jobs/100152?lang=en-us": "Production Control Engineer",
+   "https://careers.amd.com/careers-home/jobs/100186?lang=en-us": "MIPI & UFS Electrical Validation Lead",
    "https://careers.amd.com/careers-home/jobs/100318?lang=en-us": "Enterprise Diagnostics SoC Lead",
    "https://careers.amd.com/careers-home/jobs/100350?lang=en-us": "Embedded Systems Architect \u2013 Aerospace & Defense",
    "https://careers.amd.com/careers-home/jobs/100416?lang=en-us": "Senior Firmware Engineer",
@@ -8009,6 +8014,7 @@
    "https://careers.amd.com/careers-home/jobs/99723?lang=en-us": "Staff Technical Program Manager, Signal Integrity (Hardware Development)",
    "https://careers.amd.com/careers-home/jobs/99954?lang=en-us": "ESD Technical Lead and Engineering Manager",
    "https://global-external-amd.icims.com/jobs/100152/login": "Production Control Engineer",
+   "https://global-external-amd.icims.com/jobs/100186/login": "MIPI & UFS Electrical Validation Lead",
    "https://global-external-amd.icims.com/jobs/100416/login": "Senior Firmware Engineer",
    "https://global-external-amd.icims.com/jobs/100450/login": "Soc Physical design Engineer",
    "https://global-external-amd.icims.com/jobs/100680/login": "Electrical Validation\u00a0Engineer - HSIO & Memory",
@@ -8583,7 +8589,8 @@
    "https://jobs.apple.com/en-us/details/200697138-0670/business-development-associate?team=SLDEV": "Business Development Associate",
    "https://jobs.apple.com/en-us/details/200697159-3749/soc-physical-design-engineer-pnr?team=HRDWR": "SoC Physical Design Engineer, PnR",
    "https://jobs.apple.com/en-us/details/200697173-0157/cpu-clock-implementation-engineer?team=HRDWR": "CPU Clock Implementation Engineer",
-   "https://jobs.apple.com/en-us/details/200697176-0157/cpu-clock-implementation-engineer?team=HRDWR": "CPU Clock Implementation Engineer"
+   "https://jobs.apple.com/en-us/details/200697176-0157/cpu-clock-implementation-engineer?team=HRDWR": "CPU Clock Implementation Engineer",
+   "https://jobs.apple.com/en-us/details/200697187-3278/frontend-engineer-g-a-solutions-engineering?team=SFTWR": "Frontend Engineer - G&A Solutions Engineering"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -11756,6 +11763,7 @@
    "893398396455": "Senior Technical Program Manager, OEM Enablement",
    "893398396758": "Senior Software Engineer \u2014 Active Safety for Autonomous Vehicles",
    "893398397089": "Technical Lead - ADAS Test Bench",
+   "893398397345": "Senior Software Engineer - DGX Cloud",
    "893398399214": "Senior Applied Research Scientist \u2013 GPU Native Numerical Algorithms",
    "893398399470": "Senior Network Solution Architect \u2013 AI Fabrics",
    "893398399501": "Senior Solutions Architect, AI Infrastructure",
@@ -11937,7 +11945,7 @@
    "893398935952": "Senior Perception Engineer, Obstacle Foundation Models - Autonomous Vehicles",
    "893398935953": "Principal Validation Analyst - Autonomous Vehicles",
    "893398937129": "Senior System Software Architect - Automotive Applications",
-   "893398937132": "Senior Software Developer - Autonomous Vehicles",
+   "893398937132": "Senior Software Engineer - Autonomous Vehicles",
    "893398937257": "Senior System Software Engineer",
    "893398937423": "Principal Graphics Hardware Architect",
    "893398937634": "Physical AI Product Manager",
