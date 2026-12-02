@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5104,6 +5104,7 @@
    "893399054577",
    "893399054580",
    "893399054601",
+   "893399054603",
    "893399054609",
    "893399054613",
    "https://jobs.nvidia.com/careers/job/893391504263",
@@ -9454,7 +9455,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/SOC-DV-Engineer_R027844": "SOC DV Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
    "/job/IND-Pune-EON-Kharadi-Infrastructure/DFT-Staff-Engineer_R027633-7": "DFT Staff Engineer",
@@ -13000,6 +13001,7 @@
    "893399054577": "Senior Silicon Failure Analysis Engineer",
    "893399054580": "Product Quality Engineer",
    "893399054601": "Verification and Validation Engineer - New College Grad 2026",
+   "893399054603": "Senior System Software Engineer",
    "893399054609": "Electrical Failure Analysis Engineer",
    "893399054613": "Senior Product Development Engineer",
    "https://jobs.nvidia.com/careers/job/893391504263": "Power Architecture Engineer",
