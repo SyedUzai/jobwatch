@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1173,7 +1173,8 @@
    "https://jobs.apple.com/en-us/details/200697404-3337/ios-software-engineer-video-applications?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697404-3543/ios-software-engineer-video-applications?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697408-0836/product-manager-retail-technology-applecare?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200697408-0836/senior-product-manager-retail-technology-applecare?team=SLDEV"
+   "https://jobs.apple.com/en-us/details/200697408-0836/senior-product-manager-retail-technology-applecare?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200697459-0836/data-scientist-software-engineering?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -2048,6 +2049,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/125438658403541702-senior-software-engineer-bigquery-agentic-ai",
    "https://www.google.com/about/careers/applications/jobs/results/125739137536795334-privacy-engineer-iii-global-business-strategy-and-operations",
    "https://www.google.com/about/careers/applications/jobs/results/126013410927092422-federal-security-sales-specialist-public-sector",
+   "https://www.google.com/about/careers/applications/jobs/results/126039544729346758-software-engineer-manager-ii-full-stack-artifact-registry",
    "https://www.google.com/about/careers/applications/jobs/results/126457965812032198-soc-quality-and-reliability-test-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/126689885456081606-ads-solutions-engineer-gtech-ase-apps-english-mandarin",
    "https://www.google.com/about/careers/applications/jobs/results/126788454955524806-senior-web-solutions-engineer-fullstack-tampi-partnership-systems-youtube",
@@ -3321,6 +3323,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556960545",
    "https://apply.careers.microsoft.com/careers/job/1970393556961611",
    "https://apply.careers.microsoft.com/careers/job/1970393556961689",
+   "https://apply.careers.microsoft.com/careers/job/1970393556961967",
    "https://apply.careers.microsoft.com/careers/job/1970393556962081",
    "https://apply.careers.microsoft.com/careers/job/1970393556962130",
    "https://apply.careers.microsoft.com/careers/job/1970393556962135",
@@ -3541,6 +3544,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557025691",
    "https://apply.careers.microsoft.com/careers/job/1970393557025713",
    "https://apply.careers.microsoft.com/careers/job/1970393557025997",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026008",
    "https://apply.careers.microsoft.com/careers/job/1970393557026326",
    "https://apply.careers.microsoft.com/careers/job/1970393557026335",
    "https://apply.careers.microsoft.com/careers/job/1970393557026655",
@@ -3548,6 +3552,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557026762",
    "https://apply.careers.microsoft.com/careers/job/1970393557026781",
    "https://apply.careers.microsoft.com/careers/job/1970393557026798",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026853",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026872",
    "https://apply.careers.microsoft.com/careers/job/1970393557026899",
    "https://apply.careers.microsoft.com/careers/job/1970393557026909",
    "https://apply.careers.microsoft.com/careers/job/1970393557027102",
@@ -4181,6 +4187,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075628",
    "https://apply.careers.microsoft.com/careers/job/1970393557075630",
    "https://apply.careers.microsoft.com/careers/job/1970393557075631",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075648",
    "https://apply.careers.microsoft.com/careers/job/1970393557075663",
    "https://apply.careers.microsoft.com/careers/job/1970393557075669",
    "https://apply.careers.microsoft.com/careers/job/1970393557075670",
@@ -4336,6 +4343,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557109917",
    "https://apply.careers.microsoft.com/careers/job/1970393557112246",
    "https://apply.careers.microsoft.com/careers/job/1970393557112745",
+   "https://apply.careers.microsoft.com/careers/job/1970393557113257",
    "https://apply.careers.microsoft.com/careers/job/1970393557113289",
    "https://apply.careers.microsoft.com/careers/job/1970393557113294"
   ],
@@ -6261,6 +6269,7 @@
    "e96c039a-0ecb-4aad-8e45-caa11524644c",
    "e99105f1-0a15-4f25-9538-60312568f835",
    "e9bea775-7eb6-438a-ab96-27d5f941e69d",
+   "e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
    "e9d435e1-1b9e-4715-84ce-75f372e5559c",
    "ea738090-a7e0-41bd-b619-afeff9fd18e0",
    "eacbd123-83fb-42c6-a5d5-e914b8e135b8",
@@ -7289,6 +7298,7 @@
    "https://careers.rivian.com/careers-home/jobs/37545?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/37548?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/37575?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/37582?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/37603?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/37637?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/37688?lang=en-us&previousLocale=en-US",
@@ -7312,6 +7322,8 @@
    "https://careers.rivian.com/careers-home/jobs/39055?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/39056?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/39188?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/39220?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/39254?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -7414,6 +7426,7 @@
    "https://us-careers-rivian.icims.com/jobs/37545/login",
    "https://us-careers-rivian.icims.com/jobs/37548/login",
    "https://us-careers-rivian.icims.com/jobs/37575/login",
+   "https://us-careers-rivian.icims.com/jobs/37582/login",
    "https://us-careers-rivian.icims.com/jobs/37637/login",
    "https://us-careers-rivian.icims.com/jobs/37688/login",
    "https://us-careers-rivian.icims.com/jobs/37703/login",
@@ -7434,7 +7447,9 @@
    "https://us-careers-rivian.icims.com/jobs/38924/login",
    "https://us-careers-rivian.icims.com/jobs/39055/login",
    "https://us-careers-rivian.icims.com/jobs/39056/login",
-   "https://us-careers-rivian.icims.com/jobs/39188/login"
+   "https://us-careers-rivian.icims.com/jobs/39188/login",
+   "https://us-careers-rivian.icims.com/jobs/39220/login",
+   "https://us-careers-rivian.icims.com/jobs/39254/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -9622,7 +9637,8 @@
    "https://jobs.apple.com/en-us/details/200697404-3337/ios-software-engineer-video-applications?team=SFTWR": "iOS Software Engineer - Video Applications",
    "https://jobs.apple.com/en-us/details/200697404-3543/ios-software-engineer-video-applications?team=SFTWR": "iOS Software Engineer - Video Applications",
    "https://jobs.apple.com/en-us/details/200697408-0836/product-manager-retail-technology-applecare?team=SLDEV": "Product Manager, Retail Technology, AppleCare",
-   "https://jobs.apple.com/en-us/details/200697408-0836/senior-product-manager-retail-technology-applecare?team=SLDEV": "Senior Product Manager, Retail Technology, AppleCare"
+   "https://jobs.apple.com/en-us/details/200697408-0836/senior-product-manager-retail-technology-applecare?team=SLDEV": "Senior Product Manager, Retail Technology, AppleCare",
+   "https://jobs.apple.com/en-us/details/200697459-0836/data-scientist-software-engineering?team=SFTWR": "Data Scientist - Software Engineering"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -10440,6 +10456,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/125438658403541702-senior-software-engineer-bigquery-agentic-ai": "Senior Software Engineer, BigQuery Agentic AI",
    "https://www.google.com/about/careers/applications/jobs/results/125739137536795334-privacy-engineer-iii-global-business-strategy-and-operations": "Privacy Engineer III, Global Business Strategy and Operations",
    "https://www.google.com/about/careers/applications/jobs/results/126013410927092422-federal-security-sales-specialist-public-sector": "Federal Security Sales Specialist, Public Sector",
+   "https://www.google.com/about/careers/applications/jobs/results/126039544729346758-software-engineer-manager-ii-full-stack-artifact-registry": "Software Engineer Manager II, Full Stack, Artifact Registry",
    "https://www.google.com/about/careers/applications/jobs/results/126457965812032198-soc-quality-and-reliability-test-engineer-google-cloud": "SOC Quality and Reliability Test Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/126689885456081606-ads-solutions-engineer-gtech-ase-apps-english-mandarin": "Ads Solutions Engineer, gTech ASE Apps (English, Mandarin)",
    "https://www.google.com/about/careers/applications/jobs/results/127023710715421382-staff-software-engineer-google-cloud-compute-infrastructure": "Staff Software Engineer, Google Cloud Compute Infrastructure",
@@ -11584,6 +11601,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556960545": "Senior Manager, Go to Market Management, Datacenter",
    "https://apply.careers.microsoft.com/careers/job/1970393556961611": "Senior HR Business Partner, AI Experiences",
    "https://apply.careers.microsoft.com/careers/job/1970393556961689": "Principal Software Engineer - AI Experiences, Copilot Engineering",
+   "https://apply.careers.microsoft.com/careers/job/1970393556961967": "Principal Software Engineer - Dynamics Customer Experience Applications team",
    "https://apply.careers.microsoft.com/careers/job/1970393556962081": "Cloud Solution Architecture - M365, Copilot",
    "https://apply.careers.microsoft.com/careers/job/1970393556962130": "Principal Data Scientist",
    "https://apply.careers.microsoft.com/careers/job/1970393556962135": "Technology Consultant MECM - CTJ - Poly",
@@ -11791,6 +11809,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557025691": "Principal Security Program Manager - Windows Servicing and Delivery",
    "https://apply.careers.microsoft.com/careers/job/1970393557025713": "Digital Solution Engineering",
    "https://apply.careers.microsoft.com/careers/job/1970393557025997": "Senior Printed Circuit Board\u00a0(PCB) Designer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026008": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557026326": "Principal Software Engineering Manager - Ads",
    "https://apply.careers.microsoft.com/careers/job/1970393557026335": "Sr Principal Architect : Ads Platform",
    "https://apply.careers.microsoft.com/careers/job/1970393557026655": "Senior Software Engineer, AI Infra Management and Ops",
@@ -11798,6 +11817,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557026762": "Senior Software Engineer, AI Infrastructure",
    "https://apply.careers.microsoft.com/careers/job/1970393557026781": "Cloud Solution Architecture Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557026798": "Cloud Solution Architect",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026853": "Senior Customer Solution Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026872": "Customer Solution Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557026899": "Senior Director, Data & AI Go-To-Market Lead - Fabric Platform",
    "https://apply.careers.microsoft.com/careers/job/1970393557026909": "Senior Software Engineer - Azure Core",
    "https://apply.careers.microsoft.com/careers/job/1970393557027143": "Sr. Technology Consultant-CTJ-Top Secret/SCI",
@@ -12389,6 +12410,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075628": "Principal Enterprise Cloud Solution Architect-CTJ-Poly",
    "https://apply.careers.microsoft.com/careers/job/1970393557075630": "Cloud Solution Architect Manager - CTJ - Top Secret",
    "https://apply.careers.microsoft.com/careers/job/1970393557075631": "Principal Cloud Solution Architect - CTJ Top Secret",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075648": "Principal Red Team Operations Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557075663": "Principal Program Manager - Workforce Strategy & Talent Readiness",
    "https://apply.careers.microsoft.com/careers/job/1970393557075669": "Data Center Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557075670": "Metro Director | Construction Contracts",
@@ -12539,6 +12561,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557109917": "Verification Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557112246": "Senior Data Scientist",
    "https://apply.careers.microsoft.com/careers/job/1970393557112745": "Principal Software Engineer - CoreAI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557113257": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557113289": "Research Intern - AI-Assisted Hardware Design and Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557113294": "Research Intern - Crypto Agility for Hardware Root of Trust"
   },
@@ -14449,6 +14472,7 @@
    "e96c039a-0ecb-4aad-8e45-caa11524644c": "Total Rewards Business Partner, APAC",
    "e99105f1-0a15-4f25-9538-60312568f835": "Software Engineer, Privacy Engineering (Lawful Access)",
    "e9bea775-7eb6-438a-ab96-27d5f941e69d": "Security Engineer, Agent Security",
+   "e9cf36bb-7663-4dd7-a3a4-f18628bb4703": "Software Engineer, Workload Validation",
    "e9d435e1-1b9e-4715-84ce-75f372e5559c": "Forward Deployed Engineer - UAE",
    "ea738090-a7e0-41bd-b619-afeff9fd18e0": "Account Director, Large Enterprise",
    "eacbd123-83fb-42c6-a5d5-e914b8e135b8": "Applied AI Engineer, Startups ",
@@ -15412,6 +15436,7 @@
    "https://careers.rivian.com/careers-home/jobs/37545?lang=en-us&previousLocale=en-US": "Lead, Production Design Engineer, Facilities -For Future Consideration",
    "https://careers.rivian.com/careers-home/jobs/37548?lang=en-us&previousLocale=en-US": "Sr. Mechanical Design Engineer",
    "https://careers.rivian.com/careers-home/jobs/37575?lang=en-us&previousLocale=en-US": "Sr. Diagnostic Engineer - Charging Systems",
+   "https://careers.rivian.com/careers-home/jobs/37582?lang=en-us&previousLocale=en-US": "Staff Autonomy Hardware Embedded Software Engineer",
    "https://careers.rivian.com/careers-home/jobs/37603?lang=en-us&previousLocale=en-US": "Financial Analyst (Maternity Cover, Fixed Term)",
    "https://careers.rivian.com/careers-home/jobs/37637?lang=en-us&previousLocale=en-US": "Sr. Manager, Manufacturing Engineering - Workplace Integration (General Assembly)",
    "https://careers.rivian.com/careers-home/jobs/37688?lang=en-us&previousLocale=en-US": "Early Career - AI Platform, Autonomy",
@@ -15435,6 +15460,8 @@
    "https://careers.rivian.com/careers-home/jobs/39055?lang=en-us&previousLocale=en-US": "Sr. Site Reliability Engineer, Platform SRE",
    "https://careers.rivian.com/careers-home/jobs/39056?lang=en-us&previousLocale=en-US": "Site Reliability Engineer, Platform SRE",
    "https://careers.rivian.com/careers-home/jobs/39188?lang=en-us&previousLocale=en-US": "Sr. Pack Materials Engineer",
+   "https://careers.rivian.com/careers-home/jobs/39220?lang=en-us&previousLocale=en-US": "Staff Specialist, Regional Parts Operations",
+   "https://careers.rivian.com/careers-home/jobs/39254?lang=en-us&previousLocale=en-US": "Senior Analyst, Product Finance",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -15527,6 +15554,7 @@
    "https://us-careers-rivian.icims.com/jobs/37545/login": "Lead, Production Design Engineer, Facilities -For Future Consideration",
    "https://us-careers-rivian.icims.com/jobs/37548/login": "Sr. Mechanical Design Engineer",
    "https://us-careers-rivian.icims.com/jobs/37575/login": "Sr. Diagnostic Engineer - Charging Systems",
+   "https://us-careers-rivian.icims.com/jobs/37582/login": "Staff Autonomy Hardware Embedded Software Engineer",
    "https://us-careers-rivian.icims.com/jobs/37637/login": "Sr. Manager, Manufacturing Engineering - Workplace Integration (General Assembly)",
    "https://us-careers-rivian.icims.com/jobs/37688/login": "Early Career - AI Platform, Autonomy",
    "https://us-careers-rivian.icims.com/jobs/37703/login": "Sr. Lead Counsel, Commercial Transactions and Supply Chain",
@@ -15547,7 +15575,9 @@
    "https://us-careers-rivian.icims.com/jobs/38924/login": "Sr. Field Service Technician, Night Shift - Seattle, WA",
    "https://us-careers-rivian.icims.com/jobs/39055/login": "Sr. Site Reliability Engineer, Platform SRE",
    "https://us-careers-rivian.icims.com/jobs/39056/login": "Site Reliability Engineer, Platform SRE",
-   "https://us-careers-rivian.icims.com/jobs/39188/login": "Sr. Pack Materials Engineer"
+   "https://us-careers-rivian.icims.com/jobs/39188/login": "Sr. Pack Materials Engineer",
+   "https://us-careers-rivian.icims.com/jobs/39220/login": "Staff Specialist, Regional Parts Operations",
+   "https://us-careers-rivian.icims.com/jobs/39254/login": "Senior Analyst, Product Finance"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
