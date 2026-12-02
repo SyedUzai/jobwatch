@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2194,6 +2194,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/78514089042551494-software-engineer-iii-infrastructure-google-cloud-compute",
    "https://www.google.com/about/careers/applications/jobs/results/78607292685001414-senior-software-engineer-infrastructure-ai-and-infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/78806085346960070-senior-design-verification-engineer-tpu-compute",
+   "https://www.google.com/about/careers/applications/jobs/results/78939112295277254-senior-serdes-characterization-engineer-platforms",
    "https://www.google.com/about/careers/applications/jobs/results/79120614391980742-senior-software-engineer-search-ads-in-ai-experiences",
    "https://www.google.com/about/careers/applications/jobs/results/79156374289687238-forward-deployed-engineer-iv-applied-ai-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind",
@@ -10382,6 +10383,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/78514089042551494-software-engineer-iii-infrastructure-google-cloud-compute": "Software Engineer III, Infrastructure, Google Cloud Compute",
    "https://www.google.com/about/careers/applications/jobs/results/78607292685001414-senior-software-engineer-infrastructure-ai-and-infrastructure": "Senior Software Engineer, Infrastructure, AI and Infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/78806085346960070-senior-design-verification-engineer-tpu-compute": "Senior Design Verification Engineer, TPU Compute",
+   "https://www.google.com/about/careers/applications/jobs/results/78939112295277254-senior-serdes-characterization-engineer-platforms": "Senior SerDes Characterization Engineer, Platforms",
    "https://www.google.com/about/careers/applications/jobs/results/79120614391980742-senior-software-engineer-search-ads-in-ai-experiences": "Senior Software Engineer, Search Ads in AI Experiences",
    "https://www.google.com/about/careers/applications/jobs/results/79156374289687238-forward-deployed-engineer-iv-applied-ai-google-cloud": "Forward Deployed Engineer IV, Applied AI, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind": "Research Engineer, Benchmarking, Robotics, DeepMind",
