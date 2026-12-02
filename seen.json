@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -898,6 +898,7 @@
    "https://jobs.apple.com/en-us/details/200689632-3337/senior-security-engineer-strategic-risk?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200690318-3715/failure-analysis-engineer-electrical-engineering?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200690366-1731/documentation-engineer-technical-writer-m-f-d-structured-authoring-dita-docbook?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200690368-1731/design-verification-engineer-for-cellular-baseband-m-f-d?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200690370-2114/site-reliability-engineer-london?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200690507-0836/rf-hardware-engineer-multi-radio-coexistence?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200691097-0836/technical-program-manager-optical-components?team=OPMFG",
@@ -1952,6 +1953,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/116546120816960198-software-engineer-ii-youtube",
    "https://www.google.com/about/careers/applications/jobs/results/117136421122122438-strategic-partner-manager-youtube",
    "https://www.google.com/about/careers/applications/jobs/results/117604080833962694-senior-software-engineer-infrastructure-google-cloud-ai",
+   "https://www.google.com/about/careers/applications/jobs/results/117632300866249414-senior-software-engineer-windows-systems-google-cloud-m2vm",
    "https://www.google.com/about/careers/applications/jobs/results/117688209529283270-soc-product-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/117698414371578566-staff-software-engineer-site-reliability-engineering-traffic-sessions",
    "https://www.google.com/about/careers/applications/jobs/results/117776161869570758-senior-ux-engineer-search-ads",
@@ -1984,6 +1986,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/122272064915546822-senior-dft-design-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/122308503418086086-data-center-facilities-technician-mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/122655356386976454-silicon-validation-engineer-google-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/122741731400524486-technical-operations-manager-third-party-data-centers",
    "https://www.google.com/about/careers/applications/jobs/results/122853689386771142-staff-software-engineer-learning-frontiers",
    "https://www.google.com/about/careers/applications/jobs/results/122993602241405638-senior-product-manager-ai-models-and-agentic-platform-google-distributed-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/123094508203057862-embedded-software-engineer-quantum-control-quantum-ai",
@@ -6262,6 +6265,7 @@
   ],
   "Qualcomm": [
    "https://careers.qualcomm.com/careers/job/446704579019",
+   "https://careers.qualcomm.com/careers/job/446704787413",
    "https://careers.qualcomm.com/careers/job/446706316213",
    "https://careers.qualcomm.com/careers/job/446706469747",
    "https://careers.qualcomm.com/careers/job/446706469752",
@@ -9249,6 +9253,7 @@
    "https://jobs.apple.com/en-us/details/200689632-3337/senior-security-engineer-strategic-risk?team=SFTWR": "Senior Security Engineer - Strategic Risk",
    "https://jobs.apple.com/en-us/details/200690318-3715/failure-analysis-engineer-electrical-engineering?team=HRDWR": "Failure Analysis Engineer - Electrical Engineering",
    "https://jobs.apple.com/en-us/details/200690366-1731/documentation-engineer-technical-writer-m-f-d-structured-authoring-dita-docbook?team=HRDWR": "Documentation Engineer / Technical Writer (m/f/d) \u2013 Structured Authoring (DITA / DocBook)",
+   "https://jobs.apple.com/en-us/details/200690368-1731/design-verification-engineer-for-cellular-baseband-m-f-d?team=HRDWR": "Design Verification Engineer for Cellular Baseband (m/f/d)",
    "https://jobs.apple.com/en-us/details/200690370-2114/site-reliability-engineer-london?team=SFTWR": "Site Reliability Engineer, London",
    "https://jobs.apple.com/en-us/details/200690507-0836/rf-hardware-engineer-multi-radio-coexistence?team=HRDWR": "RF Hardware Engineer - Multi-Radio Coexistence",
    "https://jobs.apple.com/en-us/details/200691725-0157/sr-software-engineer-enterprise-technology-services?team=SFTWR": "Sr. Software Engineer, Enterprise Technology Services",
@@ -10243,6 +10248,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/116192177930805958-software-engineer-manager-tpu-silicon-validation": "Software Engineer Manager, TPU Silicon Validation",
    "https://www.google.com/about/careers/applications/jobs/results/116546120816960198-software-engineer-ii-youtube": "Software Engineer II, YouTube",
    "https://www.google.com/about/careers/applications/jobs/results/117136421122122438-strategic-partner-manager-youtube": "Strategic Partner Manager, YouTube",
+   "https://www.google.com/about/careers/applications/jobs/results/117632300866249414-senior-software-engineer-windows-systems-google-cloud-m2vm": "Senior Software Engineer, Windows Systems, Google Cloud M2VM",
    "https://www.google.com/about/careers/applications/jobs/results/118409480567169734-senior-staff-tech-lead-ads-buying-agentic-optimization": "Senior Staff Tech Lead, Ads Buying Agentic Optimization",
    "https://www.google.com/about/careers/applications/jobs/results/118871038153892550-software-engineer-iii-google-research": "Software Engineer III, Google Research",
    "https://www.google.com/about/careers/applications/jobs/results/119011617802199750-staff-software-engineer-google-secops": "Staff Software Engineer, Google SecOps",
@@ -10267,6 +10273,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/122272064915546822-senior-dft-design-engineer-google-cloud": "Senior DFT Design Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/122308503418086086-data-center-facilities-technician-mechanical": "Data Center Facilities Technician, Mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/122655356386976454-silicon-validation-engineer-google-cloud": "Silicon Validation Engineer, Google Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/122741731400524486-technical-operations-manager-third-party-data-centers": "Technical Operations Manager, Third Party Data Centers",
    "https://www.google.com/about/careers/applications/jobs/results/122853689386771142-staff-software-engineer-learning-frontiers": "Staff Software Engineer, Learning Frontiers",
    "https://www.google.com/about/careers/applications/jobs/results/122993602241405638-senior-product-manager-ai-models-and-agentic-platform-google-distributed-cloud": "Senior Product Manager, AI Models and Agentic Platform, Google Distributed Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/123094508203057862-embedded-software-engineer-quantum-control-quantum-ai": "Embedded Software Engineer, Quantum Control, Quantum AI",
@@ -14338,6 +14345,7 @@
   },
   "Qualcomm": {
    "https://careers.qualcomm.com/careers/job/446704579019": "Senior Staff Engineer - Project Engineer Linux IOT Projects",
+   "https://careers.qualcomm.com/careers/job/446704787413": "NPU/AI Processor Synthesis - Sr Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446706316213": "ASIC Design Engineer (Hardware Security)",
    "https://careers.qualcomm.com/careers/job/446706469747": "CPU Competitive Analysis Engineer, Entry Level up to Staff",
    "https://careers.qualcomm.com/careers/job/446706469752": "CPU Performance Engineer, Entry Level up to Staff",
