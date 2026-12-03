@@ -1,5 +1,6 @@
 {
  "failures": {
+  "Intel": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -991,6 +992,7 @@
    "https://jobs.apple.com/en-us/details/200665545-0836/director-qe-automation-tools-camera-photos?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200668017-0836/battery-management-systems-electrical-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200668017-3543/battery-management-systems-electrical-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200670706-3543/software-engineer-universal-media?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200671717-1418/site-reliability-engineer-enterprise-technology-services?team=CORSV",
    "https://jobs.apple.com/en-us/details/200671717-1418/site-reliability-engineer?team=CORSV",
    "https://jobs.apple.com/en-us/details/200675004-1418/regional-supplier-manager-emeia-logistics?team=OPMFG",
@@ -1397,6 +1399,7 @@
    "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697720-2869/us-business-pro?team=APPST",
    "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200697744-3956/cellular-modem-systems-engineering-program-manager?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697759-3337/cv-ml-systems-integration-engineer?team=MLAI",
    "https://jobs.apple.com/en-us/details/200697795-2605/senior-software-engineer-vision-products-software?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697809-3956/human-factors-engineer?team=HRDWR"
@@ -5901,6 +5904,7 @@
    "893399094768",
    "893399094769",
    "893399094770",
+   "893399095312",
    "https://jobs.nvidia.com/careers/job/893391504263",
    "https://jobs.nvidia.com/careers/job/893392262739",
    "https://jobs.nvidia.com/careers/job/893392589950",
@@ -7866,7 +7870,9 @@
    "https://careers.qualcomm.com/careers/job/446722492607",
    "https://careers.qualcomm.com/careers/job/446722492608",
    "https://careers.qualcomm.com/careers/job/446722495223",
-   "https://careers.qualcomm.com/careers/job/446722495612"
+   "https://careers.qualcomm.com/careers/job/446722495612",
+   "https://careers.qualcomm.com/careers/job/446722496520",
+   "https://careers.qualcomm.com/careers/job/446722496553"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -10187,6 +10193,7 @@
    "https://jobs.apple.com/en-us/details/200665545-0836/director-qe-automation-tools-camera-photos?team=SFTWR": "Director, QE Automation & Tools - Camera & Photos",
    "https://jobs.apple.com/en-us/details/200668017-0836/battery-management-systems-electrical-engineer?team=HRDWR": "Battery Management Systems - Electrical Engineer",
    "https://jobs.apple.com/en-us/details/200668017-3543/battery-management-systems-electrical-engineer?team=HRDWR": "Battery Management Systems - Electrical Engineer",
+   "https://jobs.apple.com/en-us/details/200670706-3543/software-engineer-universal-media?team=SFTWR": "Software Engineer - Universal Media",
    "https://jobs.apple.com/en-us/details/200671717-1418/site-reliability-engineer-enterprise-technology-services?team=CORSV": "Site Reliability Engineer, Enterprise Technology Services",
    "https://jobs.apple.com/en-us/details/200671717-1418/site-reliability-engineer?team=CORSV": "Site Reliability Engineer",
    "https://jobs.apple.com/en-us/details/200675004-1418/regional-supplier-manager-emeia-logistics?team=OPMFG": "Regional Supplier Manager - EMEIA Logistics",
@@ -10576,6 +10583,7 @@
    "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR": "Software Engineer - Compute Networking",
    "https://jobs.apple.com/en-us/details/200697720-2869/us-business-pro?team=APPST": "US-Business Pro",
    "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR": "Web UI Software Engineer",
+   "https://jobs.apple.com/en-us/details/200697744-3956/cellular-modem-systems-engineering-program-manager?team=HRDWR": "Cellular Modem Systems Engineering Program Manager",
    "https://jobs.apple.com/en-us/details/200697759-3337/cv-ml-systems-integration-engineer?team=MLAI": "CV/ML Systems Integration Engineer",
    "https://jobs.apple.com/en-us/details/200697795-2605/senior-software-engineer-vision-products-software?team=SFTWR": "Senior Software Engineer, Vision Products Software",
    "https://jobs.apple.com/en-us/details/200697809-3956/human-factors-engineer?team=HRDWR": "Human Factors Engineer"
@@ -14836,6 +14844,7 @@
    "893399094768": "Software R&D Engineer, Logic Synthesis",
    "893399094769": "Applied Research Engineer, Chip Design",
    "893399094770": "Software R&D Engineer, Timing and Physical Optimization",
+   "893399095312": "Senior Staff Software Engineer, Client Platforms - Firmware and Hardware",
    "https://jobs.nvidia.com/careers/job/893391504263": "Power Architecture Engineer",
    "https://jobs.nvidia.com/careers/job/893392262739": "Senior PCB Design Layout Engineer",
    "https://jobs.nvidia.com/careers/job/893392589950": "Power Architecture Engineer",
@@ -16744,7 +16753,9 @@
    "https://careers.qualcomm.com/careers/job/446722492607": "Systems Engineer - Chipset Power, Staff",
    "https://careers.qualcomm.com/careers/job/446722492608": "Systems Engineer - Chipset Power, Senior",
    "https://careers.qualcomm.com/careers/job/446722495223": "Analog Engineer, Principal",
-   "https://careers.qualcomm.com/careers/job/446722495612": "CPU RISC-V Verification Engineer"
+   "https://careers.qualcomm.com/careers/job/446722495612": "CPU RISC-V Verification Engineer",
+   "https://careers.qualcomm.com/careers/job/446722496520": "SOC Platform Architect",
+   "https://careers.qualcomm.com/careers/job/446722496553": "Senior Director - Program Management"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
