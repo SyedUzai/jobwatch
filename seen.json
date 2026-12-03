@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1234,6 +1233,7 @@
    "https://jobs.apple.com/en-us/details/200697511-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200697516-0157/senior-product-manager-customer-support-shopping-applications-apple-store-online?team=CORSV",
    "https://jobs.apple.com/en-us/details/200697529-0157/manager-customer-systems-product-management-apple-store-online?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200697542-0836/camera-embedded-software-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697546-0836/staff-distributed-systems-engineer-services-special-projects?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697549-2501/us-business-expert?team=APPST",
    "https://jobs.apple.com/en-us/details/200697557-0836/manager-apple-store-online-operations-optimization?team=SLDEV",
@@ -6216,6 +6216,7 @@
    "a3825ab9-72b7-4ce3-89f0-9def7b7b15af",
    "a4332746-163e-4506-b62a-90758fb7a950",
    "a46ffc60-39c6-4b1e-bd0f-9c33a8b06703",
+   "a49dc6f5-752e-4c4b-9e48-1e73d6981220",
    "a4ea79c8-e79f-4126-8c1f-032289024961",
    "a547274b-246c-41a0-8590-a874fcc6f28b",
    "a57bb806-0d67-48ba-96cc-695667eae41a",
@@ -7422,7 +7423,8 @@
    "https://careers.qualcomm.com/careers/job/446722469767",
    "https://careers.qualcomm.com/careers/job/446722472635",
    "https://careers.qualcomm.com/careers/job/446722472734",
-   "https://careers.qualcomm.com/careers/job/446722472737"
+   "https://careers.qualcomm.com/careers/job/446722472737",
+   "https://careers.qualcomm.com/careers/job/446722477792"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -9942,6 +9944,7 @@
    "https://jobs.apple.com/en-us/details/200697511-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG": "Global Supply Manager (GSM) - Mechanical Enclosures",
    "https://jobs.apple.com/en-us/details/200697516-0157/senior-product-manager-customer-support-shopping-applications-apple-store-online?team=CORSV": "Senior Product Manager, Customer Support Shopping Applications, Apple Store Online",
    "https://jobs.apple.com/en-us/details/200697529-0157/manager-customer-systems-product-management-apple-store-online?team=CORSV": "Manager, Customer Systems Product Management, Apple Store Online",
+   "https://jobs.apple.com/en-us/details/200697542-0836/camera-embedded-software-engineer?team=HRDWR": "Camera Embedded Software Engineer",
    "https://jobs.apple.com/en-us/details/200697546-0836/staff-distributed-systems-engineer-services-special-projects?team=SFTWR": "Staff Distributed Systems Engineer - Services Special Projects",
    "https://jobs.apple.com/en-us/details/200697549-2501/us-business-expert?team=APPST": "US-Business Expert",
    "https://jobs.apple.com/en-us/details/200697557-0836/manager-apple-store-online-operations-optimization?team=SLDEV": "Manager, Apple Store Online Operations Optimization",
@@ -10333,7 +10336,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Technician-Machinery---Equip-C-Shift_R028067": "Mfg Technician Machinery & Equip C Shift",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B7/Agentic-AI-Architect_R027125-1": "Agentic AI Architect",
@@ -14665,6 +14668,7 @@
    "a3825ab9-72b7-4ce3-89f0-9def7b7b15af": "Senior HR Business Partner, India (Mumbai/ Bangalore)",
    "a4332746-163e-4506-b62a-90758fb7a950": "Forward Deployed Engineer (FDE), Healthcare - Seattle",
    "a46ffc60-39c6-4b1e-bd0f-9c33a8b06703": "Controls Engineer, BMS & EPMS",
+   "a49dc6f5-752e-4c4b-9e48-1e73d6981220": "Applied AI Engineer, Startups",
    "a4ea79c8-e79f-4126-8c1f-032289024961": "Software Engineer, Monetization Delivery",
    "a547274b-246c-41a0-8590-a874fcc6f28b": "PCBA Manufacturing Engineer",
    "a57bb806-0d67-48ba-96cc-695667eae41a": "Marketing Technology & Operations Lead, APAC",
@@ -15823,7 +15827,8 @@
    "https://careers.qualcomm.com/careers/job/446722469767": "Embedded Real Time Operating System Senior Software Engineer (QuRT OS, Zephyr)",
    "https://careers.qualcomm.com/careers/job/446722472635": "Senior System/SoC Architect \u2013 Display",
    "https://careers.qualcomm.com/careers/job/446722472734": "Principal Solution Architect \u2013 Teamcenter PLM (Semiconductor)",
-   "https://careers.qualcomm.com/careers/job/446722472737": "#SW Applications - Audio Tuning Engineer"
+   "https://careers.qualcomm.com/careers/job/446722472737": "#SW Applications - Audio Tuning Engineer",
+   "https://careers.qualcomm.com/careers/job/446722477792": "SoC Physical Design Engineer (Up to Principle level)"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
