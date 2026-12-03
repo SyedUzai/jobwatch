@@ -1,5 +1,7 @@
 {
  "failures": {
+  "Broadcom": 1,
+  "Intel": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -5501,6 +5503,9 @@
    "893399073886",
    "893399073973",
    "893399075510",
+   "893399076091",
+   "893399076116",
+   "893399076119",
    "https://jobs.nvidia.com/careers/job/893391504263",
    "https://jobs.nvidia.com/careers/job/893392262739",
    "https://jobs.nvidia.com/careers/job/893392589950",
@@ -13948,6 +13953,9 @@
    "893399073886": "Senior System Software Engineer - Camera and Imaging",
    "893399073973": "HPC Compiler Optimizations Engineer",
    "893399075510": "Senior Software Engineer, DGX Cloud Orchestration",
+   "893399076091": "Product Manager, AI Platform Kernels and Communication Libraries",
+   "893399076116": "Senior Compiler Engineer, Machine Learning \u2013 GPU",
+   "893399076119": "Software Verification Engineer - Networking",
    "https://jobs.nvidia.com/careers/job/893391504263": "Power Architecture Engineer",
    "https://jobs.nvidia.com/careers/job/893392262739": "Senior PCB Design Layout Engineer",
    "https://jobs.nvidia.com/careers/job/893392589950": "Power Architecture Engineer",
