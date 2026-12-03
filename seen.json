@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3729,6 +3729,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557041287",
    "https://apply.careers.microsoft.com/careers/job/1970393557041299",
    "https://apply.careers.microsoft.com/careers/job/1970393557041433",
+   "https://apply.careers.microsoft.com/careers/job/1970393557041446",
    "https://apply.careers.microsoft.com/careers/job/1970393557041447",
    "https://apply.careers.microsoft.com/careers/job/1970393557041510",
    "https://apply.careers.microsoft.com/careers/job/1970393557041515",
@@ -7127,6 +7128,7 @@
    "https://careers.qualcomm.com/careers/job/446721612882",
    "https://careers.qualcomm.com/careers/job/446721615591",
    "https://careers.qualcomm.com/careers/job/446721623087",
+   "https://careers.qualcomm.com/careers/job/446721626931",
    "https://careers.qualcomm.com/careers/job/446721627021",
    "https://careers.qualcomm.com/careers/job/446721630251",
    "https://careers.qualcomm.com/careers/job/446721632231",
@@ -12194,6 +12196,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557041287": "Cloud Solution Architecture INTERN",
    "https://apply.careers.microsoft.com/careers/job/1970393557041299": "Commercial Sales INTERN",
    "https://apply.careers.microsoft.com/careers/job/1970393557041433": "Senior Software Engineer - FDE",
+   "https://apply.careers.microsoft.com/careers/job/1970393557041446": "Principal Software Engineer--M365 Directory team",
    "https://apply.careers.microsoft.com/careers/job/1970393557041447": "Technical Support Engineering - Directory Services",
    "https://apply.careers.microsoft.com/careers/job/1970393557041510": "Datacenter Site Operations Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557041515": "Applied AI Engineer II",
@@ -15499,6 +15502,7 @@
    "https://careers.qualcomm.com/careers/job/446721612882": "Embedded Real Time Operating System Staff Software Engineer (QuRT OS, Zephyr)",
    "https://careers.qualcomm.com/careers/job/446721615591": "FY27 Intern - Automotive Engineering Internship - Canada (16 months)",
    "https://careers.qualcomm.com/careers/job/446721623087": "Sourcing Manager (Professional Services)",
+   "https://careers.qualcomm.com/careers/job/446721626931": "Product Test Engineer, RF",
    "https://careers.qualcomm.com/careers/job/446721627021": "SerDes SI/PI & IBIS-AMI Modeling",
    "https://careers.qualcomm.com/careers/job/446721630251": "Firmware Engineer \u2013 5G Modem - Hod HaSharon",
    "https://careers.qualcomm.com/careers/job/446721632231": "Data Center AI SoC & System Architect - Qualcomm - Grenoble, France",
