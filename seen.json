@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -699,6 +699,7 @@
    "10555759",
    "10555761",
    "10555762",
+   "10555764",
    "10555769",
    "10556379",
    "10556402",
@@ -814,6 +815,7 @@
    "10619170",
    "10619627",
    "10619947",
+   "10620101",
    "3168925"
   ],
   "Apple": [
@@ -1341,13 +1343,15 @@
    "https://jobs.apple.com/en-us/details/200697575-0836/senior-backend-software-engineer-platform-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697575-2459/senior-backend-software-engineer-platform-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697575-3337/senior-backend-software-engineer-platform-engineering?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200697585-0836/core-data-and-intelligence-qa-engineering-manager?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697586-0836/engineering-lab-technician?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697588-3337/camera-frameworks-engineer-camera-and-photos?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697615-0836/embedded-software-infrastructure-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697616-0836/embedded-software-infrastructure-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697660-1451/senior-lab-technician?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200697695-0387/apple-channel-store-advisor-bologna-law-68-99-categorie-protette?team=SLDEV"
+   "https://jobs.apple.com/en-us/details/200697695-0387/apple-channel-store-advisor-bologna-law-68-99-categorie-protette?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -3340,6 +3344,7 @@
    "/job/Santa-Clara-CA/Principal-Optical-Interconnect-Design-Engineer_2605030",
    "/job/Santa-Clara-CA/Principal-Product-Marketing---Enterprise---Data-Center-Networks_2605260",
    "/job/Santa-Clara-CA/Principal-Professional---Oracle-EBS---Oracle-Cloud-Financials--Techno-functional--AI-and-Latest-Technologies-Expertise-_2605077",
+   "/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354",
    "/job/Santa-Clara-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605394",
    "/job/Santa-Clara-CA/Principal-SI-PI-System-Design-Engineer---AI-and-Data-Center_2605149",
    "/job/Santa-Clara-CA/Principal-Thermo-mechanical-Chiplet-Architect--AI-and-Data-Center_2605146",
@@ -6081,6 +6086,7 @@
    "3b08148d-085e-4835-9934-1b7f60e0fdce",
    "3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
    "3b85fc17-403b-4ca0-81e3-21c2aec9c052",
+   "3c273445-0166-4d79-9a09-355629b43cc5",
    "3c67f712-697d-48d8-b05c-01be896e61da",
    "3c8466fa-116d-4b1b-b088-38e6b12aa80e",
    "3ca637f8-c0d6-4253-8568-1f31b02adf76",
@@ -6692,6 +6698,7 @@
    "e1d8b590-8a91-42bb-ba2e-64b99c87e4ac",
    "e25b1543-679a-4577-ad37-6205c529d759",
    "e36955a7-403d-41e4-b54e-37edc7039173",
+   "e3f811af-474c-45dd-8563-ba9877e78046",
    "e42305bf-2266-4dff-82ad-42be7ddac495",
    "e44bfa94-0b82-4d0c-b224-02155b76eea9",
    "e45913b7-b84d-49d3-a0b6-c19b55185272",
@@ -9726,6 +9733,7 @@
    "10555759": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
    "10555761": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
    "10555762": "Sr. Software Engineer- AI/ML, Amazon Neuron Training",
+   "10555764": "Sr. Software Development Engineer, AWS Neuron SDK- Containers",
    "10555769": "Sr. Solutions Architect, Annapurna ML",
    "10556379": "Sr. Software Engineer- AI/ML, AWS Neuron Distributed Training",
    "10556402": "Principal Startup Investor Manager (VC), AWS Worldwide Startups",
@@ -9838,6 +9846,7 @@
    "10619170": "HW DV Engineer, Silicon Validation, Annapurna Labs",
    "10619627": "ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
    "10619947": "Worldwide Specialist Solutions Architect - AI, Data & Inference, Data & AI GTM",
+   "10620101": "Principal Finance Manager, EC2 Pricing ",
    "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware"
   },
   "Apple": {
@@ -10347,13 +10356,15 @@
    "https://jobs.apple.com/en-us/details/200697575-0836/senior-backend-software-engineer-platform-engineering?team=SFTWR": "Senior Backend Software Engineer, Platform Engineering",
    "https://jobs.apple.com/en-us/details/200697575-2459/senior-backend-software-engineer-platform-engineering?team=SFTWR": "Senior Backend Software Engineer, Platform Engineering",
    "https://jobs.apple.com/en-us/details/200697575-3337/senior-backend-software-engineer-platform-engineering?team=SFTWR": "Senior Backend Software Engineer, Platform Engineering",
+   "https://jobs.apple.com/en-us/details/200697585-0836/core-data-and-intelligence-qa-engineering-manager?team=SFTWR": "Core Data and Intelligence QA Engineering Manager",
    "https://jobs.apple.com/en-us/details/200697586-0836/engineering-lab-technician?team=HRDWR": "Engineering Lab Technician",
    "https://jobs.apple.com/en-us/details/200697588-3337/camera-frameworks-engineer-camera-and-photos?team=SFTWR": "Camera Frameworks Engineer - Camera and Photos",
    "https://jobs.apple.com/en-us/details/200697615-0836/embedded-software-infrastructure-engineer?team=HRDWR": "Embedded Software Infrastructure Engineer",
    "https://jobs.apple.com/en-us/details/200697616-0836/embedded-software-infrastructure-engineer?team=HRDWR": "Embedded Software Infrastructure Engineer",
    "https://jobs.apple.com/en-us/details/200697660-1451/senior-lab-technician?team=HRDWR": "Senior Lab Technician",
    "https://jobs.apple.com/en-us/details/200697691-0865/asic-logic-design-engineer-for-wireless-group?team=HRDWR": "ASIC Logic Design Engineer for Wireless Group",
-   "https://jobs.apple.com/en-us/details/200697695-0387/apple-channel-store-advisor-bologna-law-68-99-categorie-protette?team=SLDEV": "Apple Channel Store Advisor, Bologna - Law 68/99 (Categorie Protette)"
+   "https://jobs.apple.com/en-us/details/200697695-0387/apple-channel-store-advisor-bologna-law-68-99-categorie-protette?team=SLDEV": "Apple Channel Store Advisor, Bologna - Law 68/99 (Categorie Protette)",
+   "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR": "Software Engineer - Compute Networking"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -12176,6 +12187,7 @@
    "/job/Santa-Clara-CA/Principal-Hardware-Engineer_2604860": "Principal Board Design Engineer - Data Center",
    "/job/Santa-Clara-CA/Principal-Optical-Interconnect-Design-Engineer_2605030": "Principal Optical Interconnect Design Engineer",
    "/job/Santa-Clara-CA/Principal-Product-Marketing---Enterprise---Data-Center-Networks_2605260": "Principal Product Marketing - Enterprise & Data Center Networks",
+   "/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354": "Principal Professional, Substrate Supply Planning",
    "/job/Santa-Clara-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605394": "Principal RTL Design Engineer - Center of Excellence (COE)",
    "/job/Santa-Clara-CA/Principal-SI-PI-System-Design-Engineer---AI-and-Data-Center_2605149": "Principal SI/PI System Design Engineer - AI and Data Center",
    "/job/Santa-Clara-CA/Principal-Thermo-mechanical-Chiplet-Architect--AI-and-Data-Center_2605146": "Principal Thermo-mechanical Chiplet Architect, AI and Data Center",
@@ -14835,6 +14847,7 @@
    "3b08148d-085e-4835-9934-1b7f60e0fdce": "Software Engineer, Manufacturing Infrastructure",
    "3b34eb10-25b0-4a97-bd6d-05fc90ad4981": "Frontend Software Engineer, Dots",
    "3b85fc17-403b-4ca0-81e3-21c2aec9c052": "Account Director, Startups | New Business - UK&I",
+   "3c273445-0166-4d79-9a09-355629b43cc5": "Program Manager, Critical Harm Operations - Toronto",
    "3c67f712-697d-48d8-b05c-01be896e61da": "Software Engineer, Scaled Abuse",
    "3c8466fa-116d-4b1b-b088-38e6b12aa80e": "Head of Global Workplace Operations",
    "3ca637f8-c0d6-4253-8568-1f31b02adf76": "Datacenter Networking Technician, AI Compute Deployment - Stargate",
@@ -15442,6 +15455,7 @@
    "e1d8b590-8a91-42bb-ba2e-64b99c87e4ac": "Applied AI Engineer, Codex",
    "e25b1543-679a-4577-ad37-6205c529d759": "AI Deployment Manager (Korean Speaking)",
    "e36955a7-403d-41e4-b54e-37edc7039173": "Scaled Programs Lead, SMB Ads",
+   "e3f811af-474c-45dd-8563-ba9877e78046": "Device Safety & Risk Operations Fraud Specialist - Toronto",
    "e42305bf-2266-4dff-82ad-42be7ddac495": "Software Engineer, Plugin Ecosystem",
    "e44bfa94-0b82-4d0c-b224-02155b76eea9": "Software Engineer, Infrastructure - Analytics Platform",
    "e45913b7-b84d-49d3-a0b6-c19b55185272": "Manager, Applied AI Architects - Digital Natives",
@@ -15692,7 +15706,7 @@
    "https://careers.qualcomm.com/careers/job/446718710615": "CPU Microarchitect/RTL design Engineer, Senior/Staff - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446718721215": "Sr Staff DFT Engineer - NPU/AI Processor",
    "https://careers.qualcomm.com/careers/job/446718721216": "Staff Engineer - DFT",
-   "https://careers.qualcomm.com/careers/job/446718721307": "IP SMMU Design Verification Staff Engineer",
+   "https://careers.qualcomm.com/careers/job/446718721307": "IP SMMU Design Verification Sr Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446718771669": "Wireless R&D IP Verification Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446718783561": "System Engineer, Staff/Senior Staff (Robotics)",
    "https://careers.qualcomm.com/careers/job/446718785409": "CPU Design Verification Engineer, Staff/ Sr Staff (RISC V) - Cork, Ireland",
