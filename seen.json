@@ -826,6 +826,7 @@
    "10619627",
    "10619947",
    "10620101",
+   "10620355",
    "3168925"
   ],
   "Apple": [
@@ -1373,7 +1374,8 @@
    "https://jobs.apple.com/en-us/details/200697695-0387/apple-channel-store-advisor-bologna-law-68-99-categorie-protette?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697720-2869/us-business-pro?team=APPST",
-   "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200697759-3337/cv-ml-systems-integration-engineer?team=MLAI"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -1522,6 +1524,7 @@
    "https://careers.arm.com/job/shanghai/staff-applications-engineer-platform-hardware-and-board-enablement/33099/100749196144",
    "https://careers.arm.com/job/shanghai/staff-principal-software-engineer-game-and-graphics-technology-integration/33099/103853579776",
    "https://careers.arm.com/job/shanghai/staff-software-engineer-game-and-graphics-technology-integration/33099/104065840480",
+   "https://careers.arm.com/job/sophia-antipolis/cpu-devops-intern-for-verification/33099/102172017328",
    "https://careers.arm.com/job/sophia-antipolis/cpu-microarchitecture-and-design-intern/33099/101949968400",
    "https://careers.arm.com/job/sophia-antipolis/cpu-verification-intern/33099/101949968944",
    "https://careers.arm.com/job/sophia-antipolis/principal-physical-implementation-engineer/33099/100075309584",
@@ -4231,6 +4234,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557051402",
    "https://apply.careers.microsoft.com/careers/job/1970393557051409",
    "https://apply.careers.microsoft.com/careers/job/1970393557051410",
+   "https://apply.careers.microsoft.com/careers/job/1970393557051412",
    "https://apply.careers.microsoft.com/careers/job/1970393557051453",
    "https://apply.careers.microsoft.com/careers/job/1970393557051498",
    "https://apply.careers.microsoft.com/careers/job/1970393557051504",
@@ -5820,6 +5824,7 @@
    "893399081622",
    "893399081637",
    "893399081641",
+   "893399093049",
    "https://jobs.nvidia.com/careers/job/893391504263",
    "https://jobs.nvidia.com/careers/job/893392262739",
    "https://jobs.nvidia.com/careers/job/893392589950",
@@ -9922,6 +9927,7 @@
    "10619627": "ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
    "10619947": "Worldwide Specialist Solutions Architect - AI, Data & Inference, Data & AI GTM",
    "10620101": "Principal Finance Manager, EC2 Pricing ",
+   "10620355": "Cloud Hardware Development Manager, Machine Learning Annapurna - System Integration",
    "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware"
   },
   "Apple": {
@@ -10451,7 +10457,8 @@
    "https://jobs.apple.com/en-us/details/200697695-0387/apple-channel-store-advisor-bologna-law-68-99-categorie-protette?team=SLDEV": "Apple Channel Store Advisor, Bologna - Law 68/99 (Categorie Protette)",
    "https://jobs.apple.com/en-us/details/200697708-3337/software-engineer-compute-networking?team=SFTWR": "Software Engineer - Compute Networking",
    "https://jobs.apple.com/en-us/details/200697720-2869/us-business-pro?team=APPST": "US-Business Pro",
-   "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR": "Web UI Software Engineer"
+   "https://jobs.apple.com/en-us/details/200697725-0836/web-ui-software-engineer?team=SFTWR": "Web UI Software Engineer",
+   "https://jobs.apple.com/en-us/details/200697759-3337/cv-ml-systems-integration-engineer?team=MLAI": "CV/ML Systems Integration Engineer"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -10593,6 +10600,7 @@
    "https://careers.arm.com/job/shanghai/staff-applications-engineer-platform-hardware-and-board-enablement/33099/100749196144": "Staff Applications Engineer (Platform Hardware & Board Enablement)",
    "https://careers.arm.com/job/shanghai/staff-principal-software-engineer-game-and-graphics-technology-integration/33099/103853579776": "Staff /Principal Software Engineer (Game and Graphics Technology Integration)",
    "https://careers.arm.com/job/shanghai/staff-software-engineer-game-and-graphics-technology-integration/33099/104065840480": "Staff Software Engineer (Game and Graphics Technology Integration)",
+   "https://careers.arm.com/job/sophia-antipolis/cpu-devops-intern-for-verification/33099/102172017328": "CPU DevOps Intern for Verification",
    "https://careers.arm.com/job/sophia-antipolis/cpu-microarchitecture-and-design-intern/33099/101949968400": "CPU Microarchitecture and Design Intern",
    "https://careers.arm.com/job/sophia-antipolis/cpu-verification-intern/33099/101949968944": "CPU Verification Intern",
    "https://careers.arm.com/job/sophia-antipolis/principal-physical-implementation-engineer/33099/100075309584": "Principal Physical Implementation Engineer",
@@ -13092,6 +13100,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557051402": "Land Acquisition Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557051409": "Research Intern - Office of Applied Research",
    "https://apply.careers.microsoft.com/careers/job/1970393557051410": "Principal Software Engineer - CoreAI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557051412": "Site Reliability Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557051453": "Senior Design Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557051498": "Service Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557051504": "Data Center Program Manager",
@@ -14654,6 +14663,7 @@
    "893399081622": "Senior System Software Engineer, Build and Test Infrastructure",
    "893399081637": "Senior System Software Engineer, CPU",
    "893399081641": "Senior AI Agent Test Development Engineer, SDET",
+   "893399093049": "Software R&D Engineer, Static Timing Analysis",
    "https://jobs.nvidia.com/careers/job/893391504263": "Power Architecture Engineer",
    "https://jobs.nvidia.com/careers/job/893392262739": "Senior PCB Design Layout Engineer",
    "https://jobs.nvidia.com/careers/job/893392589950": "Power Architecture Engineer",
@@ -17365,7 +17375,7 @@
    "8044465": "Business System Lead - People Team and Real Estate",
    "8044534": "AI Enablement Lead",
    "8044544": "Network Operations Manager",
-   "8047200": "Partner and Vendor Safety Audit Logistics Remediation Program Manager",
+   "8047200": "External Operations Audit- Remediation Program Manager",
    "8047210": "Access Operations Technical Manager",
    "8047527": "Lead Program Manager - New Platform Validation Operations",
    "8049986": "Senior ML Compiler Engineer, Compute",
