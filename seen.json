@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -393,6 +393,7 @@
    "https://careers.amd.com/careers-home/jobs/104475?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105102?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105103?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/105135?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105698?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105828?lang=en-us",
@@ -648,7 +649,8 @@
    "https://global-external-amd.icims.com/jobs/99428/login",
    "https://global-external-amd.icims.com/jobs/99630/login",
    "https://globalcampus-amd.icims.com/jobs/103688/login",
-   "https://globalcampus-amd.icims.com/jobs/103689/login"
+   "https://globalcampus-amd.icims.com/jobs/103689/login",
+   "https://globalcampus-amd.icims.com/jobs/105135/login"
   ],
   "Amazon / Annapurna": [
    "10375238",
@@ -4927,7 +4929,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114471",
    "https://apply.careers.microsoft.com/careers/job/1970393557114480",
    "https://apply.careers.microsoft.com/careers/job/1970393557114568",
-   "https://apply.careers.microsoft.com/careers/job/1970393557114661"
+   "https://apply.careers.microsoft.com/careers/job/1970393557114661",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114740"
   ],
   "Nvidia": [
    "893375056870",
@@ -9684,6 +9687,7 @@
    "https://careers.amd.com/careers-home/jobs/104475?lang=en-us": "Senior System/Test Validation Engineer",
    "https://careers.amd.com/careers-home/jobs/105102?lang=en-us": "GPU Kernel Development Engineer",
    "https://careers.amd.com/careers-home/jobs/105103?lang=en-us": "Senior Lead Engineer -DFT",
+   "https://careers.amd.com/careers-home/jobs/105135?lang=en-us": "Programmable Clock lead, Adaptive Computing Group",
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us": "Senior Network Engineer \u2013 GPU Cluster Networking",
    "https://careers.amd.com/careers-home/jobs/105698?lang=en-us": "Senior Product Development Engineer - Characterization",
    "https://careers.amd.com/careers-home/jobs/105828?lang=en-us": "Project/Program Manager 1",
@@ -9930,7 +9934,8 @@
    "https://global-external-amd.icims.com/jobs/99162/login": "x86 Power-management firmware Developer",
    "https://global-external-amd.icims.com/jobs/99428/login": "Business Development Senior Manager",
    "https://globalcampus-amd.icims.com/jobs/103688/login": "2027 Term 2 Internship - Core Complex (CCX) Diagnostic Test",
-   "https://globalcampus-amd.icims.com/jobs/103689/login": "2027 Term 2 Internship - IC Design Exploration"
+   "https://globalcampus-amd.icims.com/jobs/103689/login": "2027 Term 2 Internship - IC Design Exploration",
+   "https://globalcampus-amd.icims.com/jobs/105135/login": "Programmable Clock lead, Adaptive Computing Group"
   },
   "Amazon / Annapurna": {
    "10375238": "Senior AI SoC Modeling Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
@@ -13948,7 +13953,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114471": "Software Engineer 2 (Frontend Focused, Full-Stack) - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557114480": "Senior Security Engineer and Principal Security Engineer (Automation)",
    "https://apply.careers.microsoft.com/careers/job/1970393557114568": "Senior Software Engineer - CTJ -POLY",
-   "https://apply.careers.microsoft.com/careers/job/1970393557114661": "Risk & Compliance Engineer"
+   "https://apply.careers.microsoft.com/careers/job/1970393557114661": "Risk & Compliance Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114740": "Senior Software Engineer"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
