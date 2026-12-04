@@ -1418,6 +1418,7 @@
    "https://jobs.apple.com/en-us/details/200697809-3956/human-factors-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697821-3749/hardware-system-design-engineer-apple-vision-pro?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697828-0157/quality-project-manager?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200697832-3577/account-manager-apple-news-ad-sales?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV"
   ],
   "Arm": [
@@ -6368,6 +6369,7 @@
    "5cc72bc7-e6a0-40e0-9f60-23474cd9acdb",
    "5ceff3dd-3503-4ea0-9ade-eeb36b29f14e",
    "5d1a6c05-e18b-43a2-8808-6498929ac253",
+   "5d258f2f-6031-477d-b49c-aabd9e4ca443",
    "5d5b2256-ee0f-4ba6-a983-d62d0d70515d",
    "5d66a54f-ad89-4155-ac37-9dcd7d52db34",
    "5db54c88-2ff4-4a2e-98e2-68439d59e3df",
@@ -10648,6 +10650,7 @@
    "https://jobs.apple.com/en-us/details/200697809-3956/human-factors-engineer?team=HRDWR": "Human Factors Engineer",
    "https://jobs.apple.com/en-us/details/200697821-3749/hardware-system-design-engineer-apple-vision-pro?team=HRDWR": "Hardware System Design Engineer - Apple Vision Pro",
    "https://jobs.apple.com/en-us/details/200697828-0157/quality-project-manager?team=SLDEV": "Quality Project Manager",
+   "https://jobs.apple.com/en-us/details/200697832-3577/account-manager-apple-news-ad-sales?team=SLDEV": "Account Manager, Apple News Ad Sales",
    "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV": "Senior Site Reliability Engineer \u2013 Cloud Platform & ML Infrastructure"
   },
   "Arm": {
@@ -15345,6 +15348,7 @@
    "5cc72bc7-e6a0-40e0-9f60-23474cd9acdb": "Technical Program Manager, Capacity Analytics & Tooling",
    "5ceff3dd-3503-4ea0-9ade-eeb36b29f14e": "Data Scientist, Analytics Enablement",
    "5d1a6c05-e18b-43a2-8808-6498929ac253": "RE/RS, Data Understanding - Foundations",
+   "5d258f2f-6031-477d-b49c-aabd9e4ca443": "Hardware Design Engineer, AI for Chip Design",
    "5d5b2256-ee0f-4ba6-a983-d62d0d70515d": "Manager, Forward Deployed Engineering - Munich",
    "5d66a54f-ad89-4155-ac37-9dcd7d52db34": "AI Deployment Manager",
    "5db54c88-2ff4-4a2e-98e2-68439d59e3df": "Applied AI Architect (Brazil)",
