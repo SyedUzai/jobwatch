@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1455,6 +1455,7 @@
    "https://jobs.apple.com/en-us/details/200697578-0836/fe-rtl-cad-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697585-0836/core-data-and-intelligence-qa-engineering-manager?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697586-0836/engineering-lab-technician?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200697587-0836/executive-communications-strategist?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697588-3337/camera-frameworks-engineer-camera-and-photos?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697615-0836/embedded-software-infrastructure-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697616-0836/embedded-software-infrastructure-engineer?team=HRDWR",
@@ -1492,6 +1493,7 @@
    "https://jobs.apple.com/en-us/details/200697886-3957/environment-health-and-safety-ehs-lead?team=CORSV",
    "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697945-3715/people-business-partner?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200697956-0215/internship-machine-learning-research-recurrent-models-generative-models-interpretability?team=MLAI",
    "https://jobs.apple.com/en-us/details/200697958-0157/senior-qa-automation-architect-apple-store-online?team=CORSV"
   ],
   "Arm": [
@@ -2661,6 +2663,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/72855872014820038-senior-ux-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/72860046723031750-tech-lead-ott-growth-youtube-tv-primetime-channels-sunday-ticket",
    "https://www.google.com/about/careers/applications/jobs/results/73298580063822534-senior-software-engineer-cloud-networking-hybrid-connectivity",
+   "https://www.google.com/about/careers/applications/jobs/results/73328338818474694-technical-program-manager-ii-data-and-technology-global-sustainability",
    "https://www.google.com/about/careers/applications/jobs/results/73329546778026694-product-deployment-engineer-gtech-ads-lcs",
    "https://www.google.com/about/careers/applications/jobs/results/73516046069179078-senior-software-engineer-site-reliability-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/73687587062981318-genai-forward-deployed-engineer-google-cloud-english-korean",
@@ -2842,6 +2845,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/89428046276108998-senior-specialized-hardware-engineer-cloud-compute-hardware",
    "https://www.google.com/about/careers/applications/jobs/results/89470200306377414-data-ai-customer-engineering-manager-google-cloud-english-spanish",
    "https://www.google.com/about/careers/applications/jobs/results/89686989854384838-staff-software-engineer-turnup-site-reliability-engineering",
+   "https://www.google.com/about/careers/applications/jobs/results/89781430816514758-senior-technical-program-manager-i-network-infrastructure-planning-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/89866691286049478-software-engineering-manager-ii-site-reliability-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/90007449175499462-staff-software-engineer-infrastructure-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/90272568916746950-physical-design-lead-asic",
@@ -4276,6 +4280,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557041515",
    "https://apply.careers.microsoft.com/careers/job/1970393557041533",
    "https://apply.careers.microsoft.com/careers/job/1970393557041557",
+   "https://apply.careers.microsoft.com/careers/job/1970393557041569",
    "https://apply.careers.microsoft.com/careers/job/1970393557041588",
    "https://apply.careers.microsoft.com/careers/job/1970393557041631",
    "https://apply.careers.microsoft.com/careers/job/1970393557041689",
@@ -5107,6 +5112,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114415",
    "https://apply.careers.microsoft.com/careers/job/1970393557114471",
    "https://apply.careers.microsoft.com/careers/job/1970393557114480",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114567",
    "https://apply.careers.microsoft.com/careers/job/1970393557114568",
    "https://apply.careers.microsoft.com/careers/job/1970393557114661",
    "https://apply.careers.microsoft.com/careers/job/1970393557114740"
@@ -10918,6 +10924,7 @@
    "https://jobs.apple.com/en-us/details/200697578-0836/fe-rtl-cad-engineer?team=HRDWR": "FE RTL - CAD Engineer",
    "https://jobs.apple.com/en-us/details/200697585-0836/core-data-and-intelligence-qa-engineering-manager?team=SFTWR": "Core Data and Intelligence QA Engineering Manager",
    "https://jobs.apple.com/en-us/details/200697586-0836/engineering-lab-technician?team=HRDWR": "Engineering Lab Technician",
+   "https://jobs.apple.com/en-us/details/200697587-0836/executive-communications-strategist?team=SFTWR": "Executive Communications Strategist",
    "https://jobs.apple.com/en-us/details/200697588-3337/camera-frameworks-engineer-camera-and-photos?team=SFTWR": "Camera Frameworks Engineer - Camera and Photos",
    "https://jobs.apple.com/en-us/details/200697615-0836/embedded-software-infrastructure-engineer?team=HRDWR": "Embedded Software Infrastructure Engineer",
    "https://jobs.apple.com/en-us/details/200697616-0836/embedded-software-infrastructure-engineer?team=HRDWR": "Embedded Software Infrastructure Engineer",
@@ -10955,6 +10962,7 @@
    "https://jobs.apple.com/en-us/details/200697886-3957/environment-health-and-safety-ehs-lead?team=CORSV": "Environment, Health and Safety (EHS) Lead",
    "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR": "Wireless/Antenna Engineering Program Manager",
    "https://jobs.apple.com/en-us/details/200697945-3715/people-business-partner?team=CORSV": "People Business Partner",
+   "https://jobs.apple.com/en-us/details/200697956-0215/internship-machine-learning-research-recurrent-models-generative-models-interpretability?team=MLAI": "Internship - Machine Learning Research (recurrent models | generative models | interpretability)",
    "https://jobs.apple.com/en-us/details/200697958-0157/senior-qa-automation-architect-apple-store-online?team=CORSV": "Senior QA Automation Architect, Apple Store Online"
   },
   "Arm": {
@@ -12042,6 +12050,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/72845773472965318-global-industry-manager-ai-search-travel-english": "Global Industry Manager, AI Search, Travel (English)",
    "https://www.google.com/about/careers/applications/jobs/results/72855872014820038-senior-ux-engineer": "Senior UX Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/73298580063822534-senior-software-engineer-cloud-networking-hybrid-connectivity": "Senior Software Engineer, Cloud Networking, Hybrid Connectivity",
+   "https://www.google.com/about/careers/applications/jobs/results/73328338818474694-technical-program-manager-ii-data-and-technology-global-sustainability": "Technical Program Manager II, Data and Technology, Global Sustainability",
    "https://www.google.com/about/careers/applications/jobs/results/73329546778026694-product-deployment-engineer-gtech-ads-lcs": "Product Deployment Engineer, gTech Ads LCS",
    "https://www.google.com/about/careers/applications/jobs/results/73516046069179078-senior-software-engineer-site-reliability-engineering": "Senior Software Engineer, Site Reliability Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/73687587062981318-genai-forward-deployed-engineer-google-cloud-english-korean": "GenAI Forward Deployed Engineer, Google Cloud (English, Korean)",
@@ -12196,6 +12205,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/89428046276108998-senior-specialized-hardware-engineer-cloud-compute-hardware": "Senior Specialized Hardware Engineer, Cloud Compute Hardware",
    "https://www.google.com/about/careers/applications/jobs/results/89470200306377414-data-ai-customer-engineering-manager-google-cloud-english-spanish": "Data AI Customer Engineering Manager, Google Cloud (English, Spanish)",
    "https://www.google.com/about/careers/applications/jobs/results/89686989854384838-staff-software-engineer-turnup-site-reliability-engineering": "Staff Software Engineer, Turnup Site Reliability Engineering",
+   "https://www.google.com/about/careers/applications/jobs/results/89781430816514758-senior-technical-program-manager-i-network-infrastructure-planning-google-cloud": "Senior Technical Program Manager I, Network Infrastructure Planning, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/89866691286049478-software-engineering-manager-ii-site-reliability-engineering": "Software Engineering Manager II, Site Reliability Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/90007449175499462-staff-software-engineer-infrastructure-google-cloud": "Staff Software Engineer, Infrastructure, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/90272568916746950-physical-design-lead-asic": "Physical Design Lead, ASIC",
@@ -13534,6 +13544,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557041515": "Applied AI Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557041533": "Senior Engineer, Full-Stack Technology - Minecraft",
    "https://apply.careers.microsoft.com/careers/job/1970393557041557": "Senior Packaging Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557041569": "Simulation Engineer - Mechanical & Thermal Systems",
    "https://apply.careers.microsoft.com/careers/job/1970393557041588": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557041631": "Senior Firmware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557041689": "SME&C Finance Security CSA",
@@ -14330,6 +14341,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114415": "Software Engineer - Observability",
    "https://apply.careers.microsoft.com/careers/job/1970393557114471": "Software Engineer 2 (Frontend Focused, Full-Stack) - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557114480": "Senior Security Engineer and Principal Security Engineer (Automation)",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114567": "Principal Mechanical Engineer - AI Systems",
    "https://apply.careers.microsoft.com/careers/job/1970393557114568": "Senior Software Engineer - CTJ -POLY",
    "https://apply.careers.microsoft.com/careers/job/1970393557114661": "Risk & Compliance Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114740": "Senior Software Engineer"
