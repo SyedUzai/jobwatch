@@ -1423,7 +1423,10 @@
    "https://jobs.apple.com/en-us/details/200697821-3749/hardware-system-design-engineer-apple-vision-pro?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697828-0157/quality-project-manager?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697832-3577/account-manager-apple-news-ad-sales?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV"
+   "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -3010,6 +3013,7 @@
    "/job/Module-Engineer_JR0288659",
    "/job/PRC-Beijing/Environmental--Health-and-Safety-Engineer_JR0288993",
    "/job/PRC-Beijing/Senior-Legal-Counsel--China_JR0289530-1",
+   "/job/PRC-Chengdu/Foundry-Program-Manager--Service-Operations-and-Program-Management_JR0287147-1",
    "/job/PRC-Chengdu/Module-Engineer_JR0289085",
    "/job/PRC-Chengdu/Module-Engineer_JR0289088-1",
    "/job/PRC-Chengdu/TEG-Technical-Supervisor_JR0289590",
@@ -5517,6 +5521,7 @@
    "893397813952",
    "893397813968",
    "893397815645",
+   "893397815689",
    "893397816386",
    "893397817855",
    "893397817857",
@@ -10675,7 +10680,10 @@
    "https://jobs.apple.com/en-us/details/200697821-3749/hardware-system-design-engineer-apple-vision-pro?team=HRDWR": "Hardware System Design Engineer - Apple Vision Pro",
    "https://jobs.apple.com/en-us/details/200697828-0157/quality-project-manager?team=SLDEV": "Quality Project Manager",
    "https://jobs.apple.com/en-us/details/200697832-3577/account-manager-apple-news-ad-sales?team=SLDEV": "Account Manager, Apple News Ad Sales",
-   "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV": "Senior Site Reliability Engineer \u2013 Cloud Platform & ML Infrastructure"
+   "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR": "Embedded Software Engineer, Vision Products Software",
+   "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR": "Embedded Software Engineer, Vision Products Software",
+   "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV": "Senior Site Reliability Engineer \u2013 Cloud Platform & ML Infrastructure",
+   "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR": "Wireless/Antenna Engineering Program Manager"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -10896,7 +10904,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
    "/job/IND-Pune-EON-Kharadi-Infrastructure/DFT-Senior-Engineer_R028108-6": "DFT Senior Engineer",
@@ -11090,7 +11098,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Technician-Machinery---Equip-C-Shift_R028067": "Mfg Technician Machinery & Equip C Shift",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B7/Agentic-AI-Architect_R027125-1": "Agentic AI Architect",
@@ -12122,6 +12130,7 @@
    "/job/Mexico-Guadalajara/SoC-Power-Thermal-Performance-Val-and-Opt-Engineer--Temporary-Position-_JR0288349": "SoC Power Thermal Performance Val and Opt Engineer (Temporary Position)",
    "/job/PRC-Beijing/Environmental--Health-and-Safety-Engineer_JR0288993": "Environmental, Health and Safety Engineer",
    "/job/PRC-Beijing/Senior-Legal-Counsel--China_JR0289530-1": "Senior Legal Counsel, China",
+   "/job/PRC-Chengdu/Foundry-Program-Manager--Service-Operations-and-Program-Management_JR0287147-1": "Foundry Program Manager, Service Operations and Program Management",
    "/job/PRC-Chengdu/Module-Engineer_JR0289085": "Module Engineer",
    "/job/PRC-Chengdu/Module-Engineer_JR0289088-1": "Module Engineer",
    "/job/PRC-Chengdu/TEG-Technical-Supervisor_JR0289590": "TEG Technical Supervisor",
@@ -14528,6 +14537,7 @@
    "893397813952": "Senior System Firmware Engineer - SOC and GPU",
    "893397813968": "Senior System Software Engineer - Datacenter Power Management",
    "893397815645": "Director, Host Networking for Hyperscalers Segment Sales",
+   "893397815689": "Engineering Manager, Reliability Engineering Flywheel - EDA Infrastructure",
    "893397816386": "Senior ASIC Design Verification Engineer - LPU",
    "893397817855": "Senior System Software Engineer - GPU Power and Performance Management",
    "893397817857": "Senior System Software Engineer - GPU SW",
