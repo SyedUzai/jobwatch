@@ -4814,6 +4814,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075438",
    "https://apply.careers.microsoft.com/careers/job/1970393557075451",
    "https://apply.careers.microsoft.com/careers/job/1970393557075457",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075461",
    "https://apply.careers.microsoft.com/careers/job/1970393557075489",
    "https://apply.careers.microsoft.com/careers/job/1970393557075506",
    "https://apply.careers.microsoft.com/careers/job/1970393557075509",
@@ -8208,6 +8209,7 @@
    "https://careers.rivian.com/careers-home/jobs/39254?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/39454?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/39460?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/39816?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/39880?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
@@ -8348,6 +8350,7 @@
    "https://us-careers-rivian.icims.com/jobs/39254/login",
    "https://us-careers-rivian.icims.com/jobs/39454/login",
    "https://us-careers-rivian.icims.com/jobs/39460/login",
+   "https://us-careers-rivian.icims.com/jobs/39816/login",
    "https://us-careers-rivian.icims.com/jobs/39880/login"
   ],
   "SambaNova": [
@@ -12756,7 +12759,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
@@ -13960,6 +13963,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075438": "Digital Cloud Solution Architect, Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557075451": "Cloud Principal Hardware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557075457": "Research Intern - Data Center and AI Networking",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075461": "Software Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557075489": "Principal Data Science Manager - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557075506": "Windows Consumer Category Marketing",
    "https://apply.careers.microsoft.com/careers/job/1970393557075509": "Business Program Manager",
@@ -17280,6 +17284,7 @@
    "https://careers.rivian.com/careers-home/jobs/39254?lang=en-us&previousLocale=en-US": "Senior Analyst, Product Finance",
    "https://careers.rivian.com/careers-home/jobs/39454?lang=en-us&previousLocale=en-US": "Sr. Channel Planner",
    "https://careers.rivian.com/careers-home/jobs/39460?lang=en-us&previousLocale=en-US": "Sr. Field Service Technician - Fishers, IN",
+   "https://careers.rivian.com/careers-home/jobs/39816?lang=en-us&previousLocale=en-US": "Manufacturing Engineer, Service",
    "https://careers.rivian.com/careers-home/jobs/39880?lang=en-us&previousLocale=en-US": "Early Career - Engineer, Vehicle Compatibility",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
@@ -17410,6 +17415,7 @@
    "https://us-careers-rivian.icims.com/jobs/39254/login": "Senior Analyst, Product Finance",
    "https://us-careers-rivian.icims.com/jobs/39454/login": "Sr. Channel Planner",
    "https://us-careers-rivian.icims.com/jobs/39460/login": "Sr. Field Service Technician - Fishers, IN",
+   "https://us-careers-rivian.icims.com/jobs/39816/login": "Manufacturing Engineer, Service",
    "https://us-careers-rivian.icims.com/jobs/39880/login": "Early Career - Engineer, Vehicle Compatibility"
   },
   "Samsung": {
