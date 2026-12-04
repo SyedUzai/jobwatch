@@ -1357,6 +1357,7 @@
    "https://jobs.apple.com/en-us/details/200697408-0836/product-manager-retail-technology-applecare?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697408-0836/senior-product-manager-retail-technology-applecare?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697411-0351/computer-vision-machine-learning-intern-video-reasoning-photography-intelligence?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200697414-0157/devops-engineer-g-a-solutions-engineering-gse?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697425-0764/research-intern-on-3d-video-foundation-models?team=MLAI",
    "https://jobs.apple.com/en-us/details/200697433-0351/machine-learning-engineer-intern-video-generation?team=MLAI",
    "https://jobs.apple.com/en-us/details/200697452-2114/account-manager-apple-news?team=SLDEV",
@@ -4223,6 +4224,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557047362",
    "https://apply.careers.microsoft.com/careers/job/1970393557047382",
    "https://apply.careers.microsoft.com/careers/job/1970393557047383",
+   "https://apply.careers.microsoft.com/careers/job/1970393557047403",
    "https://apply.careers.microsoft.com/careers/job/1970393557047461",
    "https://apply.careers.microsoft.com/careers/job/1970393557047462",
    "https://apply.careers.microsoft.com/careers/job/1970393557047471",
@@ -4280,6 +4282,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557050799",
    "https://apply.careers.microsoft.com/careers/job/1970393557050801",
    "https://apply.careers.microsoft.com/careers/job/1970393557050802",
+   "https://apply.careers.microsoft.com/careers/job/1970393557050805",
    "https://apply.careers.microsoft.com/careers/job/1970393557050819",
    "https://apply.careers.microsoft.com/careers/job/1970393557050835",
    "https://apply.careers.microsoft.com/careers/job/1970393557050874",
@@ -4889,7 +4892,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114117",
    "https://apply.careers.microsoft.com/careers/job/1970393557114415",
    "https://apply.careers.microsoft.com/careers/job/1970393557114471",
-   "https://apply.careers.microsoft.com/careers/job/1970393557114480"
+   "https://apply.careers.microsoft.com/careers/job/1970393557114480",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114661"
   ],
   "Nvidia": [
    "893375056870",
@@ -10570,6 +10574,7 @@
    "https://jobs.apple.com/en-us/details/200697408-0836/product-manager-retail-technology-applecare?team=SLDEV": "Product Manager, Retail Technology, AppleCare",
    "https://jobs.apple.com/en-us/details/200697408-0836/senior-product-manager-retail-technology-applecare?team=SLDEV": "Senior Product Manager, Retail Technology, AppleCare",
    "https://jobs.apple.com/en-us/details/200697411-0351/computer-vision-machine-learning-intern-video-reasoning-photography-intelligence?team=MLAI": "Computer Vision / Machine Learning Intern (Video Reasoning & Photography Intelligence)",
+   "https://jobs.apple.com/en-us/details/200697414-0157/devops-engineer-g-a-solutions-engineering-gse?team=SFTWR": "DevOps Engineer, G&A Solutions Engineering (GSE)",
    "https://jobs.apple.com/en-us/details/200697425-0764/research-intern-on-3d-video-foundation-models?team=MLAI": "Research Intern on 3D/Video Foundation Models",
    "https://jobs.apple.com/en-us/details/200697433-0351/machine-learning-engineer-intern-video-generation?team=MLAI": "Machine Learning Engineer Intern, Video Generation",
    "https://jobs.apple.com/en-us/details/200697452-2114/account-manager-apple-news?team=SLDEV": "Account Manager - Apple News",
@@ -13221,6 +13226,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557047362": "Software Engineer II - CTJ - Poly",
    "https://apply.careers.microsoft.com/careers/job/1970393557047382": "Senior Software Engineer - AI Infrastructure",
    "https://apply.careers.microsoft.com/careers/job/1970393557047383": "Senior Software Engineer W+D",
+   "https://apply.careers.microsoft.com/careers/job/1970393557047403": "Business Planner - Strategic Partner Engagement",
    "https://apply.careers.microsoft.com/careers/job/1970393557047461": "Sr Digital Solution Engineer - Cloud & AI Data",
    "https://apply.careers.microsoft.com/careers/job/1970393557047462": "Digital Solution Engineer - Cloud & AI Infrastructure",
    "https://apply.careers.microsoft.com/careers/job/1970393557047471": "Senior Finance Manager, Windows Commercial GTM Investments",
@@ -13275,6 +13281,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557050799": "Software Engineer II - CTJ - Poly",
    "https://apply.careers.microsoft.com/careers/job/1970393557050801": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557050802": "Principal Lab Architect",
+   "https://apply.careers.microsoft.com/careers/job/1970393557050805": "Principal Technical Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557050819": "Principal Software Engineering Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557050835": "Senior Critical Environment Technician",
    "https://apply.careers.microsoft.com/careers/job/1970393557050874": "Principal Software Engineer",
@@ -13861,7 +13868,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114117": "Solution Engineer - Innovation Hub - Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557114415": "Software Engineer - Observability",
    "https://apply.careers.microsoft.com/careers/job/1970393557114471": "Software Engineer 2 (Frontend Focused, Full-Stack) - CoreAI",
-   "https://apply.careers.microsoft.com/careers/job/1970393557114480": "Senior Security Engineer and Principal Security Engineer (Automation)"
+   "https://apply.careers.microsoft.com/careers/job/1970393557114480": "Senior Security Engineer and Principal Security Engineer (Automation)",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114661": "Risk & Compliance Engineer"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
