@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1439,6 +1439,7 @@
    "https://jobs.apple.com/en-us/details/200697563-0836/mechanical-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697564-0836/ml-data-program-manager-mlo?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697570-0836/fire-life-safety-technician?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200697574-0836/display-process-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697575-0157/senior-backend-software-engineer-platform-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697575-0670/senior-backend-software-engineer-platform-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697575-0836/senior-backend-software-engineer-platform-engineering?team=SFTWR",
@@ -1479,6 +1480,7 @@
    "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200697872-3956/display-mechanical-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697886-3957/environment-health-and-safety-ehs-lead?team=CORSV",
    "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697945-3715/people-business-partner?team=CORSV"
@@ -10885,6 +10887,7 @@
    "https://jobs.apple.com/en-us/details/200697563-0836/mechanical-design-engineer?team=HRDWR": "Mechanical Design Engineer",
    "https://jobs.apple.com/en-us/details/200697564-0836/ml-data-program-manager-mlo?team=SFTWR": "ML Data Program Manager, MLO",
    "https://jobs.apple.com/en-us/details/200697570-0836/fire-life-safety-technician?team=CORSV": "Fire Life Safety Technician",
+   "https://jobs.apple.com/en-us/details/200697574-0836/display-process-engineer?team=HRDWR": "Display Process Engineer",
    "https://jobs.apple.com/en-us/details/200697575-0157/senior-backend-software-engineer-platform-engineering?team=SFTWR": "Senior Backend Software Engineer, Platform Engineering",
    "https://jobs.apple.com/en-us/details/200697575-0670/senior-backend-software-engineer-platform-engineering?team=SFTWR": "Senior Backend Software Engineer, Platform Engineering",
    "https://jobs.apple.com/en-us/details/200697575-0836/senior-backend-software-engineer-platform-engineering?team=SFTWR": "Senior Backend Software Engineer, Platform Engineering",
@@ -10925,6 +10928,7 @@
    "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR": "Embedded Software Engineer, Vision Products Software",
    "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR": "Embedded Software Engineer, Vision Products Software",
    "https://jobs.apple.com/en-us/details/200697870-3956/senior-site-reliability-engineer-cloud-platform-ml-infrastructure?team=CORSV": "Senior Site Reliability Engineer \u2013 Cloud Platform & ML Infrastructure",
+   "https://jobs.apple.com/en-us/details/200697872-3956/display-mechanical-engineer?team=HRDWR": "Display Mechanical Engineer",
    "https://jobs.apple.com/en-us/details/200697886-3957/environment-health-and-safety-ehs-lead?team=CORSV": "Environment, Health and Safety (EHS) Lead",
    "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR": "Wireless/Antenna Engineering Program Manager",
    "https://jobs.apple.com/en-us/details/200697945-3715/people-business-partner?team=CORSV": "People Business Partner"
@@ -12864,7 +12868,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
