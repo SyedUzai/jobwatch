@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -841,7 +841,8 @@
    "10620101",
    "10620355",
    "10620612",
-   "3168925"
+   "3168925",
+   "3205794"
   ],
   "Apple": [
    "https://jobs.apple.com/en-us/details/114437988/au-manager/locationPicker",
@@ -2621,6 +2622,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/79156374289687238-forward-deployed-engineer-iv-applied-ai-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/79292055527793350-senior-software-engineer-expert-intelligence-search-full-stack",
    "https://www.google.com/about/careers/applications/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind",
+   "https://www.google.com/about/careers/applications/jobs/results/79491582528496326-product-solutions-engineer-health-and-home",
    "https://www.google.com/about/careers/applications/jobs/results/79491582528496326-product-solutions-engineer-health-and-home-boulder-sunnyvale-atlanta-or-new-york",
    "https://www.google.com/about/careers/applications/jobs/results/79532106618675910-global-alliance-lead-gsi-and-consulting-partnerships-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/79605303951139526-software-engineer-iii-infrastructure-google-cloud-platforms",
@@ -10123,7 +10125,8 @@
    "10620101": "Principal Finance Manager, EC2 Pricing ",
    "10620355": "Cloud Hardware Development Manager, Machine Learning Annapurna - System Integration",
    "10620612": "Sr. Memory Subsystem Engineer, MLA Technology",
-   "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware"
+   "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware",
+   "3205794": "Sr. ASIC Design Engineer, Cloud-Scale Machine Learning Acceleration team - Annapurna Labs"
   },
   "Apple": {
    "https://jobs.apple.com/en-us/details/114437988/au-manager/locationPicker": "Where we're hiring",
@@ -11790,6 +11793,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/79156374289687238-forward-deployed-engineer-iv-applied-ai-google-cloud": "Forward Deployed Engineer IV, Applied AI, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/79292055527793350-senior-software-engineer-expert-intelligence-search-full-stack": "Senior Software Engineer, Expert Intelligence, Search, Full Stack",
    "https://www.google.com/about/careers/applications/jobs/results/79472586961887942-research-engineer-benchmarking-robotics-deepmind": "Research Engineer, Benchmarking, Robotics, DeepMind",
+   "https://www.google.com/about/careers/applications/jobs/results/79491582528496326-product-solutions-engineer-health-and-home": "Product Solutions Engineer, Health and Home",
    "https://www.google.com/about/careers/applications/jobs/results/79491582528496326-product-solutions-engineer-health-and-home-boulder-sunnyvale-atlanta-or-new-york": "Product Solutions Engineer, Health and Home - Boulder, Sunnyvale, Atlanta or New York",
    "https://www.google.com/about/careers/applications/jobs/results/79532106618675910-global-alliance-lead-gsi-and-consulting-partnerships-google-cloud": "Global Alliance Lead, GSI and Consulting Partnerships, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/79605303951139526-software-engineer-iii-infrastructure-google-cloud-platforms": "Software Engineer III, Infrastructure, Google Cloud Platforms",
@@ -12555,7 +12559,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
