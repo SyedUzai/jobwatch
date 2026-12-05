@@ -1,7 +1,8 @@
 {
  "failures": {
+  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5978,6 +5979,7 @@
    "893398292758",
    "893398300119",
    "893398311676",
+   "893398311997",
    "893398314743",
    "893398314747",
    "893398315214",
@@ -13183,7 +13185,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
@@ -15380,6 +15382,7 @@
    "893398292716": "Senior Software Engineer, Virtualization and Linux Kernel",
    "893398292758": "Senior Software Engineer, AI Infrastructure Solutions",
    "893398311676": "Compiler Software Engineering Intern - Summer 2027",
+   "893398311997": "Agentic AI Engineer Intern - Summer 2027",
    "893398314743": "Senior System Software Engineer - Datacenter Power Management",
    "893398314747": "Engineering Manager, Graphics System Software",
    "893398315214": "Senior Verification Engineer \u2013 High Speed Coherent Interconnect Hub",
