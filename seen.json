@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3375,6 +3375,7 @@
    "/job/US-California-Folsom/GPU-Performance-Engineer_JR0288203",
    "/job/US-California-Folsom/GPU-Validation-Engineer_JR0288212",
    "/job/US-California-Folsom/Graphics-Performance-Content-Validation-Engineer_JR0289422",
+   "/job/US-California-Folsom/Graphics-Software-Development-Engineer_JR0289263",
    "/job/US-California-Folsom/Payroll-Business-Analyst---Intel-Contract-Employee_JR0285691",
    "/job/US-California-Folsom/Product-Marketing-Engineer---Performance-Marketing_JR0288721-1",
    "/job/US-California-Folsom/Senior-Memory-Characterization---Reliability-Engineer_JR0288555",
@@ -8479,6 +8480,7 @@
    "https://careers.rivian.com/careers-home/jobs/39460?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/39816?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/39880?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/40346?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -8623,7 +8625,8 @@
    "https://us-careers-rivian.icims.com/jobs/39454/login",
    "https://us-careers-rivian.icims.com/jobs/39460/login",
    "https://us-careers-rivian.icims.com/jobs/39816/login",
-   "https://us-careers-rivian.icims.com/jobs/39880/login"
+   "https://us-careers-rivian.icims.com/jobs/39880/login",
+   "https://us-careers-rivian.icims.com/jobs/40346/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -12885,6 +12888,7 @@
    "/job/US-California-Folsom/GPU-Performance-Engineer_JR0288203": "GPU Performance Engineer",
    "/job/US-California-Folsom/GPU-Validation-Engineer_JR0288212": "GPU Validation Engineer",
    "/job/US-California-Folsom/Graphics-Performance-Content-Validation-Engineer_JR0289422": "Graphics Performance Content Validation Engineer",
+   "/job/US-California-Folsom/Graphics-Software-Development-Engineer_JR0289263": "Graphics Software Development Engineer",
    "/job/US-California-Folsom/Payroll-Business-Analyst---Intel-Contract-Employee_JR0285691": "Payroll Business Analyst - Intel Contract Employee",
    "/job/US-California-Folsom/Product-Marketing-Engineer---Performance-Marketing_JR0288721-1": "Product Marketing Engineer - Performance Marketing",
    "/job/US-California-Folsom/Senior-Memory-Characterization---Reliability-Engineer_JR0288555": "Senior Memory Characterization & Reliability Engineer",
@@ -17830,6 +17834,7 @@
    "https://careers.rivian.com/careers-home/jobs/39460?lang=en-us&previousLocale=en-US": "Sr. Field Service Technician - Fishers, IN",
    "https://careers.rivian.com/careers-home/jobs/39816?lang=en-us&previousLocale=en-US": "Manufacturing Engineer, Service",
    "https://careers.rivian.com/careers-home/jobs/39880?lang=en-us&previousLocale=en-US": "Early Career - Engineer, Vehicle Compatibility",
+   "https://careers.rivian.com/careers-home/jobs/40346?lang=en-us&previousLocale=en-US": "Sr. Field Service Technician, Night Shift - Fishers, IN",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -17964,7 +17969,8 @@
    "https://us-careers-rivian.icims.com/jobs/39454/login": "Sr. Channel Planner",
    "https://us-careers-rivian.icims.com/jobs/39460/login": "Sr. Field Service Technician - Fishers, IN",
    "https://us-careers-rivian.icims.com/jobs/39816/login": "Manufacturing Engineer, Service",
-   "https://us-careers-rivian.icims.com/jobs/39880/login": "Early Career - Engineer, Vehicle Compatibility"
+   "https://us-careers-rivian.icims.com/jobs/39880/login": "Early Career - Engineer, Vehicle Compatibility",
+   "https://us-careers-rivian.icims.com/jobs/40346/login": "Sr. Field Service Technician, Night Shift - Fishers, IN"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
