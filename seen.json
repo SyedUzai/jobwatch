@@ -1,6 +1,5 @@
 {
  "failures": {
-  "Intel": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -12656,7 +12655,7 @@
    "https://jobs.gem.com/groq/am9icG9zdDp_zJ5HSMs2itPKEUMFQNn7": "Infrastructure Delivery Manager, New Sites",
    "https://jobs.gem.com/groq/am9icG9zdDpcaF9UqzcmzsYLZuFA0BvH": "Staff Software Engineer, Business Systems & Integrations",
    "https://jobs.gem.com/groq/am9icG9zdDpeSFj39G-D5ni7LgaNHkhd": "Platform Engineer, Kubernetes",
-   "https://jobs.gem.com/groq/am9icG9zdDpmFGmRACBEkq0OdEFkGMEe": "Sr. Staff Platform Security Engineer, Confidential Computing",
+   "https://jobs.gem.com/groq/am9icG9zdDpmFGmRACBEkq0OdEFkGMEe": "Sr. Staff Platform Engineer, Confidential Computing",
    "https://jobs.gem.com/groq/am9icG9zdDq0YkeFZl1LdUOAHzhtvHVC": "Regional Inventory Specialist",
    "https://jobs.gem.com/groq/am9icG9zdDq0cklk46yVqcXvf79x6501": "Sr. Privacy Compliance Analyst",
    "https://jobs.gem.com/groq/am9icG9zdDqAUz7G7JlGLHQawWv7Sec2": "Staff/Sr. Staff Forward Deployed Engineer",
@@ -19267,7 +19266,6 @@
  },
  "version": 2,
  "warned": {
-  "Intel": true,
   "SambaNova": true,
   "Samsung": true,
   "Tesla": true,
