@@ -1,10 +1,9 @@
 {
  "failures": {
-  "Broadcom": 3,
-  "Intel": 2,
-  "Marvell": 1,
+  "Broadcom": 2,
+  "Intel": 1,
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -7719,6 +7718,7 @@
    "https://careers.qualcomm.com/careers/job/446720401661",
    "https://careers.qualcomm.com/careers/job/446720403948",
    "https://careers.qualcomm.com/careers/job/446720419951",
+   "https://careers.qualcomm.com/careers/job/446720427463",
    "https://careers.qualcomm.com/careers/job/446720440617",
    "https://careers.qualcomm.com/careers/job/446720449165",
    "https://careers.qualcomm.com/careers/job/446720467358",
@@ -8231,6 +8231,7 @@
    "https://careers.qualcomm.com/careers/job/446722204675",
    "https://careers.qualcomm.com/careers/job/446722205276",
    "https://careers.qualcomm.com/careers/job/446722205292",
+   "https://careers.qualcomm.com/careers/job/446722208738",
    "https://careers.qualcomm.com/careers/job/446722209976",
    "https://careers.qualcomm.com/careers/job/446722220888",
    "https://careers.qualcomm.com/careers/job/446722221279",
@@ -17165,6 +17166,7 @@
    "https://careers.qualcomm.com/careers/job/446720401661": "Staff Engineer - Linux Device Drivers",
    "https://careers.qualcomm.com/careers/job/446720403948": "CPU Post Silicon Power and Performance Engineer, Senior/Staff - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446720419951": "Signal and Power Integrity Engineer, Senior to Staff Level",
+   "https://careers.qualcomm.com/careers/job/446720427463": "Product Test Development Engineer, Senior (QFPROM)",
    "https://careers.qualcomm.com/careers/job/446720440617": "Senior Lead Physical Design Engineer-CPU",
    "https://careers.qualcomm.com/careers/job/446720449165": "Senior Lead Engineer - Linux Kernel Development",
    "https://careers.qualcomm.com/careers/job/446720467358": "Manager, Sourcing",
@@ -17643,6 +17645,7 @@
    "https://careers.qualcomm.com/careers/job/446722203599": "Storage System Validation Engineer",
    "https://careers.qualcomm.com/careers/job/446722203603": "Audio/Voice Systems Engineer (Staff)",
    "https://careers.qualcomm.com/careers/job/446722205292": "Embedded Software Engineer (RTOS Kernel)",
+   "https://careers.qualcomm.com/careers/job/446722208738": "SDET - Software Development Engineer in Test",
    "https://careers.qualcomm.com/careers/job/446722209976": "Automotive Multimedia Audio & DSP Engineer",
    "https://careers.qualcomm.com/careers/job/446722221279": "NoC Interconnect Design Engineer and Architect",
    "https://careers.qualcomm.com/careers/job/446722224773": "5G Cellular Systems Engineer, Staff",
@@ -19261,7 +19264,6 @@
  "warned": {
   "Broadcom": true,
   "Intel": true,
-  "Marvell": true,
   "SambaNova": true,
   "Samsung": true,
   "Tesla": true,
