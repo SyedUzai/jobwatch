@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -728,6 +728,7 @@
    "10520516",
    "10521267",
    "10522799",
+   "10523909",
    "10523913",
    "10524364",
    "10526701",
@@ -1463,7 +1464,9 @@
    "https://jobs.apple.com/en-us/details/200697510-0836/machine-learning-engineer-nlp-personal-intelligence-experiences-piex?team=MLAI",
    "https://jobs.apple.com/en-us/details/200697511-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200697516-0157/senior-product-manager-customer-support-shopping-applications-apple-store-online?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200697523-0157/manufacturing-quality-engineer-mqe-mac-enclosures?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200697523-0836/manufacturing-quality-engineer-mqe-ipad?team=OPMFG",
+   "https://jobs.apple.com/en-us/details/200697523-0836/manufacturing-quality-engineer-mqe-mac-enclosures?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200697529-0157/manager-customer-systems-product-management-apple-store-online?team=CORSV",
    "https://jobs.apple.com/en-us/details/200697542-0836/camera-embedded-software-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697546-0836/staff-distributed-systems-engineer-services-special-projects?team=SFTWR",
@@ -1553,7 +1556,8 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698022-2459/aiml-senior-ml-engineer-responsible-ai-and-safety?team=MLAI",
-   "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200698027-2605/%EF%A3%BF-audio-system-specialist-anc?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -3729,6 +3733,7 @@
    "/job/Santa-Clara-CA/Security-Architect_2605475",
    "/job/Santa-Clara-CA/Senior-Director---Platform-Engineering_2604906",
    "/job/Santa-Clara-CA/Senior-Director--Architecture---Quality---Connectivity-Firmware_2605485",
+   "/job/Santa-Clara-CA/Senior-Director-Product-Line-Management---Co-Packaged-Optics_2605473",
    "/job/Santa-Clara-CA/Senior-Principal--Analog-Design-Engineer_2605436",
    "/job/Santa-Clara-CA/Senior-Principal-Analog-Mixed-Signal-Architect---Optical-Connectivity---Customer-Solutions_2605019",
    "/job/Santa-Clara-CA/Senior-Principal-Digital-IC-Design-Engineer_2601965",
@@ -10388,6 +10393,7 @@
    "10520516": "Sr. ASIC Emulation Engineer \u2013 HW&SW , Amazon Leo",
    "10521267": "Sr. FPGA Engineer, Amazon Leo for Government",
    "10522799": "Software Engineer II - AI/ML, AWS Neuron ",
+   "10523909": "ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
    "10523913": "Sr. ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
    "10524364": "DFT Design Engineer, Machine Learning Acceleration",
    "10526701": "Senior ML Kernel Performance Engineer",
@@ -11102,7 +11108,9 @@
    "https://jobs.apple.com/en-us/details/200697510-0836/machine-learning-engineer-nlp-personal-intelligence-experiences-piex?team=MLAI": "Machine Learning Engineer, NLP, Personal Intelligence & Experiences (PIEx)",
    "https://jobs.apple.com/en-us/details/200697511-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG": "Global Supply Manager (GSM) - Mechanical Enclosures",
    "https://jobs.apple.com/en-us/details/200697516-0157/senior-product-manager-customer-support-shopping-applications-apple-store-online?team=CORSV": "Senior Product Manager, Customer Support Shopping Applications, Apple Store Online",
+   "https://jobs.apple.com/en-us/details/200697523-0157/manufacturing-quality-engineer-mqe-mac-enclosures?team=OPMFG": "Manufacturing Quality Engineer (MQE) - Mac Enclosures",
    "https://jobs.apple.com/en-us/details/200697523-0836/manufacturing-quality-engineer-mqe-ipad?team=OPMFG": "Manufacturing Quality Engineer (MQE) - iPad",
+   "https://jobs.apple.com/en-us/details/200697523-0836/manufacturing-quality-engineer-mqe-mac-enclosures?team=OPMFG": "Manufacturing Quality Engineer (MQE) - Mac Enclosures",
    "https://jobs.apple.com/en-us/details/200697529-0157/manager-customer-systems-product-management-apple-store-online?team=CORSV": "Manager, Customer Systems Product Management, Apple Store Online",
    "https://jobs.apple.com/en-us/details/200697542-0836/camera-embedded-software-engineer?team=HRDWR": "Camera Embedded Software Engineer",
    "https://jobs.apple.com/en-us/details/200697546-0836/staff-distributed-systems-engineer-services-special-projects?team=SFTWR": "Staff Distributed Systems Engineer - Services Special Projects",
@@ -11192,7 +11200,8 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR": "Senior Security Analyst - Apple Services Engineering",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR": "Senior Engineering Manager, IS&T Enablement Engineering",
    "https://jobs.apple.com/en-us/details/200698022-2459/aiml-senior-ml-engineer-responsible-ai-and-safety?team=MLAI": "AIML - Senior ML Engineer, Responsible AI and Safety",
-   "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR": "Incubation Software Engineer - Proactive"
+   "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR": "Incubation Software Engineer - Proactive",
+   "https://jobs.apple.com/en-us/details/200698027-2605/%EF%A3%BF-audio-system-specialist-anc?team=HRDWR": "\uf8ff Audio System Specialist - ANC"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -13174,7 +13183,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
@@ -13198,6 +13207,7 @@
    "/job/Santa-Clara-CA/Security-Architect_2605475": "Security Architect",
    "/job/Santa-Clara-CA/Senior-Director---Platform-Engineering_2604906": "Senior Director - Platform Engineering",
    "/job/Santa-Clara-CA/Senior-Director--Architecture---Quality---Connectivity-Firmware_2605485": "Senior Director, Architecture & Quality \u2013 Connectivity Firmware",
+   "/job/Santa-Clara-CA/Senior-Director-Product-Line-Management---Co-Packaged-Optics_2605473": "Senior Director Product Line Management - Co-Packaged Optics",
    "/job/Santa-Clara-CA/Senior-Principal--Analog-Design-Engineer_2605436": "Senior Principal, Analog Design Engineer",
    "/job/Santa-Clara-CA/Senior-Principal-Analog-Mixed-Signal-Architect---Optical-Connectivity---Customer-Solutions_2605019": "Senior Principal Analog/Mixed-Signal Architect \u2013 Optical Connectivity & Customer Solutions",
    "/job/Santa-Clara-CA/Senior-Principal-Digital-IC-Design-Engineer_2601965": "Senior Principal Digital IC Design Engineer",
