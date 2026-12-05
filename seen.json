@@ -1,8 +1,8 @@
 {
  "failures": {
-  "Broadcom": 1,
+  "Intel": 1,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1714,6 +1714,7 @@
    "https://careers.arm.com/job/manchester/ip-system-power-analysis-and-optimization-engineer/33099/102327397936",
    "https://careers.arm.com/job/munich/senior-firmware-developer/33099/100299716416",
    "https://careers.arm.com/job/noida/design-engineer/33099/101981144672",
+   "https://careers.arm.com/job/noida/staff-engineer/33099/103862869072",
    "https://careers.arm.com/job/raanana/staff-ml-hw-modelling-engineer/33099/100031426656",
    "https://careers.arm.com/job/san-diego/soc-security-architect/33099/102659328320",
    "https://careers.arm.com/job/san-jose/c-suite-it-technical-support-engineer-manager/33099/103739211408",
@@ -11419,6 +11420,7 @@
    "https://careers.arm.com/job/manchester/ip-system-power-analysis-and-optimization-engineer/33099/102327397936": "IP/System Power Analysis and Optimization Engineer",
    "https://careers.arm.com/job/munich/senior-firmware-developer/33099/100299716416": "Senior Firmware Developer",
    "https://careers.arm.com/job/noida/design-engineer/33099/101981144672": "Design Engineer",
+   "https://careers.arm.com/job/noida/staff-engineer/33099/103862869072": "Staff Engineer",
    "https://careers.arm.com/job/raanana/staff-ml-hw-modelling-engineer/33099/100031426656": "Staff ML HW Modelling Engineer",
    "https://careers.arm.com/job/san-diego/soc-security-architect/33099/102659328320": "SoC Security Architect",
    "https://careers.arm.com/job/san-jose/c-suite-it-technical-support-engineer-manager/33099/103739211408": "C-Suite IT Technical Support Engineer Manager",
@@ -19261,7 +19263,6 @@
  },
  "version": 2,
  "warned": {
-  "Broadcom": true,
   "SambaNova": true,
   "Samsung": true,
   "Tesla": true,
