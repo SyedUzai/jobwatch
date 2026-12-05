@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1562,6 +1562,7 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698013-0836/asic-design-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698022-2459/aiml-senior-ml-engineer-responsible-ai-and-safety?team=MLAI",
    "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698027-2605/%EF%A3%BF-audio-system-specialist-anc?team=HRDWR",
@@ -11221,6 +11222,7 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR": "Senior Security Analyst - Apple Services Engineering",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR": "Senior Engineering Manager, IS&T Enablement Engineering",
    "https://jobs.apple.com/en-us/details/200698013-0836/asic-design-engineer?team=HRDWR": "ASIC Design Engineer",
+   "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR": "Systems Software Engineer, Vision Products Team",
    "https://jobs.apple.com/en-us/details/200698022-2459/aiml-senior-ml-engineer-responsible-ai-and-safety?team=MLAI": "AIML - Senior ML Engineer, Responsible AI and Safety",
    "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR": "Incubation Software Engineer - Proactive",
    "https://jobs.apple.com/en-us/details/200698027-2605/%EF%A3%BF-audio-system-specialist-anc?team=HRDWR": "\uf8ff Audio System Specialist - ANC",
@@ -13212,7 +13214,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
