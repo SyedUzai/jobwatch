@@ -1,9 +1,9 @@
 {
  "failures": {
-  "Intel": 2,
-  "Marvell": 1,
+  "Intel": 3,
+  "Marvell": 2,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -19264,6 +19264,7 @@
  },
  "version": 2,
  "warned": {
+  "Intel": true,
   "SambaNova": true,
   "Samsung": true,
   "Tesla": true,
