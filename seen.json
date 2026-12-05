@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Intel": 1,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -11733,7 +11732,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Technician-Machinery---Equip-C-Shift_R028067": "Mfg Technician Machinery & Equip C Shift",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B7/Agentic-AI-Architect_R027125-1": "Agentic AI Architect",
