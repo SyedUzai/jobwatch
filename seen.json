@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1703,6 +1703,7 @@
    "https://careers.arm.com/job/hsinchu/staff-applications-engineer/33099/91578530592",
    "https://careers.arm.com/job/lund/2027-master-thesis-projects-in-ml-hardware-verification-lund/33099/102324964592",
    "https://careers.arm.com/job/lund/compiler-engineer-machine-learning/33099/94847322016",
+   "https://careers.arm.com/job/lund/graduate-gpu-hardware-verification-engineer/33099/104249342384",
    "https://careers.arm.com/job/lund/graduate-machine-learning-engineer-central-technology/33099/102539121824",
    "https://careers.arm.com/job/lund/graduate-ml-hardware-modelling-engineer/33099/102539121840",
    "https://careers.arm.com/job/lund/graduate-ml-hardware-power-and-performance-engineer/33099/102539121872",
@@ -11423,6 +11424,7 @@
    "https://careers.arm.com/job/hsinchu/staff-applications-engineer/33099/91578530592": "Staff Applications Engineer",
    "https://careers.arm.com/job/lund/2027-master-thesis-projects-in-ml-hardware-verification-lund/33099/102324964592": "2027 Master Thesis Projects in ML Hardware Verification Lund",
    "https://careers.arm.com/job/lund/compiler-engineer-machine-learning/33099/94847322016": "Compiler Engineer (Machine Learning)",
+   "https://careers.arm.com/job/lund/graduate-gpu-hardware-verification-engineer/33099/104249342384": "Graduate GPU Hardware Verification Engineer",
    "https://careers.arm.com/job/lund/graduate-machine-learning-engineer-central-technology/33099/102539121824": "Graduate Machine Learning Engineer - Central Technology",
    "https://careers.arm.com/job/lund/graduate-ml-hardware-modelling-engineer/33099/102539121840": "Graduate ML Hardware Modelling Engineer",
    "https://careers.arm.com/job/lund/graduate-ml-hardware-power-and-performance-engineer/33099/102539121872": "Graduate ML Hardware Power and Performance Engineer",
