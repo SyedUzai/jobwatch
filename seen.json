@@ -1,5 +1,8 @@
 {
  "failures": {
+  "Broadcom": 1,
+  "Intel": 1,
+  "Marvell": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -1686,6 +1689,7 @@
    "https://careers.arm.com/job/cambridge/staff-ai-solutions-specialist/33099/100391233328",
    "https://careers.arm.com/job/cambridge/staff-applications-engineer/33099/92926545808",
    "https://careers.arm.com/job/cambridge/staff-architecture-formal-engineer/33099/89039360960",
+   "https://careers.arm.com/job/cambridge/staff-full-stack-software-engineer/33099/98737345856",
    "https://careers.arm.com/job/cambridge/staff-machine-learning-framework-runtime-software-engineer/33099/103112026752",
    "https://careers.arm.com/job/cambridge/staff-private-cloud-engineer/33099/97522546064",
    "https://careers.arm.com/job/cambridge/staff-software-engineer-ml-tooling/33099/103695697808",
@@ -11409,6 +11413,7 @@
    "https://careers.arm.com/job/cambridge/staff-ai-solutions-specialist/33099/100391233328": "Staff AI Solutions specialist",
    "https://careers.arm.com/job/cambridge/staff-applications-engineer/33099/92926545808": "Staff Applications Engineer",
    "https://careers.arm.com/job/cambridge/staff-architecture-formal-engineer/33099/89039360960": "Staff Architecture Formal Engineer",
+   "https://careers.arm.com/job/cambridge/staff-full-stack-software-engineer/33099/98737345856": "Staff Full Stack Software Engineer",
    "https://careers.arm.com/job/cambridge/staff-machine-learning-framework-runtime-software-engineer/33099/103112026752": "Staff Machine Learning Framework/Runtime Software Engineer",
    "https://careers.arm.com/job/cambridge/staff-private-cloud-engineer/33099/97522546064": "Staff Private Cloud Engineer",
    "https://careers.arm.com/job/cambridge/staff-software-engineer-ml-tooling/33099/103695697808": "Staff Software Engineer - ML Tooling",
