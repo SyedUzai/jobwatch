@@ -1,5 +1,6 @@
 {
  "failures": {
+  "Intel": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -7746,6 +7747,7 @@
    "https://careers.qualcomm.com/careers/job/446720558593",
    "https://careers.qualcomm.com/careers/job/446720577879",
    "https://careers.qualcomm.com/careers/job/446720589759",
+   "https://careers.qualcomm.com/careers/job/446720634233",
    "https://careers.qualcomm.com/careers/job/446720642084",
    "https://careers.qualcomm.com/careers/job/446720655462",
    "https://careers.qualcomm.com/careers/job/446720662304",
@@ -17205,6 +17207,7 @@
    "https://careers.qualcomm.com/careers/job/446720558593": "Linux Platform & HLOS Stack Developer, Senior/Staff - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446720577879": "Machine Learning Engineer, Frameworks & Performance (New Grad to Principal level)",
    "https://careers.qualcomm.com/careers/job/446720589759": "Principal Chipset Project Engineer \u2013 Hardware PCB/Platform Systems for Personal Compute (PC)",
+   "https://careers.qualcomm.com/careers/job/446720634233": "Sr. Product and Test Engineer",
    "https://careers.qualcomm.com/careers/job/446720642084": "RISCV Infra System IP DV - Sr Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446720662304": "LLM Serving Engineer (Cloud AI Engineering), Senior / Staff Engineer - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446720662989": "SW Engineer, Sr Staff - LLM Serving (Cloud AI) - Cork, Ireland",
