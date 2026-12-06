@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -7549,6 +7549,7 @@
    "https://careers.qualcomm.com/careers/job/446718593091",
    "https://careers.qualcomm.com/careers/job/446718594339",
    "https://careers.qualcomm.com/careers/job/446718619817",
+   "https://careers.qualcomm.com/careers/job/446718621803",
    "https://careers.qualcomm.com/careers/job/446718635551",
    "https://careers.qualcomm.com/careers/job/446718658373",
    "https://careers.qualcomm.com/careers/job/446718668666",
@@ -7665,6 +7666,7 @@
    "https://careers.qualcomm.com/careers/job/446719885918",
    "https://careers.qualcomm.com/careers/job/446719899052",
    "https://careers.qualcomm.com/careers/job/446719899553",
+   "https://careers.qualcomm.com/careers/job/446719901848",
    "https://careers.qualcomm.com/careers/job/446719921318",
    "https://careers.qualcomm.com/careers/job/446719923109",
    "https://careers.qualcomm.com/careers/job/446719928421",
@@ -17021,6 +17023,7 @@
    "https://careers.qualcomm.com/careers/job/446718593091": "CPU Performance Research Engineer",
    "https://careers.qualcomm.com/careers/job/446718594339": "RTL Design Engineer, Sr Staff",
    "https://careers.qualcomm.com/careers/job/446718619817": "Senior Staff Engineer - Linux Kernel Development (System Cache/MPAM)",
+   "https://careers.qualcomm.com/careers/job/446718621803": "CPU RTL Design - Sr Eng/Lead/Staff/Sr Staff",
    "https://careers.qualcomm.com/careers/job/446718635551": "RTL Design(Peripheral)-Sr Staff/Principal Engineer",
    "https://careers.qualcomm.com/careers/job/446718658373": "Microcontroller Sub-System Design Engineer/ Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446718668666": "NPU/AI Processor Synthesis (Design implementation) - Staff Engineer",
@@ -17137,6 +17140,7 @@
    "https://careers.qualcomm.com/careers/job/446719885918": "Senior Software Application Test Engineer - IoT Camera System / Embedded Linux",
    "https://careers.qualcomm.com/careers/job/446719899052": "Senior Full Stack Software Engineer \u2013 CAD Infrastructure Team",
    "https://careers.qualcomm.com/careers/job/446719899553": "SoC Performance Architect (Server CPU) - PhD New Grads Welcome!",
+   "https://careers.qualcomm.com/careers/job/446719901848": "RTL(NOC)Design-Sr Lead/Staff",
    "https://careers.qualcomm.com/careers/job/446719921318": "CPU Server Physical Design Timing Engineer",
    "https://careers.qualcomm.com/careers/job/446719923109": "EM Design Engineer",
    "https://careers.qualcomm.com/careers/job/446719928421": "Test Engineer \u2013 HSIO ATE Test Development & Characterization, Engineer to Senior Engineer",
