@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3451,6 +3451,7 @@
    "/job/US-Oregon-Hillsboro/Development-Tools-Software-Engineer_JR0289621",
    "/job/US-Oregon-Hillsboro/Ethernet-System-Integration-Engineer_JR0287496",
    "/job/US-Oregon-Hillsboro/Forward-Deployed-Engineer-Agentic-AI_JR0289535-1",
+   "/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617",
@@ -13024,6 +13025,7 @@
    "/job/US-Oregon-Hillsboro/Development-Tools-Software-Engineer_JR0289621": "Development Tools Software Engineer",
    "/job/US-Oregon-Hillsboro/Ethernet-System-Integration-Engineer_JR0287496": "Ethernet System Integration Engineer",
    "/job/US-Oregon-Hillsboro/Forward-Deployed-Engineer-Agentic-AI_JR0289535-1": "Forward Deployed Engineer Agentic AI",
+   "/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517": "GPU Compiler Engineering Intern",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598": "Intel Foundry Device Infrastructure Development Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572": "Intel Foundry LTD Product Yield Development Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617": "Module Development Engineer (Ph.D.) - Intel Foundry",
