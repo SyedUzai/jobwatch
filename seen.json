@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5673,6 +5673,7 @@
    "893396498365",
    "893396499127",
    "893396513197",
+   "893396516907",
    "893396517838",
    "893396517878",
    "893396518419",
@@ -13267,6 +13268,7 @@
    "/job/Pavia-Italy/Senior-Firmware-Engineer_2605483": "Senior Firmware Engineer",
    "/job/Petah-Tikva/AI-research-intern_2605267": "AI research intern",
    "/job/Petah-Tikva/Director--Physical-Design_2605418": "Physical Design Director",
+   "/job/Petah-Tikva/Software-Firmware-Engineering_2604496": "Software/Firmware Engineering Intern",
    "/job/SG---Singapore/Optical-Engineer--Advanced-Photonic-IC-Development_2604896": "Optical Principal Engineer, Advanced Photonic IC Development",
    "/job/SG---Singapore/Product-Engineer-Intern---Bachelor-s-Degree-Summer-2027_2604978": "Product Engineer Intern - Bachelor's Degree Summer 2027",
    "/job/San-Diego-CA/Director--Partner-Marketing_2605343": "Director, Partner Marketing",
@@ -15156,6 +15158,7 @@
    "893396498365": "RTL Power Optimization Engineer \u2013 New College Grad 2026",
    "893396499127": "Senior Compiler Engineer \u2013 Rust GPU",
    "893396513197": "Senior Networking IC Test Engineering Program Manager",
+   "893396516907": "Senior Chip Design Engineer",
    "893396517838": "Senior System Software Engineer -  Halos",
    "893396517878": "Senior System Software Engineer -  Halos Core and Robotics Platform",
    "893396518419": "Senior MGX Ecosystem Engineer",
