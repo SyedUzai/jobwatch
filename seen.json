@@ -1,7 +1,8 @@
 {
  "failures": {
+  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -8375,6 +8376,7 @@
    "https://careers.qualcomm.com/careers/job/446722456368",
    "https://careers.qualcomm.com/careers/job/446722457357",
    "https://careers.qualcomm.com/careers/job/446722458321",
+   "https://careers.qualcomm.com/careers/job/446722458331",
    "https://careers.qualcomm.com/careers/job/446722469767",
    "https://careers.qualcomm.com/careers/job/446722471400",
    "https://careers.qualcomm.com/careers/job/446722472635",
@@ -17837,6 +17839,7 @@
    "https://careers.qualcomm.com/careers/job/446722456368": "Design Verification Engineer",
    "https://careers.qualcomm.com/careers/job/446722457357": "RTL Design Engineer (WRD)-Sr Eng/Sr Lead",
    "https://careers.qualcomm.com/careers/job/446722458321": "Senior Camera Firmware Engineer",
+   "https://careers.qualcomm.com/careers/job/446722458331": "Camera Firmware Engineer",
    "https://careers.qualcomm.com/careers/job/446722469767": "Embedded Real Time Operating System Senior Software Engineer (QuRT OS, Zephyr)",
    "https://careers.qualcomm.com/careers/job/446722471400": "Senior ServiceNow Developer",
    "https://careers.qualcomm.com/careers/job/446722472635": "Senior System/SoC Architect \u2013 Display",
