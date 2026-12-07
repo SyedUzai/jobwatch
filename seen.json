@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -6366,6 +6366,8 @@
    "893399111542",
    "893399111558",
    "893399116026",
+   "893399128209",
+   "893399128212",
    "https://jobs.nvidia.com/careers/job/893391504263",
    "https://jobs.nvidia.com/careers/job/893392262739",
    "https://jobs.nvidia.com/careers/job/893392589950",
@@ -15866,6 +15868,8 @@
    "893399111542": "Solutions Architect, InfiniBand and NVLink - NVIS",
    "893399111558": "Senior Designer - Agentic AI",
    "893399116026": "Technical Marketing Engineer - Molecular Dynamics and Computational Chemistry",
+   "893399128209": "Senior DFT Design Engineer",
+   "893399128212": "Senior Software Solutions Architect, NVIS",
    "https://jobs.nvidia.com/careers/job/893391504263": "Power Architecture Engineer",
    "https://jobs.nvidia.com/careers/job/893392262739": "Senior PCB Design Layout Engineer",
    "https://jobs.nvidia.com/careers/job/893392589950": "Power Architecture Engineer",
@@ -19326,6 +19330,7 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
+  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
