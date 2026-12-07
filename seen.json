@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5919,6 +5919,7 @@
    "893397888673",
    "893397893990",
    "893397902902",
+   "893397913207",
    "893397913224",
    "893397913225",
    "893397926117",
@@ -14962,7 +14963,7 @@
    "893393994881": "Principal Datacenter HSIO Engineer",
    "893393995118": "Senior Systems Software Engineer - Deep Learning Solutions",
    "893393995133": "HPC Operations Engineer - EDA Infrastructure",
-   "893394034598": "Senior Product Architect, Storage",
+   "893394034598": "Senior Product Architect - Data Center & Networking",
    "893394087504": "Senior Circuit Design Engineer",
    "893394096741": "Senior Signal Integrity Engineer",
    "893394111963": "Senior Software Engineer, Metrics and Evaluation - Autonomous Vehicles",
@@ -15424,6 +15425,7 @@
    "893397888673": "System Optic PHY Engineer",
    "893397893990": "ASIC Design Engineer - New College Grad 2027",
    "893397902902": "Engineering Manager, Math Libraries Consumer and Embedded Platforms",
+   "893397913207": "Solutions Architect - AI Factory, South Africa",
    "893397913224": "Senior Storage Infrastructure Software Engineer - EDA Infrastructure",
    "893397913225": "Senior Manager, Silicon Speed Productization \u2014 Silicon Co-Design Group",
    "893397926117": "Senior Technical Program Manager \u2013 DFX Software Methodology",
