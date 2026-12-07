@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -429,6 +429,7 @@
    "https://careers.amd.com/careers-home/jobs/107875?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/108204?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/108303?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/108930?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/84941?lang=en-us",
@@ -647,6 +648,7 @@
    "https://global-external-amd.icims.com/jobs/107215/login",
    "https://global-external-amd.icims.com/jobs/107248/login",
    "https://global-external-amd.icims.com/jobs/108204/login",
+   "https://global-external-amd.icims.com/jobs/108930/login",
    "https://global-external-amd.icims.com/jobs/78139/login",
    "https://global-external-amd.icims.com/jobs/86851/login",
    "https://global-external-amd.icims.com/jobs/87968/login",
@@ -10216,6 +10218,7 @@
    "https://careers.amd.com/careers-home/jobs/107875?lang=en-us": "Sr. System Software & Solution Engineer (Open Platforms)",
    "https://careers.amd.com/careers-home/jobs/108204?lang=en-us": "Physical Design Lead(High Speed IP's)",
    "https://careers.amd.com/careers-home/jobs/108303?lang=en-us": "FPGA Routing Software Engineer",
+   "https://careers.amd.com/careers-home/jobs/108930?lang=en-us": "Senior Staff SOC DFx Verification Engineer",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us": "Lead HPC & AI Performance Engineer",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us": "Physical Design Engineer",
    "https://careers.amd.com/careers-home/jobs/84941?lang=en-us": "Principal Modeling Architect - DC GPU",
@@ -10428,6 +10431,7 @@
    "https://global-external-amd.icims.com/jobs/107215/login": "System Level Debug Engineer",
    "https://global-external-amd.icims.com/jobs/107248/login": "Silicon Design Engineer",
    "https://global-external-amd.icims.com/jobs/108204/login": "Physical Design Lead(High Speed IP's)",
+   "https://global-external-amd.icims.com/jobs/108930/login": "Senior Staff SOC DFx Verification Engineer",
    "https://global-external-amd.icims.com/jobs/78139/login": "Lead HPC & AI Performance Engineer",
    "https://global-external-amd.icims.com/jobs/86851/login": "Principal Cache RTL Design - CPU Team",
    "https://global-external-amd.icims.com/jobs/87968/login": "Lead/Staff AI/ML Validation Engineer (GPU/Runtime)",
