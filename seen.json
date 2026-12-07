@@ -1,7 +1,6 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -19306,7 +19305,6 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
