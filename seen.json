@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -234,6 +235,7 @@
    "https://careers-amd.icims.com/jobs/108303/login",
    "https://careers-amd.icims.com/jobs/108369/login",
    "https://careers-amd.icims.com/jobs/108435/login",
+   "https://careers-amd.icims.com/jobs/109263/login",
    "https://careers-amd.icims.com/jobs/109392/login",
    "https://careers-amd.icims.com/jobs/84941/login",
    "https://careers-amd.icims.com/jobs/86676/login",
@@ -453,6 +455,7 @@
    "https://careers.amd.com/careers-home/jobs/108369?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/108435?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/108930?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/109263?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109392?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us",
@@ -1615,6 +1618,7 @@
    "https://jobs.apple.com/en-us/details/200697828-0157/quality-project-manager?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697832-3577/account-manager-apple-news-ad-sales?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697840-0836/technical-program-manager-epitaxy?team=OPMFG",
+   "https://jobs.apple.com/en-us/details/200697851-3337/senior-software-engineer-agentic-triage-and-tooling?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697855-0836/principal-ml-engineer-search-knowledge-applications?team=MLAI",
    "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR",
@@ -1677,8 +1681,10 @@
    "https://jobs.apple.com/en-us/details/200698210-3543/wireless-product-validation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698269-0836/integration-specialist-manager-apple-ads?team=MKTG",
-   "https://jobs.apple.com/en-us/details/200698269-2459/integration-specialist-manager-apple-ads?team=MKTG"
+   "https://jobs.apple.com/en-us/details/200698269-2459/integration-specialist-manager-apple-ads?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200698293-0836/agentic-memory-tools-engineer-development-experience-pa-t?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -3361,6 +3367,7 @@
    "/job/India-Bangalore/Pre-Silicon-Verification---Emulation-Engineer_JR0289719",
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483",
    "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952",
+   "/job/India-Bangalore/Senior-Physical-Design-Engineer_JR0289738",
    "/job/India-Bangalore/Senior-Platform-Hardware-Design-Engineer_JR0288291",
    "/job/India-Bangalore/Senior-STA-Engineer_JR0289372",
    "/job/India-Bangalore/Senior-Timing-Signoff-Engineer--STA-Lead-_JR0289543",
@@ -3603,6 +3610,7 @@
    "/job/US-Arizona-Phoenix/Senior-Supply-Chain-Technical-Analyst_JR0289656",
    "/job/US-Arizona-Phoenix/Signal-Integrity-Engineering-Intern_JR0289449",
    "/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Architect_JR0287863",
+   "/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0289142",
    "/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627",
    "/job/US-Arizona-Phoenix/Substrate-Quality-and-Reliability-Engineer_JR0289463",
    "/job/US-Arizona-Phoenix/Transport-Media-and-Materials-Engineer_JR0289883",
@@ -3661,6 +3669,7 @@
    "/job/US-New-Mexico-Albuquerque/New-Mexico-WPM-Manufacturing-Technician-Internship_JR0285454",
    "/job/US-New-Mexico-Albuquerque/New-Mexico-Wafer-Packaging-Manufacturing-Advanced-Packaging-Die-Pick-Engineering-Group-Leader_JR0288867",
    "/job/US-New-Mexico-Albuquerque/Semiconductor-Quality---Reliability-Technician_JR0288557",
+   "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Module-Development-Engineer_JR0289436",
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Module-Engineer_JR0289435",
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Wafer-Level-Test-Development-Engineer_JR0289105",
    "/job/US-New-Mexico-Albuquerque/Sort-Probe-Card-Module-Engineer_JR0288385",
@@ -3736,6 +3745,7 @@
    "/job/US-Oregon-Hillsboro/Senior-RET-Software-Research-Engineer-Scientist_JR0289035",
    "/job/US-Oregon-Hillsboro/Senior-Software-Engineer_JR0289454",
    "/job/US-Oregon-Hillsboro/Senior-Staff-Foundry-Customer-Engineer_JR0289642",
+   "/job/US-Oregon-Hillsboro/Senior-Technical-Leader--Wet-Etch---Cleans--Logic-Technology-Development---Intel-Foundry_JR0289939",
    "/job/US-Oregon-Hillsboro/Senior-Tool-Install-Structural-Engineer_JR0288569",
    "/job/US-Oregon-Hillsboro/Senior-Wet-Etch-Manufacturing-Development-Engineer_JR0282069-1",
    "/job/US-Oregon-Hillsboro/Server-Architect_JR0288718",
@@ -8754,7 +8764,8 @@
    "https://careers.qualcomm.com/careers/job/446722529600",
    "https://careers.qualcomm.com/careers/job/446722535554",
    "https://careers.qualcomm.com/careers/job/446722543808",
-   "https://careers.qualcomm.com/careers/job/446722544428"
+   "https://careers.qualcomm.com/careers/job/446722544428",
+   "https://careers.qualcomm.com/careers/job/446722548033"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -10431,6 +10442,7 @@
    "https://careers-amd.icims.com/jobs/108303/login": "FPGA Routing Software Engineer",
    "https://careers-amd.icims.com/jobs/108369/login": "Design Verification Engineer - HBM",
    "https://careers-amd.icims.com/jobs/108435/login": "Silicon Design Engineer: Hardware-Software Co-Design",
+   "https://careers-amd.icims.com/jobs/109263/login": "Staff Firmware Engineer",
    "https://careers-amd.icims.com/jobs/109392/login": "AI Cluster Program Manager",
    "https://careers-amd.icims.com/jobs/84941/login": "Principal Modeling Architect - DC GPU",
    "https://careers-amd.icims.com/jobs/86676/login": "Design Verification Engineer, Infinity Fabric and Chiplet Interconnect",
@@ -10645,6 +10657,7 @@
    "https://careers.amd.com/careers-home/jobs/108369?lang=en-us": "Design Verification Engineer - HBM",
    "https://careers.amd.com/careers-home/jobs/108435?lang=en-us": "Silicon Design Engineer: Hardware-Software Co-Design",
    "https://careers.amd.com/careers-home/jobs/108930?lang=en-us": "Senior Staff SOC DFx Verification Engineer",
+   "https://careers.amd.com/careers-home/jobs/109263?lang=en-us": "Staff Firmware Engineer",
    "https://careers.amd.com/careers-home/jobs/109392?lang=en-us": "AI Cluster Program Manager",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us": "Lead HPC & AI Performance Engineer",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us": "Physical Design Engineer",
@@ -11777,6 +11790,7 @@
    "https://jobs.apple.com/en-us/details/200697828-0157/quality-project-manager?team=SLDEV": "Quality Project Manager",
    "https://jobs.apple.com/en-us/details/200697832-3577/account-manager-apple-news-ad-sales?team=SLDEV": "Account Manager, Apple News Ad Sales",
    "https://jobs.apple.com/en-us/details/200697840-0836/technical-program-manager-epitaxy?team=OPMFG": "Technical Program Manager- Epitaxy",
+   "https://jobs.apple.com/en-us/details/200697851-3337/senior-software-engineer-agentic-triage-and-tooling?team=SFTWR": "Senior Software Engineer: Agentic Triage and Tooling",
    "https://jobs.apple.com/en-us/details/200697855-0836/principal-ml-engineer-search-knowledge-applications?team=MLAI": "Principal ML Engineer, Search & Knowledge Applications",
    "https://jobs.apple.com/en-us/details/200697861-0365/embedded-software-engineer-vision-products-software?team=SFTWR": "Embedded Software Engineer, Vision Products Software",
    "https://jobs.apple.com/en-us/details/200697861-3956/embedded-software-engineer-vision-products-software?team=SFTWR": "Embedded Software Engineer, Vision Products Software",
@@ -11839,8 +11853,10 @@
    "https://jobs.apple.com/en-us/details/200698210-3543/wireless-product-validation-engineer?team=HRDWR": "Wireless Product Validation Engineer",
    "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=HRDWR": "Wireless System Engineer (Ranging and Sensing)",
    "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=MLAI": "Senior Machine Learning Engineer - Ads Auction",
+   "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR": "Software Engineer, Production Systems",
    "https://jobs.apple.com/en-us/details/200698269-0836/integration-specialist-manager-apple-ads?team=MKTG": "Integration Specialist Manager, Apple Ads",
-   "https://jobs.apple.com/en-us/details/200698269-2459/integration-specialist-manager-apple-ads?team=MKTG": "Integration Specialist Manager, Apple Ads"
+   "https://jobs.apple.com/en-us/details/200698269-2459/integration-specialist-manager-apple-ads?team=MKTG": "Integration Specialist Manager, Apple Ads",
+   "https://jobs.apple.com/en-us/details/200698293-0836/agentic-memory-tools-engineer-development-experience-pa-t?team=SFTWR": "Agentic Memory Tools Engineer, Development Experience - PA&T"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -13396,6 +13412,7 @@
    "/job/India-Bangalore/Pre-Silicon-Verification---Emulation-Engineer_JR0289719": "Pre-Silicon Verification / Emulation Engineer",
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483": "Product Quality and Reliability Engineer",
    "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952": "SOC Functional Validation Engineer",
+   "/job/India-Bangalore/Senior-Physical-Design-Engineer_JR0289738": "Senior Physical Design Engineer",
    "/job/India-Bangalore/Senior-Platform-Hardware-Design-Engineer_JR0288291": "Senior Platform Hardware Design Engineer",
    "/job/India-Bangalore/Senior-Timing-Signoff-Engineer--STA-Lead-_JR0289543": "Senior Timing Signoff Engineer (STA Lead)",
    "/job/India-Bangalore/Silicon-Design-Verification-Engineer_JR0288280": "Silicon Design Verification Engineer",
@@ -13617,6 +13634,7 @@
    "/job/US-Arizona-Phoenix/Senior-Supply-Chain-Engineer_JR0289473": "Senior Supply Chain Engineer",
    "/job/US-Arizona-Phoenix/Senior-Supply-Chain-Technical-Analyst_JR0289656": "Senior Supply Chain Technical Analyst",
    "/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Architect_JR0287863": "Silicon Packaging Design Architect",
+   "/job/US-Arizona-Phoenix/Silicon-Packaging-Design-Engineer_JR0289142": "Silicon Packaging Design Engineer",
    "/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627": "Software Application Development Engineer",
    "/job/US-Arizona-Phoenix/Substrate-Quality-and-Reliability-Engineer_JR0289463": "Substrate Quality and Reliability Engineer",
    "/job/US-Arizona-Phoenix/Transport-Media-and-Materials-Engineer_JR0289883": "Transport Media and Materials Engineer",
@@ -13673,6 +13691,7 @@
    "/job/US-New-Mexico-Albuquerque/New-Mexico-WPM-Manufacturing-Technician-Internship_JR0285454": "New Mexico WPM Manufacturing Technician Internship",
    "/job/US-New-Mexico-Albuquerque/New-Mexico-Wafer-Packaging-Manufacturing-Advanced-Packaging-Die-Pick-Engineering-Group-Leader_JR0288867": "New Mexico Wafer Packaging Manufacturing Advanced Packaging Die Pick Engineering Group Leader",
    "/job/US-New-Mexico-Albuquerque/Semiconductor-Quality---Reliability-Technician_JR0288557": "Semiconductor Quality & Reliability Technician",
+   "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Module-Development-Engineer_JR0289436": "Silicon Photonics Module Development Engineer",
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Module-Engineer_JR0289435": "Silicon Photonics Module Engineer",
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Wafer-Level-Test-Development-Engineer_JR0289105": "Silicon Photonics Wafer Level Test Development Engineer",
    "/job/US-New-Mexico-Albuquerque/Sort-Probe-Card-Module-Engineer_JR0288385": "Sort Probe Card Module Engineer",
@@ -13745,6 +13764,7 @@
    "/job/US-Oregon-Hillsboro/Senior-RET-Software-Research-Engineer-Scientist_JR0289035": "Senior RET Software Research Engineer/Scientist",
    "/job/US-Oregon-Hillsboro/Senior-Software-Engineer_JR0289454": "Senior Software Engineer",
    "/job/US-Oregon-Hillsboro/Senior-Staff-Foundry-Customer-Engineer_JR0289642": "Senior Staff Foundry Customer Engineer",
+   "/job/US-Oregon-Hillsboro/Senior-Technical-Leader--Wet-Etch---Cleans--Logic-Technology-Development---Intel-Foundry_JR0289939": "Senior Technical Leader, Wet Etch & Cleans, Logic Technology Development - Intel Foundry",
    "/job/US-Oregon-Hillsboro/Senior-Tool-Install-Structural-Engineer_JR0288569": "Senior Tool Install Structural Engineer",
    "/job/US-Oregon-Hillsboro/Senior-Wet-Etch-Manufacturing-Development-Engineer_JR0282069-1": "Senior Wet Etch Manufacturing Development Engineer",
    "/job/US-Oregon-Hillsboro/Server-Architect_JR0288718": "Server Architect",
@@ -18626,7 +18646,8 @@
    "https://careers.qualcomm.com/careers/job/446722529600": "SW Display Engineer, Up to Staff",
    "https://careers.qualcomm.com/careers/job/446722535554": "Linux Kernel Engineer",
    "https://careers.qualcomm.com/careers/job/446722543808": "CPU Power Analysis Engineer, Senior - Cork, Ireland",
-   "https://careers.qualcomm.com/careers/job/446722544428": "Engineering Technician"
+   "https://careers.qualcomm.com/careers/job/446722544428": "Engineering Technician",
+   "https://careers.qualcomm.com/careers/job/446722548033": "GPU Research Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
