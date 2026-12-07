@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1579,7 +1579,9 @@
    "https://jobs.apple.com/en-us/details/200698030-0157/graphics-gpu-driver-development-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698030-2907/graphics-gpu-driver-development-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698030-3760/graphics-gpu-driver-development-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200698032-0836/administrative-assistant-hardware-technology?team=CORSV"
+   "https://jobs.apple.com/en-us/details/200698032-0836/administrative-assistant-hardware-technology?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200698091-3715/iphone-system-electrical-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698091-3916/iphone-system-electrical-engineer?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -5294,6 +5296,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114117",
    "https://apply.careers.microsoft.com/careers/job/1970393557114195",
    "https://apply.careers.microsoft.com/careers/job/1970393557114415",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114437",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114438",
    "https://apply.careers.microsoft.com/careers/job/1970393557114471",
    "https://apply.careers.microsoft.com/careers/job/1970393557114480",
    "https://apply.careers.microsoft.com/careers/job/1970393557114567",
@@ -11332,7 +11336,9 @@
    "https://jobs.apple.com/en-us/details/200698030-0157/graphics-gpu-driver-development-engineer?team=HRDWR": "Graphics (GPU) Driver Development Engineer",
    "https://jobs.apple.com/en-us/details/200698030-2907/graphics-gpu-driver-development-engineer?team=HRDWR": "Graphics (GPU) Driver Development Engineer",
    "https://jobs.apple.com/en-us/details/200698030-3760/graphics-gpu-driver-development-engineer?team=HRDWR": "Graphics (GPU) Driver Development Engineer",
-   "https://jobs.apple.com/en-us/details/200698032-0836/administrative-assistant-hardware-technology?team=CORSV": "Administrative Assistant, Hardware Technology"
+   "https://jobs.apple.com/en-us/details/200698032-0836/administrative-assistant-hardware-technology?team=CORSV": "Administrative Assistant, Hardware Technology",
+   "https://jobs.apple.com/en-us/details/200698091-3715/iphone-system-electrical-engineer?team=HRDWR": "iPhone System Electrical Engineer",
+   "https://jobs.apple.com/en-us/details/200698091-3916/iphone-system-electrical-engineer?team=HRDWR": "iPhone System Electrical Engineer"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -13823,6 +13829,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557007489": "Senior Software Engineer - Azure Bot Service Team",
    "https://apply.careers.microsoft.com/careers/job/1970393557007501": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557007507": "Senior Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557007510": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557007516": "Software Engineer II - Full Stack",
    "https://apply.careers.microsoft.com/careers/job/1970393557007828": "Site Reliability Engineer - CTJ - Secret",
    "https://apply.careers.microsoft.com/careers/job/1970393557007830": "Cloud Solution Architect - Data & AI",
@@ -14808,6 +14815,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114117": "Solution Engineer - Innovation Hub - Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557114195": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114415": "Software Engineer - Observability",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114437": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114438": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114471": "Software Engineer 2 (Frontend Focused, Full-Stack) - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557114480": "Senior Security Engineer and Principal Security Engineer (Automation)",
    "https://apply.careers.microsoft.com/careers/job/1970393557114567": "Principal Mechanical Engineer - AI Systems",
