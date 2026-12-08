@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -224,12 +224,14 @@
    "https://careers-amd.icims.com/jobs/102762/login",
    "https://careers-amd.icims.com/jobs/103256/login",
    "https://careers-amd.icims.com/jobs/103257/login",
+   "https://careers-amd.icims.com/jobs/103355/login",
    "https://careers-amd.icims.com/jobs/103386/login",
    "https://careers-amd.icims.com/jobs/103425/login",
    "https://careers-amd.icims.com/jobs/103452/login",
    "https://careers-amd.icims.com/jobs/103850/login",
    "https://careers-amd.icims.com/jobs/103853/login",
    "https://careers-amd.icims.com/jobs/103914/login",
+   "https://careers-amd.icims.com/jobs/105531/login",
    "https://careers-amd.icims.com/jobs/106357/login",
    "https://careers-amd.icims.com/jobs/106399/login",
    "https://careers-amd.icims.com/jobs/106554/login",
@@ -394,6 +396,7 @@
    "https://careers.amd.com/careers-home/jobs/103188?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103256?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103257?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/103355?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103386?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103425?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103452?lang=en-us",
@@ -448,6 +451,7 @@
    "https://careers.amd.com/careers-home/jobs/105234?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105267?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/105531?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105664?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105698?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105762?lang=en-us",
@@ -1118,6 +1122,7 @@
    "https://jobs.apple.com/en-us/details/200620776-0836/product-design-engineer-softgoods?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200626983-3337/embedded-machine-learning-engineer-wireless-technologies-ecosystems?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200627102-3631/strategist-marketing-communications-korea?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200628549-0836/machine-learning-research-engineer-vision-language-models?team=MLAI",
    "https://jobs.apple.com/en-us/details/200631912-0836/audio-pd-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200631981-0836/director-of-software-engineering-communication-apps-messages-facetime-phone?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200636406-6482/digital-localization-producer-marketing-communications-marcom-japan?team=MKTG",
@@ -1777,7 +1782,8 @@
    "https://jobs.apple.com/en-us/details/200698554-3401/display-core-technology-electrical-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698555-3956/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -2667,6 +2673,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/105605052407653062-software-engineer-iii-pinpoint-journalists-suite",
    "https://www.google.com/about/careers/applications/jobs/results/105736664164246214-data-center-facilities-technician-mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/105817223792075462-software-engineer-iii-chronicle-data-processing",
+   "https://www.google.com/about/careers/applications/jobs/results/105913869146170054-senior-staff-software-engineer-systems-and-virtualization-google-compute-engine",
    "https://www.google.com/about/careers/applications/jobs/results/106279857268105926-software-developer-google-workspace-web-and-backend-developer",
    "https://www.google.com/about/careers/applications/jobs/results/106511049988940486-customer-engineer-google-cloud-english-korean",
    "https://www.google.com/about/careers/applications/jobs/results/106571399648158406-software-engineer-lll-android-velocity-and-quality-ai-agents",
@@ -4910,6 +4917,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557037844",
    "https://apply.careers.microsoft.com/careers/job/1970393557037862",
    "https://apply.careers.microsoft.com/careers/job/1970393557037863",
+   "https://apply.careers.microsoft.com/careers/job/1970393557037893",
    "https://apply.careers.microsoft.com/careers/job/1970393557037897",
    "https://apply.careers.microsoft.com/careers/job/1970393557038540",
    "https://apply.careers.microsoft.com/careers/job/1970393557038655",
@@ -10076,7 +10084,8 @@
    "5315055007",
    "5316935007",
    "5317076007",
-   "5319016007"
+   "5319016007",
+   "5320842007"
   ],
   "Waymo": [
    "6499165",
@@ -10895,12 +10904,14 @@
    "https://careers-amd.icims.com/jobs/102762/login": "Principal CPU Core RTL Design Engineer",
    "https://careers-amd.icims.com/jobs/103256/login": "Senior Silicon Design Engineer.",
    "https://careers-amd.icims.com/jobs/103257/login": "AI Automation Design Packaging Lead",
+   "https://careers-amd.icims.com/jobs/103355/login": "Sr. Systems Design Engineer",
    "https://careers-amd.icims.com/jobs/103386/login": "Senior Engineering Manager, Customer Engineering \u2013 Embedded",
    "https://careers-amd.icims.com/jobs/103425/login": "Senior Manager, Enterprise AI Software GTM",
    "https://careers-amd.icims.com/jobs/103452/login": "Principal Software Development Engineer - LLM Inference & Performance",
    "https://careers-amd.icims.com/jobs/103850/login": "Principal Software Solutions Architect",
    "https://careers-amd.icims.com/jobs/103853/login": "Firmware Engineer",
    "https://careers-amd.icims.com/jobs/103914/login": "Fellow, Software Development Engineering",
+   "https://careers-amd.icims.com/jobs/105531/login": "Silicon Design Verification Engineer",
    "https://careers-amd.icims.com/jobs/106357/login": "Enterprise AI Technical Sales Lead",
    "https://careers-amd.icims.com/jobs/106399/login": "Senior Customer Program Manager-Data Center GPU",
    "https://careers-amd.icims.com/jobs/106554/login": "Cloud Account Executive, Western US",
@@ -11060,6 +11071,7 @@
    "https://careers.amd.com/careers-home/jobs/103188?lang=en-us": "Manager / Senior Manager, PCIe Transaction Layer Engineering",
    "https://careers.amd.com/careers-home/jobs/103256?lang=en-us": "Senior Silicon Design Engineer.",
    "https://careers.amd.com/careers-home/jobs/103257?lang=en-us": "AI Automation Design Packaging Lead",
+   "https://careers.amd.com/careers-home/jobs/103355?lang=en-us": "Sr. Systems Design Engineer",
    "https://careers.amd.com/careers-home/jobs/103386?lang=en-us": "Senior Engineering Manager, Customer Engineering \u2013 Embedded",
    "https://careers.amd.com/careers-home/jobs/103425?lang=en-us": "Senior Manager, Enterprise AI Software GTM",
    "https://careers.amd.com/careers-home/jobs/103452?lang=en-us": "Principal Software Development Engineer - LLM Inference & Performance",
@@ -11114,6 +11126,7 @@
    "https://careers.amd.com/careers-home/jobs/105234?lang=en-us": "Staff/Principal Platform Security Firmware Engineer",
    "https://careers.amd.com/careers-home/jobs/105267?lang=en-us": "AI Engineer Intern (Life Sciences)",
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us": "Senior Network Engineer \u2013 GPU Cluster Networking",
+   "https://careers.amd.com/careers-home/jobs/105531?lang=en-us": "Silicon Design Verification Engineer",
    "https://careers.amd.com/careers-home/jobs/105664?lang=en-us": "DC GPU Software Developer Lead - Exerciser",
    "https://careers.amd.com/careers-home/jobs/105698?lang=en-us": "Senior Product Development Engineer - Characterization",
    "https://careers.amd.com/careers-home/jobs/105762?lang=en-us": "Senior SOC Design Engineer",
@@ -11772,6 +11785,7 @@
    "https://jobs.apple.com/en-us/details/200620776-0836/product-design-engineer-softgoods?team=HRDWR": "Product Design Engineer - Softgoods",
    "https://jobs.apple.com/en-us/details/200626983-3337/embedded-machine-learning-engineer-wireless-technologies-ecosystems?team=SFTWR": "Embedded Machine Learning Engineer, Wireless Technologies & Ecosystems",
    "https://jobs.apple.com/en-us/details/200627102-3631/strategist-marketing-communications-korea?team=MKTG": "Strategist, Marketing Communications - Korea",
+   "https://jobs.apple.com/en-us/details/200628549-0836/machine-learning-research-engineer-vision-language-models?team=MLAI": "Machine Learning Research Engineer, Vision- Language Models",
    "https://jobs.apple.com/en-us/details/200631912-0836/audio-pd-engineer?team=HRDWR": "Audio PD Engineer",
    "https://jobs.apple.com/en-us/details/200636406-6482/digital-localization-producer-marketing-communications-marcom-japan?team=MKTG": "Digital Localization Producer, Marketing Communications (Marcom), Japan",
    "https://jobs.apple.com/en-us/details/200639739-6482/software-development-engineer-test?team=SFTWR": "Software Development Engineer - Test",
@@ -12413,7 +12427,8 @@
    "https://jobs.apple.com/en-us/details/200698554-3401/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer",
    "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer",
    "https://jobs.apple.com/en-us/details/200698555-3956/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR": "Cellular RF Systems Architect - Transceiver and Front-End Architecture",
-   "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR": "Cellular RF Systems Architect - Transceiver and Front-End Architecture"
+   "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR": "Cellular RF Systems Architect - Transceiver and Front-End Architecture",
+   "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV": "Senior Program Manager"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -12677,7 +12692,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -12904,7 +12919,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Technician-Machinery---Equip-C-Shift_R028067": "Mfg Technician Machinery & Equip C Shift",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027691": "DFT Lead Engineer",
@@ -13274,6 +13289,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/105605052407653062-software-engineer-iii-pinpoint-journalists-suite": "Software Engineer III, Pinpoint, Journalists Suite",
    "https://www.google.com/about/careers/applications/jobs/results/105736664164246214-data-center-facilities-technician-mechanical": "Data Center Facilities Technician, Mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/105817223792075462-software-engineer-iii-chronicle-data-processing": "Software Engineer III, Chronicle, Data Processing",
+   "https://www.google.com/about/careers/applications/jobs/results/105913869146170054-senior-staff-software-engineer-systems-and-virtualization-google-compute-engine": "Senior Staff Software Engineer, Systems and Virtualization, Google Compute Engine",
    "https://www.google.com/about/careers/applications/jobs/results/106279857268105926-software-developer-google-workspace-web-and-backend-developer": "Software Developer, Google Workspace, Web and Back-End Developer",
    "https://www.google.com/about/careers/applications/jobs/results/106511049988940486-customer-engineer-google-cloud-english-korean": "Customer Engineer, Google Cloud (English, Korean)",
    "https://www.google.com/about/careers/applications/jobs/results/106571399648158406-software-engineer-lll-android-velocity-and-quality-ai-agents": "Software Engineer lll, Android Velocity and Quality AI Agents",
@@ -14587,7 +14603,7 @@
    "5492833008": "Staff/ Sr. Staff Product Engineer",
    "5493962008": "Design Verification, Intern Summer 2027",
    "5498542008": "Senior Director of System Engineering",
-   "5501845008": "Administrative Assistant "
+   "5501845008": "Executive Administrative Assistant "
   },
   "Marvell": {
    "/job/Austin-TX/Enterprise-Crisis-Management-Owner_2602518": "Enterprise Crisis Management Owner",
@@ -14680,7 +14696,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
@@ -15350,6 +15366,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557037844": "Senior Design Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557037862": "Senior Physical Design Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557037863": "Test Engineer (Silicon Engineering)",
+   "https://apply.careers.microsoft.com/careers/job/1970393557037893": "Engineering Manager - AI Experiences, Copilot Engineering",
    "https://apply.careers.microsoft.com/careers/job/1970393557037897": "Principal Package Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557038540": "Senior Applied Science Lead",
    "https://apply.careers.microsoft.com/careers/job/1970393557038655": "Senior Software Engineer - Full Stack",
@@ -20378,7 +20395,8 @@
    "5315055007": "Staff Recruiter, GTM",
    "5316935007": "Power Engineer \u2014 SoC Physical Design",
    "5317076007": "Physical Design Engineer, STA",
-   "5319016007": "Staff Applied AI Engineer, Operations"
+   "5319016007": "Staff Applied AI Engineer, Operations",
+   "5320842007": "Senior Recruiter, Hardware"
   },
   "Waymo": {
    "6499165": "Machine Learning Engineer, Simulation Realism",
