@@ -1,7 +1,6 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -8256,6 +8255,7 @@
    "https://careers.qualcomm.com/careers/job/446720367724",
    "https://careers.qualcomm.com/careers/job/446720371613",
    "https://careers.qualcomm.com/careers/job/446720377736",
+   "https://careers.qualcomm.com/careers/job/446720381542",
    "https://careers.qualcomm.com/careers/job/446720384409",
    "https://careers.qualcomm.com/careers/job/446720384410",
    "https://careers.qualcomm.com/careers/job/446720384534",
@@ -8963,7 +8963,8 @@
    "https://careers.qualcomm.com/careers/job/446722545643",
    "https://careers.qualcomm.com/careers/job/446722547452",
    "https://careers.qualcomm.com/careers/job/446722548033",
-   "https://careers.qualcomm.com/careers/job/446722551392"
+   "https://careers.qualcomm.com/careers/job/446722551392",
+   "https://careers.qualcomm.com/careers/job/446722552788"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -18375,6 +18376,7 @@
    "https://careers.qualcomm.com/careers/job/446720367724": "Physical Design Engineer, Sr Lead",
    "https://careers.qualcomm.com/careers/job/446720371613": "DSP / NPU Design Verification Sr Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446720377736": "SOC Platform Architect",
+   "https://careers.qualcomm.com/careers/job/446720381542": "Low Power Design Engineer(NPU)-Sr Lead",
    "https://careers.qualcomm.com/careers/job/446720384409": "Staff, Engineer \u2013 Product Stability Test (PDT)",
    "https://careers.qualcomm.com/careers/job/446720384410": "SMMU Design Verification Sr Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446720384534": "Senior Embedded Software Architect Engineer",
@@ -18405,6 +18407,7 @@
    "https://careers.qualcomm.com/careers/job/446720601634": "Camera DV Engineer(San Diego/Vancouver)",
    "https://careers.qualcomm.com/careers/job/446720634233": "Sr. Product and Test Engineer",
    "https://careers.qualcomm.com/careers/job/446720642084": "RISCV Infra System IP DV - Sr Lead Engineer",
+   "https://careers.qualcomm.com/careers/job/446720655462": "RISCV Infra System IP DV - Sr Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446720662304": "LLM Serving Engineer (Cloud AI Engineering), Senior / Staff Engineer - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446720662989": "SW Engineer, Sr Staff - LLM Serving (Cloud AI) - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446720665391": "ASICS Design Verification Engineer-Senior",
@@ -19049,7 +19052,8 @@
    "https://careers.qualcomm.com/careers/job/446722545643": "Sr Product Manager",
    "https://careers.qualcomm.com/careers/job/446722547452": "CPU SRAM Design Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446722548033": "GPU Research Engineer",
-   "https://careers.qualcomm.com/careers/job/446722551392": "Staff Engineer"
+   "https://careers.qualcomm.com/careers/job/446722551392": "Staff Engineer",
+   "https://careers.qualcomm.com/careers/job/446722552788": "SOC Design - Sr Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
