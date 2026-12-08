@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -438,6 +438,7 @@
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105664?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105698?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/105762?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105828?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/106027?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/106125?lang=en-us",
@@ -682,6 +683,7 @@
    "https://global-external-amd.icims.com/jobs/105443/login",
    "https://global-external-amd.icims.com/jobs/105664/login",
    "https://global-external-amd.icims.com/jobs/105698/login",
+   "https://global-external-amd.icims.com/jobs/105762/login",
    "https://global-external-amd.icims.com/jobs/105828/login",
    "https://global-external-amd.icims.com/jobs/106027/login",
    "https://global-external-amd.icims.com/jobs/106125/login",
@@ -4383,6 +4385,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556958369",
    "https://apply.careers.microsoft.com/careers/job/1970393556958381",
    "https://apply.careers.microsoft.com/careers/job/1970393556959210",
+   "https://apply.careers.microsoft.com/careers/job/1970393556959429",
    "https://apply.careers.microsoft.com/careers/job/1970393556959639",
    "https://apply.careers.microsoft.com/careers/job/1970393556960283",
    "https://apply.careers.microsoft.com/careers/job/1970393556960420",
@@ -5665,6 +5668,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114605",
    "https://apply.careers.microsoft.com/careers/job/1970393557114661",
    "https://apply.careers.microsoft.com/careers/job/1970393557114737",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114738",
    "https://apply.careers.microsoft.com/careers/job/1970393557114739",
    "https://apply.careers.microsoft.com/careers/job/1970393557114740",
    "https://apply.careers.microsoft.com/careers/job/1970393557114913",
@@ -8169,6 +8173,7 @@
    "https://careers.qualcomm.com/careers/job/446720358940",
    "https://careers.qualcomm.com/careers/job/446720361953",
    "https://careers.qualcomm.com/careers/job/446720361954",
+   "https://careers.qualcomm.com/careers/job/446720362138",
    "https://careers.qualcomm.com/careers/job/446720366994",
    "https://careers.qualcomm.com/careers/job/446720367724",
    "https://careers.qualcomm.com/careers/job/446720371613",
@@ -8869,6 +8874,7 @@
    "https://careers.qualcomm.com/careers/job/446722544427",
    "https://careers.qualcomm.com/careers/job/446722544428",
    "https://careers.qualcomm.com/careers/job/446722545643",
+   "https://careers.qualcomm.com/careers/job/446722547452",
    "https://careers.qualcomm.com/careers/job/446722548033"
   ],
   "Rivian": [
@@ -10744,6 +10750,7 @@
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us": "Senior Network Engineer \u2013 GPU Cluster Networking",
    "https://careers.amd.com/careers-home/jobs/105664?lang=en-us": "DC GPU Software Developer Lead - Exerciser",
    "https://careers.amd.com/careers-home/jobs/105698?lang=en-us": "Senior Product Development Engineer - Characterization",
+   "https://careers.amd.com/careers-home/jobs/105762?lang=en-us": "Senior SOC Design Engineer",
    "https://careers.amd.com/careers-home/jobs/105828?lang=en-us": "Project/Program Manager 1",
    "https://careers.amd.com/careers-home/jobs/106027?lang=en-us": "Physical Verification Engineer",
    "https://careers.amd.com/careers-home/jobs/106125?lang=en-us": "Senior Lead Engineer - DFT",
@@ -10982,6 +10989,7 @@
    "https://global-external-amd.icims.com/jobs/105443/login": "Senior Network Engineer \u2013 GPU Cluster Networking",
    "https://global-external-amd.icims.com/jobs/105664/login": "DC GPU Software Developer Lead - Exerciser",
    "https://global-external-amd.icims.com/jobs/105698/login": "Senior Product Development Engineer - Characterization",
+   "https://global-external-amd.icims.com/jobs/105762/login": "Senior SOC Design Engineer",
    "https://global-external-amd.icims.com/jobs/105828/login": "Project/Program Manager 1",
    "https://global-external-amd.icims.com/jobs/106027/login": "Physical Verification Engineer",
    "https://global-external-amd.icims.com/jobs/106125/login": "Senior Lead Engineer - DFT",
@@ -14476,6 +14484,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556958369": "Senior Validation Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393556958381": "Cloud Solution Architect - Cloud & AI Data Platform",
    "https://apply.careers.microsoft.com/careers/job/1970393556959210": "Construction Metro Site Director",
+   "https://apply.careers.microsoft.com/careers/job/1970393556959429": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393556960420": "Principal Software Engineer - AI Frameworks",
    "https://apply.careers.microsoft.com/careers/job/1970393556960545": "Senior Manager, Go to Market Management, Datacenter",
    "https://apply.careers.microsoft.com/careers/job/1970393556961611": "Senior HR Business Partner, AI Experiences",
@@ -15707,6 +15716,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114605": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
    "https://apply.careers.microsoft.com/careers/job/1970393557114661": "Risk & Compliance Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114737": "Senior Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114738": "Software Engineer II - AI/ML Infrastructure CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557114739": "Software Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557114740": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114913": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
@@ -15718,7 +15728,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557115307": "Software Engineer II & Sr. Software Engineer- OneFleet Team - CTJ - POLY",
    "https://apply.careers.microsoft.com/careers/job/1970393557115362": "Sr. Collections Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557115393": "Software Engineer 2",
-   "https://apply.careers.microsoft.com/careers/job/1970393557130479": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130479": "Principal Software Engineer: Foundry Agents - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557130801": "Cloud Solution Architect - Security (SFMC)",
    "https://apply.careers.microsoft.com/careers/job/1970393557130841": "Principal Software Engineer"
   },
@@ -18189,6 +18199,7 @@
    "https://careers.qualcomm.com/careers/job/446720358940": "RTL Design Engineer, Sr Lead",
    "https://careers.qualcomm.com/careers/job/446720361953": "CPU Performance Modeling Engineer (Multiple Levels)",
    "https://careers.qualcomm.com/careers/job/446720361954": "SoC Systems & Infrastructure Engineer (Design \u2022 Validation \u2022 Debug \u2022 FPGA \u2022 Emulation \u2022 Software)",
+   "https://careers.qualcomm.com/careers/job/446720362138": "Intern Hardware Engineer (Embedded Systems and Python)",
    "https://careers.qualcomm.com/careers/job/446720366994": "Staff Product Manager, AI Product Management - Data Center Business Unit",
    "https://careers.qualcomm.com/careers/job/446720367724": "Physical Design Engineer, Sr Lead",
    "https://careers.qualcomm.com/careers/job/446720371613": "DSP / NPU Design Verification Sr Staff Engineer",
@@ -18856,6 +18867,7 @@
    "https://careers.qualcomm.com/careers/job/446722544427": "Linux Distribution - Staff Engineer (Linux Software)",
    "https://careers.qualcomm.com/careers/job/446722544428": "Engineering Technician",
    "https://careers.qualcomm.com/careers/job/446722545643": "Sr Product Manager",
+   "https://careers.qualcomm.com/careers/job/446722547452": "CPU SRAM Design Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722548033": "GPU Research Engineer"
   },
   "Rivian": {
