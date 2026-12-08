@@ -1,6 +1,5 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
   "Tesla": 6,
   "xAI": 6
@@ -1158,6 +1157,7 @@
    "https://jobs.apple.com/en-us/details/200662479-3435/manufacturing-design-engineer-cnc?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200662535-1340/supplier-quality-engineer-equipment?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200663495-0321/corporate-security-partner?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200663992-0836/caffe-macs-barista?team=CORSV",
    "https://jobs.apple.com/en-us/details/200664206-0157/amp-engineering-program-manager-strategic-data-solutions?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200664206-3337/amp-engineering-program-manager-strategic-data-solutions?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200664206-3956/amp-engineering-program-manager-strategic-data-solutions?team=SFTWR",
@@ -1349,6 +1349,8 @@
    "https://jobs.apple.com/en-us/details/200695971-0836/senior-ui-software-engineer-cocoa?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200695972-0836/analog-ic-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200695972-3956/analog-ic-design-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200695978-0157/product-operations-lead-ai-finance-transformation?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200695978-0836/product-operations-lead-ai-finance-transformation?team=CORSV",
    "https://jobs.apple.com/en-us/details/200695980-6205/analog-mixed-signal-circuit-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200695982-5506/process-technologist-cmos-m-f-d?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200696008-3956/writer?team=MKTG",
@@ -1721,6 +1723,7 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698001-0776/partner-success-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200698010-3749/ergo-mechanical-product-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698012-0836/asic-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698013-0836/asic-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
@@ -1784,6 +1787,7 @@
    "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698555-3956/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698556-3956/engineering-program-manager-retail-technology?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV"
   ],
   "Arm": [
@@ -3491,6 +3495,7 @@
    "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993",
    "/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535",
    "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371",
+   "/job/Canada-Toronto/Pre-Si-Validation-Engineer_JR0287982",
    "/job/Canada-Toronto/Senior-Compiler-Engineer---Triton-and-DSLs_JR0288438",
    "/job/Canada-Toronto/Senior-Compiler-Performance-Engineer_JR0288439",
    "/job/Costa-Rica-San-Jose/Emulation-Design-Engineer-ICE-Grade-3_JR0289731",
@@ -3632,6 +3637,7 @@
    "/job/Malaysia-Penang/Calibration-Lab-Engineer_JR0289623",
    "/job/Malaysia-Penang/Defect-Review-Technician_JR0288380",
    "/job/Malaysia-Penang/E-core-CPU-Clock-Design-Engineer_JR0288120",
+   "/job/Malaysia-Penang/E-core-CPU-Full-Chip-Physical-Design-Engineer_JR0288281",
    "/job/Malaysia-Penang/Estimating-Controls-Manager--Contract-_JR0289655",
    "/job/Malaysia-Penang/FPGA-Prototyping-Engineer_JR0289727",
    "/job/Malaysia-Penang/Facilities-Instrumentation-and-Controls-Engineer_JR0286623",
@@ -3772,6 +3778,7 @@
    "/job/US-Arizona-Phoenix/ATD-MIHL-Equipment-Development-Engineer_JR0289363",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289391",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392",
+   "/job/US-Arizona-Phoenix/Advanced-Packaging-Reliability-Lab-Engineer_JR0289861",
    "/job/US-Arizona-Phoenix/Assembly-and-Test-Commodity-Manager_JR0284805",
    "/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938",
    "/job/US-Arizona-Phoenix/Construction-Project-Engineer--Civil--Structural--Architectural-_JR0287556",
@@ -3927,6 +3934,7 @@
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-TD-Frame-CellSet-Engineer_JR0289470",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Product-Yield-Development-Engineer_JR0288698",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Epitaxy-Process-Development-Engineer_JR0289472-1",
+   "/job/US-Oregon-Hillsboro/LTD-Product-Development-Engineer_JR0289895",
    "/job/US-Oregon-Hillsboro/MDCE-Defect-Metrology-Engineer_JR0289638",
    "/job/US-Oregon-Hillsboro/Materials-Program-Manager--Contract-_JR0287763",
    "/job/US-Oregon-Hillsboro/Mechanical-or-Electrical-Tool-Install-Engineer_JR0289188",
@@ -4063,6 +4071,7 @@
    "5408439008",
    "5408441008",
    "5414642008",
+   "5420076008",
    "5433658008",
    "5436789008",
    "5446125008",
@@ -4235,6 +4244,7 @@
    "/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354",
    "/job/Santa-Clara-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605394",
    "/job/Santa-Clara-CA/Principal-SI-PI-System-Design-Engineer---AI-and-Data-Center_2605149",
+   "/job/Santa-Clara-CA/Principal-Test-Engineer_2602861",
    "/job/Santa-Clara-CA/Principal-Thermo-mechanical-Chiplet-Architect--AI-and-Data-Center_2605146",
    "/job/Santa-Clara-CA/Product-Management-Lead---Hyperscale-Custom-Silicon_2605493",
    "/job/Santa-Clara-CA/Product-Manager--HR-Systems-and-AI-Enablement_2605389",
@@ -5719,7 +5729,9 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557076458",
    "https://apply.careers.microsoft.com/careers/job/1970393557076459",
    "https://apply.careers.microsoft.com/careers/job/1970393557076474",
+   "https://apply.careers.microsoft.com/careers/job/1970393557076479",
    "https://apply.careers.microsoft.com/careers/job/1970393557076480",
+   "https://apply.careers.microsoft.com/careers/job/1970393557076482",
    "https://apply.careers.microsoft.com/careers/job/1970393557076484",
    "https://apply.careers.microsoft.com/careers/job/1970393557076489",
    "https://apply.careers.microsoft.com/careers/job/1970393557076503",
@@ -9215,7 +9227,8 @@
    "https://careers.qualcomm.com/careers/job/446722552788",
    "https://careers.qualcomm.com/careers/job/446722561204",
    "https://careers.qualcomm.com/careers/job/446722567807",
-   "https://careers.qualcomm.com/careers/job/446722570186"
+   "https://careers.qualcomm.com/careers/job/446722570186",
+   "https://careers.qualcomm.com/careers/job/446722571748"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -9381,6 +9394,7 @@
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40936?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/41102?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -9540,7 +9554,8 @@
    "https://us-careers-rivian.icims.com/jobs/40474/login",
    "https://us-careers-rivian.icims.com/jobs/40540/login",
    "https://us-careers-rivian.icims.com/jobs/40771/login",
-   "https://us-careers-rivian.icims.com/jobs/40936/login"
+   "https://us-careers-rivian.icims.com/jobs/40936/login",
+   "https://us-careers-rivian.icims.com/jobs/41102/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -11824,6 +11839,7 @@
    "https://jobs.apple.com/en-us/details/200662479-3435/manufacturing-design-engineer-cnc?team=OPMFG": "Manufacturing Design Engineer, CNC",
    "https://jobs.apple.com/en-us/details/200662535-1340/supplier-quality-engineer-equipment?team=OPMFG": "Supplier Quality Engineer, Equipment",
    "https://jobs.apple.com/en-us/details/200663495-0321/corporate-security-partner?team=CORSV": "Corporate Security Partner",
+   "https://jobs.apple.com/en-us/details/200663992-0836/caffe-macs-barista?team=CORSV": "Caffe Macs Barista",
    "https://jobs.apple.com/en-us/details/200664206-0157/amp-engineering-program-manager-strategic-data-solutions?team=SFTWR": "AMP Engineering Program Manager - Strategic Data Solutions",
    "https://jobs.apple.com/en-us/details/200664206-3337/amp-engineering-program-manager-strategic-data-solutions?team=SFTWR": "AMP Engineering Program Manager - Strategic Data Solutions",
    "https://jobs.apple.com/en-us/details/200664206-3956/amp-engineering-program-manager-strategic-data-solutions?team=SFTWR": "AMP Engineering Program Manager - Strategic Data Solutions",
@@ -12004,6 +12020,8 @@
    "https://jobs.apple.com/en-us/details/200695971-0836/senior-ui-software-engineer-cocoa?team=SFTWR": "Senior UI Software Engineer, Cocoa",
    "https://jobs.apple.com/en-us/details/200695972-0836/analog-ic-design-engineer?team=HRDWR": "Analog IC Design Engineer",
    "https://jobs.apple.com/en-us/details/200695972-3956/analog-ic-design-engineer?team=HRDWR": "Analog IC Design Engineer",
+   "https://jobs.apple.com/en-us/details/200695978-0157/product-operations-lead-ai-finance-transformation?team=CORSV": "Product Operations Lead, AI Finance Transformation",
+   "https://jobs.apple.com/en-us/details/200695978-0836/product-operations-lead-ai-finance-transformation?team=CORSV": "Product Operations Lead, AI Finance Transformation",
    "https://jobs.apple.com/en-us/details/200695980-6205/analog-mixed-signal-circuit-design-engineer?team=HRDWR": "Analog/Mixed-Signal Circuit Design Engineer",
    "https://jobs.apple.com/en-us/details/200696008-3956/writer?team=MKTG": "Writer",
    "https://jobs.apple.com/en-us/details/200696012-0836/display-panel-process-and-integration-engineer?team=HRDWR": "Display Panel Process and Integration Engineer",
@@ -12370,6 +12388,7 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR": "Senior Security Analyst - Apple Services Engineering",
    "https://jobs.apple.com/en-us/details/200698001-0776/partner-success-engineer?team=SFTWR": "Partner Success Engineer",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR": "Senior Engineering Manager, IS&T Enablement Engineering",
+   "https://jobs.apple.com/en-us/details/200698010-3749/ergo-mechanical-product-design-engineer?team=HRDWR": "Ergo Mechanical Product Design Engineer",
    "https://jobs.apple.com/en-us/details/200698012-0836/asic-design-engineer?team=HRDWR": "ASIC Design Engineer",
    "https://jobs.apple.com/en-us/details/200698013-0836/asic-design-engineer?team=HRDWR": "ASIC Design Engineer",
    "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR": "Systems Software Engineer, Vision Products Team",
@@ -12433,6 +12452,7 @@
    "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer",
    "https://jobs.apple.com/en-us/details/200698555-3956/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR": "Cellular RF Systems Architect - Transceiver and Front-End Architecture",
    "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR": "Cellular RF Systems Architect - Transceiver and Front-End Architecture",
+   "https://jobs.apple.com/en-us/details/200698556-3956/engineering-program-manager-retail-technology?team=SFTWR": "Engineering Program Manager, Retail Technology",
    "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV": "Senior Program Manager"
   },
   "Arm": {
@@ -14019,6 +14039,7 @@
    "/job/Canada-Toronto/GPU-Validation-Engineer_JR0287993": "GPU Validation Engineer",
    "/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535": "Graphics Hardware Validation Undergraduate Engineering Intern",
    "/job/Canada-Toronto/Marketing-Campaign-Specialist--Global-Consumer-and-Gaming_JR0288371": "Marketing Campaign Specialist, Global Consumer and Gaming",
+   "/job/Canada-Toronto/Pre-Si-Validation-Engineer_JR0287982": "Pre-Si Validation Engineer",
    "/job/Canada-Toronto/Senior-Compiler-Engineer---Triton-and-DSLs_JR0288438": "Senior Compiler Engineer - Triton and DSLs",
    "/job/Canada-Toronto/Senior-Compiler-Performance-Engineer_JR0288439": "Senior Compiler Performance Engineer",
    "/job/Costa-Rica-San-Jose/Emulation-Design-Engineer-ICE-Grade-3_JR0289731": "Emulation Design Engineer ICE Grade 3",
@@ -14147,6 +14168,7 @@
    "/job/Malaysia-Penang/Calibration-Lab-Engineer_JR0289623": "Calibration Lab Engineer",
    "/job/Malaysia-Penang/Defect-Review-Technician_JR0288380": "Defect Review Technician",
    "/job/Malaysia-Penang/E-core-CPU-Clock-Design-Engineer_JR0288120": "E-core CPU Clock Design Engineer",
+   "/job/Malaysia-Penang/E-core-CPU-Full-Chip-Physical-Design-Engineer_JR0288281": "E-core CPU Full Chip Physical Design Engineer",
    "/job/Malaysia-Penang/Estimating-Controls-Manager--Contract-_JR0289655": "Estimating Controls Manager (Contract)",
    "/job/Malaysia-Penang/FPGA-Prototyping-Engineer_JR0289727": "FPGA Prototyping Engineer",
    "/job/Malaysia-Penang/Facilities-Instrumentation-and-Controls-Engineer_JR0286623": "Facilities Instrumentation and Controls Engineer",
@@ -14275,6 +14297,7 @@
    "/job/US-Arizona-Phoenix/AI-Developer-Relations---Docs-and-Learning-Experience_JR0288049": "AI Developer Relations - Docs and Learning Experience",
    "/job/US-Arizona-Phoenix/ATD-MIHL-Equipment-Development-Engineer_JR0289363": "ATD MIHL Equipment Development Engineer",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392": "Advanced Packaging Failure Analysis Engineer \u2013 Federal",
+   "/job/US-Arizona-Phoenix/Advanced-Packaging-Reliability-Lab-Engineer_JR0289861": "Advanced Packaging Reliability Lab Engineer",
    "/job/US-Arizona-Phoenix/Assembly-and-Test-Commodity-Manager_JR0284805": "Assembly and Test Commodity Manager",
    "/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938": "Automation and ServiceNow - Intern",
    "/job/US-Arizona-Phoenix/Construction-Project-Engineer--Civil--Structural--Architectural-_JR0287556": "Construction Project Engineer (Civil, Structural, Architectural)",
@@ -14424,6 +14447,7 @@
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Equipment-Engineer---Dielectrics_JR0289262": "Intel Foundry Module Equipment Engineer - Dielectrics",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-TD-Frame-CellSet-Engineer_JR0289470": "Intel Foundry Process TD Frame CellSet Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Epitaxy-Process-Development-Engineer_JR0289472-1": "Intel Foundry Senior Epitaxy Process Development Engineer",
+   "/job/US-Oregon-Hillsboro/LTD-Product-Development-Engineer_JR0289895": "LTD Product Development Engineer",
    "/job/US-Oregon-Hillsboro/MDCE-Defect-Metrology-Engineer_JR0289638": "MDCE Defect Metrology Engineer",
    "/job/US-Oregon-Hillsboro/Materials-Program-Manager--Contract-_JR0287763": "Materials Program Manager (Contract)",
    "/job/US-Oregon-Hillsboro/Mechanical-or-Electrical-Tool-Install-Engineer_JR0289188": "Mechanical or Electrical Tool Install Engineer",
@@ -14555,6 +14579,7 @@
    "5408439008": "Electro-Optic Link Hardware Engineer  ",
    "5408441008": "Electro-Optic Link Hardware Engineer  ",
    "5414642008": "Hardware Systems Technical Lead",
+   "5420076008": "Hardware Systems Technical Lead",
    "5433658008": "Sr. Staff Product Manager (Photonics)",
    "5436789008": "Principal Product Manager, Photonics",
    "5446125008": "Systems Integration and Manufacturing Engineer",
@@ -14716,6 +14741,7 @@
    "/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354": "Principal Professional, Substrate Supply Planning",
    "/job/Santa-Clara-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605394": "Principal RTL Design Engineer - Center of Excellence (COE)",
    "/job/Santa-Clara-CA/Principal-SI-PI-System-Design-Engineer---AI-and-Data-Center_2605149": "Principal SI/PI System Design Engineer - AI and Data Center",
+   "/job/Santa-Clara-CA/Principal-Test-Engineer_2602861": "Principal ATE Test Development Engineer",
    "/job/Santa-Clara-CA/Principal-Thermo-mechanical-Chiplet-Architect--AI-and-Data-Center_2605146": "Principal Thermo-mechanical Chiplet Architect, AI and Data Center",
    "/job/Santa-Clara-CA/Product-Management-Lead---Hyperscale-Custom-Silicon_2605493": "Product Management Lead - Hyperscale Custom Silicon",
    "/job/Santa-Clara-CA/Product-Manager--HR-Systems-and-AI-Enablement_2605389": "Product Manager, HR Systems and AI Enablement",
@@ -15154,6 +15180,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556992208": "Principal AI Network Architect",
    "https://apply.careers.microsoft.com/careers/job/1970393556992543": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393556994437": "Sr. Technical Program Manager- CTJ- TS/SCI",
+   "https://apply.careers.microsoft.com/careers/job/1970393556994518": "Senior Software Engineer - VS Code (GitHub - CoreAI)",
    "https://apply.careers.microsoft.com/careers/job/1970393556994816": "Critical Environment Energy Marshal",
    "https://apply.careers.microsoft.com/careers/job/1970393556994902": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393556994914": "Principal Software Engineer",
@@ -16140,7 +16167,9 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557076458": "Senior Cloud Solution Architect (Presales)",
    "https://apply.careers.microsoft.com/careers/job/1970393557076459": "Cloud Solution Architect - Monitoring & Observability",
    "https://apply.careers.microsoft.com/careers/job/1970393557076474": "Senior Software Engineer, CoreAI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557076479": "Critical Environment Technician Manager (Night Shift)",
    "https://apply.careers.microsoft.com/careers/job/1970393557076480": "Senior Product Manager - CTJ - Top Secret/SCI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557076482": "Critical Environment Technician Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557076484": "Senior Software Engineer, Azure Content Understanding - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557076489": "Principal Product Manager - CTJ - Top Secret/SCI",
    "https://apply.careers.microsoft.com/careers/job/1970393557076503": "Senior Software Engineer - Backend Services - Commerce",
@@ -19583,7 +19612,8 @@
    "https://careers.qualcomm.com/careers/job/446722552788": "SOC Design - Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446722561204": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
    "https://careers.qualcomm.com/careers/job/446722567807": "Director of Engineering - Server Software",
-   "https://careers.qualcomm.com/careers/job/446722570186": "Staff Engineer, Hardware Systems Design (AI Data Center)"
+   "https://careers.qualcomm.com/careers/job/446722570186": "Staff Engineer, Hardware Systems Design (AI Data Center)",
+   "https://careers.qualcomm.com/careers/job/446722571748": "CPU RISC-V Design Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
@@ -19739,6 +19769,7 @@
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US": "Group Leader, Maintenance (Off Shift- Various Shops)",
    "https://careers.rivian.com/careers-home/jobs/40936?lang=en-us&previousLocale=en-US": "Lead, Remodels & Special Projects, Commercial Facilities",
+   "https://careers.rivian.com/careers-home/jobs/41102?lang=en-us&previousLocale=en-US": "Sr. Manufacturing Engineer - Dimensional (Closures)",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -19888,7 +19919,8 @@
    "https://us-careers-rivian.icims.com/jobs/40474/login": "Senior Global Supply Manager - Drive Unit Components",
    "https://us-careers-rivian.icims.com/jobs/40540/login": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
    "https://us-careers-rivian.icims.com/jobs/40771/login": "Group Leader, Maintenance (Off Shift- Various Shops)",
-   "https://us-careers-rivian.icims.com/jobs/40936/login": "Lead, Remodels & Special Projects, Commercial Facilities"
+   "https://us-careers-rivian.icims.com/jobs/40936/login": "Lead, Remodels & Special Projects, Commercial Facilities",
+   "https://us-careers-rivian.icims.com/jobs/41102/login": "Sr. Manufacturing Engineer - Dimensional (Closures)"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
