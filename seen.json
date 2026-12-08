@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3503,6 +3503,7 @@
    "/job/Malaysia-Penang/Supply-Chain-Analyst_JR0289852",
    "/job/Malaysia-Penang/Supply-Chain-Technical-Analyst_JR0287200",
    "/job/Malaysia-Penang/System-Software-Validation-Engineer_JR0289766",
+   "/job/Malaysia-Penang/TEG-Equipment-Engineer--Contract-_JR0289908",
    "/job/Malaysia-Penang/Test-Module-Engineer_JR0289661",
    "/job/Malaysia-Penang/Testchip-Analog-Product-Development-Engineer--HVM-position_JR0287236-1",
    "/job/Malaysia-Penang/Testchip-Analog-Product-Development-Engineer--HVM-position_JR0287260-1",
@@ -3591,6 +3592,7 @@
    "/job/Taiwan-Taipei/Senior-Linux-Camera-Software-Engineer--2D-3D-and-GMSL_JR0289351",
    "/job/Taiwan-Taipei/Senior-Linux-GPU-Software-Engineer--Media-and-AI_JR0289337",
    "/job/Taiwan-Taipei/Senior-Linux-I-O-and-Sensor-Integration-Engineer_JR0289327",
+   "/job/Taiwan-Taipei/Senior-RF-PCB-Layout-Engineer_JR0288980",
    "/job/US-Arizona-Phoenix/ATD-MIHL-Equipment-Development-Engineer_JR0289363",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289391",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392",
@@ -3815,6 +3817,7 @@
    "/job/US-Washington-DC/Senior-Business-Development-Manager_JR0287384",
    "/job/Vietnam-Ho_Chi_Minh_City/Failure-Analysis-Engineering_JR0289619-1",
    "/job/Vietnam-Ho_Chi_Minh_City/Logistics-Operations-Manager-for-Customs-compliance-operations_JR0288022-1",
+   "/job/Vietnam-Ho_Chi_Minh_City/Module-Engineer-for-Assembly-Department_JR0289912",
    "/job/Vietnam-Ho_Chi_Minh_City/Module-Engineer-within-Test-Engineering-Department_JR0289668",
    "/job/Vietnam-Ho_Chi_Minh_City/NPI-Technical-Program-Manager_JR0289593",
    "/job/Vietnam-Ho_Chi_Minh_City/Senior-Quality-Engineer---Process-Control--FMEA-_JR0289586",
@@ -8855,6 +8858,7 @@
    "https://careers.qualcomm.com/careers/job/446722543808",
    "https://careers.qualcomm.com/careers/job/446722544427",
    "https://careers.qualcomm.com/careers/job/446722544428",
+   "https://careers.qualcomm.com/careers/job/446722545643",
    "https://careers.qualcomm.com/careers/job/446722548033"
   ],
   "Rivian": [
@@ -13630,6 +13634,7 @@
    "/job/Malaysia-Penang/Supply-Chain-Analyst_JR0289852": "Supply Chain Analyst",
    "/job/Malaysia-Penang/Supply-Chain-Technical-Analyst_JR0287200": "Supply Chain Technical Analyst",
    "/job/Malaysia-Penang/System-Software-Validation-Engineer_JR0289766": "System Software Validation Engineer",
+   "/job/Malaysia-Penang/TEG-Equipment-Engineer--Contract-_JR0289908": "TEG Equipment Engineer (Contract)",
    "/job/Malaysia-Penang/Test-Module-Engineer_JR0289661": "Test Module Engineer",
    "/job/Malaysia-Penang/Testchip-Analog-Product-Development-Engineer--HVM-position_JR0287236-1": "Testchip Analog Product Development Engineer- HVM position",
    "/job/Malaysia-Penang/Testchip-Analog-Product-Development-Engineer--HVM-position_JR0287260-1": "Testchip Analog Product Development Engineer- HVM position",
@@ -13709,6 +13714,7 @@
    "/job/Taiwan-Taipei/Senior-Linux-Camera-Software-Engineer--2D-3D-and-GMSL_JR0289351": "Senior Linux Camera Software Engineer, 2D/3D and GMSL",
    "/job/Taiwan-Taipei/Senior-Linux-GPU-Software-Engineer--Media-and-AI_JR0289337": "Senior Linux GPU Software Engineer, Media and AI",
    "/job/Taiwan-Taipei/Senior-Linux-I-O-and-Sensor-Integration-Engineer_JR0289327": "Senior Linux I/O and Sensor Integration Engineer",
+   "/job/Taiwan-Taipei/Senior-RF-PCB-Layout-Engineer_JR0288980": "Senior PCB Layout Engineer",
    "/job/US-Arizona-Phoenix/ATD-MIHL-Equipment-Development-Engineer_JR0289363": "ATD MIHL Equipment Development Engineer",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392": "Advanced Packaging Failure Analysis Engineer \u2013 Federal",
    "/job/US-Arizona-Phoenix/Assembly-and-Test-Commodity-Manager_JR0284805": "Assembly and Test Commodity Manager",
@@ -13922,6 +13928,7 @@
    "/job/US-Washington-DC/Senior-Business-Development-Manager_JR0287384": "Senior Business Development Manager",
    "/job/Vietnam-Ho_Chi_Minh_City/Failure-Analysis-Engineering_JR0289619-1": "Failure Analysis Engineering",
    "/job/Vietnam-Ho_Chi_Minh_City/Logistics-Operations-Manager-for-Customs-compliance-operations_JR0288022-1": "Logistics Operations Manager for Customs compliance operations",
+   "/job/Vietnam-Ho_Chi_Minh_City/Module-Engineer-for-Assembly-Department_JR0289912": "Module Engineer for Assembly Department",
    "/job/Vietnam-Ho_Chi_Minh_City/Module-Engineer-within-Test-Engineering-Department_JR0289668": "Module Engineer within Test Engineering Department",
    "/job/Vietnam-Ho_Chi_Minh_City/NPI-Technical-Program-Manager_JR0289593": "NPI Technical Program Manager",
    "/job/Vietnam-Ho_Chi_Minh_City/Senior-Quality-Engineer---Process-Control--FMEA-_JR0289586": "Senior Quality Engineer - Process Control (FMEA)",
@@ -18827,6 +18834,7 @@
    "https://careers.qualcomm.com/careers/job/446722543808": "CPU Power Analysis Engineer, Senior - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446722544427": "Linux Distribution - Staff Engineer (Linux Software)",
    "https://careers.qualcomm.com/careers/job/446722544428": "Engineering Technician",
+   "https://careers.qualcomm.com/careers/job/446722545643": "Sr Product Manager",
    "https://careers.qualcomm.com/careers/job/446722548033": "GPU Research Engineer"
   },
   "Rivian": {
