@@ -1,7 +1,7 @@
 {
  "failures": {
+  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -832,6 +832,7 @@
    "10528817",
    "10530583",
    "10530854",
+   "10532796",
    "10533788",
    "10533789",
    "10534458",
@@ -8631,6 +8632,7 @@
    "https://careers.qualcomm.com/careers/job/446721034757",
    "https://careers.qualcomm.com/careers/job/446721034759",
    "https://careers.qualcomm.com/careers/job/446721035541",
+   "https://careers.qualcomm.com/careers/job/446721035544",
    "https://careers.qualcomm.com/careers/job/446721035547",
    "https://careers.qualcomm.com/careers/job/446721035936",
    "https://careers.qualcomm.com/careers/job/446721035939",
@@ -9378,6 +9380,7 @@
    "https://careers.rivian.com/careers-home/jobs/40474?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/40936?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -9536,7 +9539,8 @@
    "https://us-careers-rivian.icims.com/jobs/40346/login",
    "https://us-careers-rivian.icims.com/jobs/40474/login",
    "https://us-careers-rivian.icims.com/jobs/40540/login",
-   "https://us-careers-rivian.icims.com/jobs/40771/login"
+   "https://us-careers-rivian.icims.com/jobs/40771/login",
+   "https://us-careers-rivian.icims.com/jobs/40936/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -11498,6 +11502,7 @@
    "10528817": "Software Development Engineer, AWS Neuron, Annapurna Labs",
    "10530583": "Applied Scientist, Neuron ARG, Annapurna ML",
    "10530854": "Sr. Software Engineer- AI/ML, AWS Neuron",
+   "10532796": "ASIC Engineer",
    "10533788": "Sr Cloud Hardware Dev Engineer, AWS Generative AI & ML Servers",
    "10533789": "Sr Cloud Hardware Dev Engineer, AWS Generative AI & ML Servers",
    "10534458": "AI Hardware Systems Engineer, Annapurna Labs, Trainium Machine Learning Fleet Operations",
@@ -12692,7 +12697,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -12919,7 +12924,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Technician-Machinery---Equip-C-Shift_R028067": "Mfg Technician Machinery & Equip C Shift",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027691": "DFT Lead Engineer",
@@ -14696,7 +14701,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
@@ -19021,6 +19026,7 @@
    "https://careers.qualcomm.com/careers/job/446721034757": "GenAI Engineer (Up to Staff level)",
    "https://careers.qualcomm.com/careers/job/446721034759": "Staff Android Software Engineer (On-Device AI Prototyping)",
    "https://careers.qualcomm.com/careers/job/446721035541": "Oryon CPU Post-Silicon Harware Validation & Debug Engineer (Senior/Lead/Staff)",
+   "https://careers.qualcomm.com/careers/job/446721035544": "CPU Core Validation Engineer (Staff/Senior Staff) - CPU Pipeline and uarch experts",
    "https://careers.qualcomm.com/careers/job/446721035547": "CPU Tools, Platform & QA - Staff / Senior Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446721035936": "XR Software Senior Engineer",
    "https://careers.qualcomm.com/careers/job/446721035939": "XR Software Senior Engineer",
@@ -19732,6 +19738,7 @@
    "https://careers.rivian.com/careers-home/jobs/40474?lang=en-us&previousLocale=en-US": "Senior Global Supply Manager - Drive Unit Components",
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US": "Group Leader, Maintenance (Off Shift- Various Shops)",
+   "https://careers.rivian.com/careers-home/jobs/40936?lang=en-us&previousLocale=en-US": "Lead, Remodels & Special Projects, Commercial Facilities",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -19880,7 +19887,8 @@
    "https://us-careers-rivian.icims.com/jobs/40346/login": "Sr. Field Service Technician, Night Shift - Fishers, IN",
    "https://us-careers-rivian.icims.com/jobs/40474/login": "Senior Global Supply Manager - Drive Unit Components",
    "https://us-careers-rivian.icims.com/jobs/40540/login": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
-   "https://us-careers-rivian.icims.com/jobs/40771/login": "Group Leader, Maintenance (Off Shift- Various Shops)"
+   "https://us-careers-rivian.icims.com/jobs/40771/login": "Group Leader, Maintenance (Off Shift- Various Shops)",
+   "https://us-careers-rivian.icims.com/jobs/40936/login": "Lead, Remodels & Special Projects, Commercial Facilities"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
@@ -21147,7 +21155,6 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
