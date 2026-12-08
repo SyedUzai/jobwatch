@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1983,6 +1983,8 @@
    "/job/ISR-Tel-Aviv-University/R-D-Software-Development_R027878-5",
    "/job/ISR-Tel-Aviv-University/Verification-Engineer_R027910-4",
    "/job/ITA-Milan-Remote-Location/Kubernetes-Platform-Architect_R026836",
+   "/job/Korea-Seoul-HiBrand/R-D-Packaging-Lab-Technician_R028192-1",
+   "/job/Korea-Seoul-HiBrand/SQE-Engineer_R028169",
    "/job/Malaysia-Jitra-Remote-Location/MFG-OPS-SUPOORT-1_R027885",
    "/job/Malaysia-Jitra-Remote-Location/MFG-OPS-SUPPORT-1_R027882",
    "/job/Malaysia-Jitra-Remote-Location/MFG-OPS-SUPPORT-1_R027883",
@@ -12248,6 +12250,8 @@
    "/job/ISR-Tel-Aviv-University/R-D-Software-Development_R027878-5": "R&D Software Development",
    "/job/ISR-Tel-Aviv-University/Verification-Engineer_R027910-4": "Verification Engineer",
    "/job/ITA-Milan-Remote-Location/Kubernetes-Platform-Architect_R026836": "Principal Kubernetes Solutions Architect",
+   "/job/Korea-Seoul-HiBrand/R-D-Packaging-Lab-Technician_R028192-1": "R&D Packaging Lab Technician",
+   "/job/Korea-Seoul-HiBrand/SQE-Engineer_R028169": "SQE Engineer",
    "/job/Malaysia-Jitra-Remote-Location/MFG-OPS-SUPOORT-1_R027885": "MFG OPS SUPOORT 1",
    "/job/Malaysia-Jitra-Remote-Location/MFG-OPS-SUPPORT-1_R027883": "MFG OPS SUPPORT 1",
    "/job/Malaysia-Jitra-Remote-Location/MFG-OPS-SUPPORT-1_R027884": "MFG OPS SUPPORT 1",
