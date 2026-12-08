@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -174,6 +174,7 @@
    "https://canadacareers-amd.icims.com/jobs/107082/login",
    "https://canadacareers-amd.icims.com/jobs/84595/login",
    "https://canadacareers-amd.icims.com/jobs/86897/login",
+   "https://canadacareers-amd.icims.com/jobs/88718/login",
    "https://canadacareers-amd.icims.com/jobs/90713/login",
    "https://canadacareers-amd.icims.com/jobs/92896/login",
    "https://canadacareers-amd.icims.com/jobs/92938/login",
@@ -492,6 +493,7 @@
    "https://careers.amd.com/careers-home/jobs/87860?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/87968?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/88488?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/88718?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/89497?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/89557?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/89564?lang=en-us",
@@ -1167,6 +1169,7 @@
    "https://jobs.apple.com/en-us/details/200675210-3543/sram-circuit-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200675210-3760/sram-circuit-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200675591-0836/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200676520-0836/mac-systems-power-delivery-architect?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200677662-3401/sensing-imaging-fpga-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200677662-3543/sensing-imaging-fpga-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200677673-3401/sensing-imaging-fpga-engineer?team=HRDWR",
@@ -1217,6 +1220,7 @@
    "https://jobs.apple.com/en-us/details/200688716-1418/java-quality-engineer-radar-engineering?team=CORSV",
    "https://jobs.apple.com/en-us/details/200688780-0836/advanced-manufacturing-engineer-iphone?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200689200-0836/hardware-system-integration-electrical-engineer-mac?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200689245-0836/machine-learning-algorithm-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200689510-0836/build-and-release-engineer-hss?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200689539-0836/staff-engineering-program-manager-lead-service-special-projects?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200689632-3337/senior-security-engineer-strategic-risk?team=SFTWR",
@@ -1707,6 +1711,7 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698001-0776/partner-success-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200698012-0836/asic-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698013-0836/asic-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698022-2459/aiml-senior-ml-engineer-responsible-ai-and-safety?team=MLAI",
@@ -1757,11 +1762,16 @@
    "https://jobs.apple.com/en-us/details/200698391-0836/hardware-systems-validation-test-automation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698399-7139/global-sourcing-supply-manager?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200698402-3715/materials-program-manager?team=OPMFG",
+   "https://jobs.apple.com/en-us/details/200698482-0836/senior-computer-vision-software-engineer-camera-technologies-systems?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698485-0836/technical-partner-integrations-specialist?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698485-2459/technical-partner-integrations-specialist?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698494-3401/haptics-product-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698497-3401/haptics-product-design-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200698511-0836/iphone-hardware-test-engineer-iphone-system-ee-team?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200698511-0836/iphone-hardware-test-engineer-iphone-system-ee-team?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698528-0836/hardware-system-design-electrical-engineer-iphone-devboard?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698542-0836/lab-technician?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698554-3401/display-core-technology-electrical-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -4421,6 +4431,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556863824",
    "https://apply.careers.microsoft.com/careers/job/1970393556863825",
    "https://apply.careers.microsoft.com/careers/job/1970393556864903",
+   "https://apply.careers.microsoft.com/careers/job/1970393556866298",
    "https://apply.careers.microsoft.com/careers/job/1970393556866767",
    "https://apply.careers.microsoft.com/careers/job/1970393556867345",
    "https://apply.careers.microsoft.com/careers/job/1970393556867397",
@@ -4836,6 +4847,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557025847",
    "https://apply.careers.microsoft.com/careers/job/1970393557025903",
    "https://apply.careers.microsoft.com/careers/job/1970393557025997",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026001",
    "https://apply.careers.microsoft.com/careers/job/1970393557026008",
    "https://apply.careers.microsoft.com/careers/job/1970393557026011",
    "https://apply.careers.microsoft.com/careers/job/1970393557026326",
@@ -9166,7 +9178,9 @@
    "https://careers.qualcomm.com/careers/job/446722548033",
    "https://careers.qualcomm.com/careers/job/446722550254",
    "https://careers.qualcomm.com/careers/job/446722551392",
-   "https://careers.qualcomm.com/careers/job/446722552788"
+   "https://careers.qualcomm.com/careers/job/446722552788",
+   "https://careers.qualcomm.com/careers/job/446722561204",
+   "https://careers.qualcomm.com/careers/job/446722570186"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -10429,7 +10443,8 @@
    "8427947",
    "8435392",
    "8458009",
-   "8458106"
+   "8458106",
+   "8464008"
   ],
   "d-Matrix": [
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675",
@@ -10805,6 +10820,7 @@
    "https://canadacareers-amd.icims.com/jobs/107082/login": "IP Silicon Validation/ Systems Application Engineer",
    "https://canadacareers-amd.icims.com/jobs/84595/login": "Physical Design Engineer",
    "https://canadacareers-amd.icims.com/jobs/86897/login": "SOC CAD Engineer",
+   "https://canadacareers-amd.icims.com/jobs/88718/login": "Design Engineer for DFT",
    "https://canadacareers-amd.icims.com/jobs/90713/login": "RTL/Firmware Design Engineer",
    "https://canadacareers-amd.icims.com/jobs/92896/login": "Physical Design Engineer",
    "https://canadacareers-amd.icims.com/jobs/92938/login": "Analog/Mixed-Signal SerDes Design Engineer",
@@ -11116,6 +11132,7 @@
    "https://careers.amd.com/careers-home/jobs/87860?lang=en-us": "AI Infrastructure Solutions Marketing Manager",
    "https://careers.amd.com/careers-home/jobs/87968?lang=en-us": "Lead/Staff AI/ML Validation Engineer (GPU/Runtime)",
    "https://careers.amd.com/careers-home/jobs/88488?lang=en-us": "CPU Verification Engineer",
+   "https://careers.amd.com/careers-home/jobs/88718?lang=en-us": "Design Engineer for DFT",
    "https://careers.amd.com/careers-home/jobs/89497?lang=en-us": "AI Framework Engineer",
    "https://careers.amd.com/careers-home/jobs/89557?lang=en-us": "Spring/Summer 2027 Masters AI Rack & Cluster Thermal Engineering Co-Op",
    "https://careers.amd.com/careers-home/jobs/89564?lang=en-us": "Spring/Summer 2027 Masters AI Rack/Cluster Design Engineering Co-Op",
@@ -11778,6 +11795,7 @@
    "https://jobs.apple.com/en-us/details/200675210-3543/sram-circuit-design-engineer?team=HRDWR": "SRAM Circuit Design Engineer",
    "https://jobs.apple.com/en-us/details/200675210-3760/sram-circuit-design-engineer?team=HRDWR": "SRAM Circuit Design Engineer",
    "https://jobs.apple.com/en-us/details/200675591-0836/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems?team=SFTWR": "iOS Developer Tools Engineer \u2013 Car Experience, Wireless Technologies & Ecosystems",
+   "https://jobs.apple.com/en-us/details/200676520-0836/mac-systems-power-delivery-architect?team=HRDWR": "Mac Systems Power Delivery Architect",
    "https://jobs.apple.com/en-us/details/200677662-3401/sensing-imaging-fpga-engineer?team=HRDWR": "Sensing & Imaging FPGA Engineer",
    "https://jobs.apple.com/en-us/details/200677662-3543/sensing-imaging-fpga-engineer?team=HRDWR": "Sensing & Imaging FPGA Engineer",
    "https://jobs.apple.com/en-us/details/200677673-3401/sensing-imaging-fpga-engineer?team=HRDWR": "Sensing & Imaging FPGA Engineer",
@@ -11826,6 +11844,7 @@
    "https://jobs.apple.com/en-us/details/200688353-3435/mde-softgoods?team=OPMFG": "MDE, SoftGoods",
    "https://jobs.apple.com/en-us/details/200688403-3715/technology-evangelist-ai?team=MKTG": "Technology Evangelist - AI",
    "https://jobs.apple.com/en-us/details/200688716-1418/java-quality-engineer-radar-engineering?team=CORSV": "Java Quality Engineer, Radar Engineering",
+   "https://jobs.apple.com/en-us/details/200689245-0836/machine-learning-algorithm-engineer?team=HRDWR": "Machine Learning Algorithm Engineer",
    "https://jobs.apple.com/en-us/details/200689510-0836/build-and-release-engineer-hss?team=SFTWR": "Build and Release Engineer - HSS",
    "https://jobs.apple.com/en-us/details/200689539-0836/staff-engineering-program-manager-lead-service-special-projects?team=SFTWR": "Staff Engineering Program Manager, Lead , Service Special Projects",
    "https://jobs.apple.com/en-us/details/200689632-3337/senior-security-engineer-strategic-risk?team=SFTWR": "Senior Security Engineer - Strategic Risk",
@@ -12301,6 +12320,7 @@
    "https://jobs.apple.com/en-us/details/200697993-0836/senior-security-analyst-apple-services-engineering?team=SFTWR": "Senior Security Analyst - Apple Services Engineering",
    "https://jobs.apple.com/en-us/details/200698001-0776/partner-success-engineer?team=SFTWR": "Partner Success Engineer",
    "https://jobs.apple.com/en-us/details/200698003-3956/senior-engineering-manager-is-t-enablement-engineering?team=SFTWR": "Senior Engineering Manager, IS&T Enablement Engineering",
+   "https://jobs.apple.com/en-us/details/200698012-0836/asic-design-engineer?team=HRDWR": "ASIC Design Engineer",
    "https://jobs.apple.com/en-us/details/200698013-0836/asic-design-engineer?team=HRDWR": "ASIC Design Engineer",
    "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR": "Systems Software Engineer, Vision Products Team",
    "https://jobs.apple.com/en-us/details/200698022-2459/aiml-senior-ml-engineer-responsible-ai-and-safety?team=MLAI": "AIML - Senior ML Engineer, Responsible AI and Safety",
@@ -12351,11 +12371,16 @@
    "https://jobs.apple.com/en-us/details/200698391-0836/hardware-systems-validation-test-automation-engineer?team=HRDWR": "Hardware Systems Validation & Test Automation Engineer",
    "https://jobs.apple.com/en-us/details/200698399-7139/global-sourcing-supply-manager?team=OPMFG": "Global Sourcing & Supply Manager",
    "https://jobs.apple.com/en-us/details/200698402-3715/materials-program-manager?team=OPMFG": "Materials Program Manager",
+   "https://jobs.apple.com/en-us/details/200698482-0836/senior-computer-vision-software-engineer-camera-technologies-systems?team=SFTWR": "Senior Computer Vision Software Engineer \u2014 Camera Technologies & Systems",
    "https://jobs.apple.com/en-us/details/200698485-0836/technical-partner-integrations-specialist?team=MKTG": "Technical Partner Integrations Specialist",
    "https://jobs.apple.com/en-us/details/200698485-2459/technical-partner-integrations-specialist?team=MKTG": "Technical Partner Integrations Specialist",
    "https://jobs.apple.com/en-us/details/200698494-3401/haptics-product-design-engineer?team=HRDWR": "Haptics Product Design Engineer",
    "https://jobs.apple.com/en-us/details/200698497-3401/haptics-product-design-engineer?team=HRDWR": "Haptics Product Design Engineer",
-   "https://jobs.apple.com/en-us/details/200698511-0836/iphone-hardware-test-engineer-iphone-system-ee-team?team=HRDWR": "iPhone Hardware Test Engineer \u2013 iPhone System EE Team"
+   "https://jobs.apple.com/en-us/details/200698511-0836/iphone-hardware-test-engineer-iphone-system-ee-team?team=HRDWR": "iPhone Hardware Test Engineer \u2013 iPhone System EE Team",
+   "https://jobs.apple.com/en-us/details/200698528-0836/hardware-system-design-electrical-engineer-iphone-devboard?team=HRDWR": "Hardware System Design Electrical Engineer - iPhone Devboard",
+   "https://jobs.apple.com/en-us/details/200698542-0836/lab-technician?team=HRDWR": "Lab Technician",
+   "https://jobs.apple.com/en-us/details/200698554-3401/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer",
+   "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -14840,6 +14865,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556863824": "Senior Quantum Design Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393556863825": "Senior Quantum Analog Mixed-Signal Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393556864903": "Sr Consultant - Infra",
+   "https://apply.careers.microsoft.com/careers/job/1970393556866298": "Software Engineer II - Full Stack",
    "https://apply.careers.microsoft.com/careers/job/1970393556866767": "Solution Engineer - Cloud & AI Software, Dev Tools, and AI",
    "https://apply.careers.microsoft.com/careers/job/1970393556867345": "Data Center Critical Environment Technician Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393556867397": "Senior SoC Design Engineer",
@@ -15235,6 +15261,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557025847": "Principal Applied Scientist",
    "https://apply.careers.microsoft.com/careers/job/1970393557025903": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557025997": "Senior Printed Circuit Board\u00a0(PCB) Designer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557026001": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557026008": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557026011": "Quantum Systems Stability & Sensitivity Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557026326": "Principal Software Engineering Manager - Ads",
@@ -19479,7 +19506,9 @@
    "https://careers.qualcomm.com/careers/job/446722548033": "GPU Research Engineer",
    "https://careers.qualcomm.com/careers/job/446722550254": "RTL(PMIC) Design - Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446722551392": "Staff Engineer",
-   "https://careers.qualcomm.com/careers/job/446722552788": "SOC Design - Sr Engineer"
+   "https://careers.qualcomm.com/careers/job/446722552788": "SOC Design - Sr Engineer",
+   "https://careers.qualcomm.com/careers/job/446722561204": "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+   "https://careers.qualcomm.com/careers/job/446722570186": "Staff Engineer, Hardware Systems Design (AI Data Center)"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
@@ -20683,7 +20712,8 @@
    "8427947": "Staff Vehicle Controls Engineer, Steering",
    "8435392": "Machine Learning Engineer, DRV, Scenes",
    "8458009": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-   "8458106": "Systems Engineer, Motion Safety"
+   "8458106": "Systems Engineer, Motion Safety",
+   "8464008": "2027 Summer Intern, BS/MS, Machine Learning Engineer"
   },
   "d-Matrix": {
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675": "Director, Software Quality Engineering",
