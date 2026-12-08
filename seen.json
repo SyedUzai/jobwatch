@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3353,6 +3353,7 @@
    "/job/Costa-Rica-San-Jose/Server-Quality-and-Reliability-Student-Worker_JR0289485",
    "/job/Costa-Rica-San-Jose/Server-Test-Quality-and-Reliability-Engineer_JR0289486",
    "/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289557",
+   "/job/Emulation-Design-Engineer_JR0289734",
    "/job/Forward-Deployed-Engineer-Agentic-AI_JR0289535-1",
    "/job/Germany-Munich/Application-Debugger-Development-Intern--m-f-d-_JR0287947",
    "/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1",
