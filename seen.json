@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1771,7 +1771,9 @@
    "https://jobs.apple.com/en-us/details/200698528-0836/hardware-system-design-electrical-engineer-iphone-devboard?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698542-0836/lab-technician?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698554-3401/display-core-technology-electrical-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698555-3956/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -4206,6 +4208,7 @@
    "/job/Santa-Clara-CA/Principal-Hardware-Design-Engineer_2604987",
    "/job/Santa-Clara-CA/Principal-Hardware-Engineer_2604860",
    "/job/Santa-Clara-CA/Principal-Optical-Interconnect-Design-Engineer_2605030",
+   "/job/Santa-Clara-CA/Principal-Optics-Reliability-Engineer_2605634-1",
    "/job/Santa-Clara-CA/Principal-Product-Marketing---Enterprise---Data-Center-Networks_2605260",
    "/job/Santa-Clara-CA/Principal-Professional---Oracle-EBS---Oracle-Cloud-Financials--Techno-functional--AI-and-Latest-Technologies-Expertise-_2605077",
    "/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354",
@@ -5788,6 +5791,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557095749",
    "https://apply.careers.microsoft.com/careers/job/1970393557095756",
    "https://apply.careers.microsoft.com/careers/job/1970393557095987",
+   "https://apply.careers.microsoft.com/careers/job/1970393557096389",
    "https://apply.careers.microsoft.com/careers/job/1970393557096759",
    "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "https://apply.careers.microsoft.com/careers/job/1970393557098704",
@@ -5862,6 +5866,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557112240",
    "https://apply.careers.microsoft.com/careers/job/1970393557112246",
    "https://apply.careers.microsoft.com/careers/job/1970393557112745",
+   "https://apply.careers.microsoft.com/careers/job/1970393557112921",
    "https://apply.careers.microsoft.com/careers/job/1970393557113257",
    "https://apply.careers.microsoft.com/careers/job/1970393557113289",
    "https://apply.careers.microsoft.com/careers/job/1970393557113290",
@@ -5918,7 +5923,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130677",
    "https://apply.careers.microsoft.com/careers/job/1970393557130791",
    "https://apply.careers.microsoft.com/careers/job/1970393557130801",
-   "https://apply.careers.microsoft.com/careers/job/1970393557130841"
+   "https://apply.careers.microsoft.com/careers/job/1970393557130841",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130896"
   ],
   "Nvidia": [
    "893375056870",
@@ -8932,6 +8938,7 @@
    "https://careers.qualcomm.com/careers/job/446721944097",
    "https://careers.qualcomm.com/careers/job/446721950919",
    "https://careers.qualcomm.com/careers/job/446721952551",
+   "https://careers.qualcomm.com/careers/job/446721970961",
    "https://careers.qualcomm.com/careers/job/446721972464",
    "https://careers.qualcomm.com/careers/job/446721972474",
    "https://careers.qualcomm.com/careers/job/446721974850",
@@ -9342,6 +9349,7 @@
    "https://careers.rivian.com/careers-home/jobs/40188?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40190?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40346?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/40474?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
@@ -9500,6 +9508,7 @@
    "https://us-careers-rivian.icims.com/jobs/40188/login",
    "https://us-careers-rivian.icims.com/jobs/40190/login",
    "https://us-careers-rivian.icims.com/jobs/40346/login",
+   "https://us-careers-rivian.icims.com/jobs/40474/login",
    "https://us-careers-rivian.icims.com/jobs/40540/login",
    "https://us-careers-rivian.icims.com/jobs/40771/login"
   ],
@@ -12380,7 +12389,9 @@
    "https://jobs.apple.com/en-us/details/200698528-0836/hardware-system-design-electrical-engineer-iphone-devboard?team=HRDWR": "Hardware System Design Electrical Engineer - iPhone Devboard",
    "https://jobs.apple.com/en-us/details/200698542-0836/lab-technician?team=HRDWR": "Lab Technician",
    "https://jobs.apple.com/en-us/details/200698554-3401/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer",
-   "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer"
+   "https://jobs.apple.com/en-us/details/200698554-7141/display-core-technology-electrical-engineer?team=HRDWR": "Display Core Technology Electrical Engineer",
+   "https://jobs.apple.com/en-us/details/200698555-3956/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR": "Cellular RF Systems Architect - Transceiver and Front-End Architecture",
+   "https://jobs.apple.com/en-us/details/200698555-6205/cellular-rf-systems-architect-transceiver-and-front-end-architecture?team=HRDWR": "Cellular RF Systems Architect - Transceiver and Front-End Architecture"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -14648,6 +14659,7 @@
    "/job/Santa-Clara-CA/Principal-Hardware-Design-Engineer_2604987": "Principal Hardware Design Engineer",
    "/job/Santa-Clara-CA/Principal-Hardware-Engineer_2604860": "Principal Board Design Engineer - Data Center",
    "/job/Santa-Clara-CA/Principal-Optical-Interconnect-Design-Engineer_2605030": "Principal Optical Interconnect Design Engineer",
+   "/job/Santa-Clara-CA/Principal-Optics-Reliability-Engineer_2605634-1": "Principal Optics Reliability Engineer",
    "/job/Santa-Clara-CA/Principal-Product-Marketing---Enterprise---Data-Center-Networks_2605260": "Principal Product Marketing - Enterprise & Data Center Networks",
    "/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354": "Principal Professional, Substrate Supply Planning",
    "/job/Santa-Clara-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605394": "Principal RTL Design Engineer - Center of Excellence (COE)",
@@ -16168,6 +16180,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557095749": "Senior Cloud Solution Architect (Cloud & AI Infra)",
    "https://apply.careers.microsoft.com/careers/job/1970393557095756": "Strategic Enterprise Account Executive",
    "https://apply.careers.microsoft.com/careers/job/1970393557095987": "Change Architect",
+   "https://apply.careers.microsoft.com/careers/job/1970393557096389": "Software Engineer II - CTJ - Poly",
    "https://apply.careers.microsoft.com/careers/job/1970393557096759": "Technical Enablement & Automation Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557097217": "Research Intern - Machine Learning for Biology and Healthcare",
    "https://apply.careers.microsoft.com/careers/job/1970393557098704": "Senior Silicon Engineer",
@@ -16242,6 +16255,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557112240": "Industry Advisory - Automotive",
    "https://apply.careers.microsoft.com/careers/job/1970393557112246": "Senior Data Scientist",
    "https://apply.careers.microsoft.com/careers/job/1970393557112745": "Principal Software Engineer - CoreAI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557112921": "Software Engineer II - CTJ - Poly",
    "https://apply.careers.microsoft.com/careers/job/1970393557113257": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557113289": "Research Intern - AI-Assisted Hardware Design and Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557113290": "People Operations Solutions Manager",
@@ -16298,7 +16312,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130677": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557130791": "Sr Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557130801": "Cloud Solution Architect - Security (SFMC)",
-   "https://apply.careers.microsoft.com/careers/job/1970393557130841": "Principal Software Engineer"
+   "https://apply.careers.microsoft.com/careers/job/1970393557130841": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130896": "Software Engineer II - CTJ- POLY"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -19267,6 +19282,7 @@
    "https://careers.qualcomm.com/careers/job/446721944097": "WLAN test - Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446721950919": "RTL Design - Staff",
    "https://careers.qualcomm.com/careers/job/446721952551": "Engineer, Staff",
+   "https://careers.qualcomm.com/careers/job/446721970961": "Package Design Engineer - Staff",
    "https://careers.qualcomm.com/careers/job/446721972464": "Staff Software Engineer",
    "https://careers.qualcomm.com/careers/job/446721972474": "Senior Staff Software Engineer",
    "https://careers.qualcomm.com/careers/job/446721974850": "Support Engineer, Associate",
@@ -19660,6 +19676,7 @@
    "https://careers.rivian.com/careers-home/jobs/40188?lang=en-us&previousLocale=en-US": "Sr. Manager Material Supply (Warehouse)",
    "https://careers.rivian.com/careers-home/jobs/40190?lang=en-us&previousLocale=en-US": "Lead, Charging Real Estate, Commercial Facilities",
    "https://careers.rivian.com/careers-home/jobs/40346?lang=en-us&previousLocale=en-US": "Sr. Field Service Technician, Night Shift - Fishers, IN",
+   "https://careers.rivian.com/careers-home/jobs/40474?lang=en-us&previousLocale=en-US": "Senior Global Supply Manager - Drive Unit Components",
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US": "Group Leader, Maintenance (Off Shift- Various Shops)",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
@@ -19808,6 +19825,7 @@
    "https://us-careers-rivian.icims.com/jobs/40188/login": "Sr. Manager Material Supply (Warehouse)",
    "https://us-careers-rivian.icims.com/jobs/40190/login": "Lead, Charging Real Estate, Commercial Facilities",
    "https://us-careers-rivian.icims.com/jobs/40346/login": "Sr. Field Service Technician, Night Shift - Fishers, IN",
+   "https://us-careers-rivian.icims.com/jobs/40474/login": "Senior Global Supply Manager - Drive Unit Components",
    "https://us-careers-rivian.icims.com/jobs/40540/login": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
    "https://us-careers-rivian.icims.com/jobs/40771/login": "Group Leader, Maintenance (Off Shift- Various Shops)"
   },
