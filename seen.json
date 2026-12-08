@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -4551,6 +4552,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557000205",
    "https://apply.careers.microsoft.com/careers/job/1970393557000673",
    "https://apply.careers.microsoft.com/careers/job/1970393557000677",
+   "https://apply.careers.microsoft.com/careers/job/1970393557000927",
    "https://apply.careers.microsoft.com/careers/job/1970393557001288",
    "https://apply.careers.microsoft.com/careers/job/1970393557001292",
    "https://apply.careers.microsoft.com/careers/job/1970393557001325",
@@ -5789,6 +5791,7 @@
    "893391942298",
    "893391949021",
    "893392054624",
+   "893392128379",
    "893392128571",
    "893392136790",
    "893392163272",
@@ -14687,6 +14690,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557000205": "Construction Project Management",
    "https://apply.careers.microsoft.com/careers/job/1970393557000673": "Senior Software Engineer - Azure Storage",
    "https://apply.careers.microsoft.com/careers/job/1970393557000677": "Developer & GitHub Sales, Technical Enablement and Community Lead",
+   "https://apply.careers.microsoft.com/careers/job/1970393557000927": "Senior Software Engineer - C# + Azure",
    "https://apply.careers.microsoft.com/careers/job/1970393557001288": "Data Center Technician",
    "https://apply.careers.microsoft.com/careers/job/1970393557001292": "Senior Critical Environment Technician",
    "https://apply.careers.microsoft.com/careers/job/1970393557001325": "Principal Group Security Assurance Manager",
@@ -15886,6 +15890,7 @@
    "893391942298": "Senior System Verification Engineer",
    "893391949021": "Senior System Software Architect, AI Networking",
    "893392054624": "Senior Software Engineer - Networking",
+   "893392128379": "Senior Software Technical Program Manager",
    "893392128571": "Senior Software Engineer, Subnet Management",
    "893392136790": "Senior Performance Verification Engineer",
    "893392163272": "Senior GPU PCIe and Boot Architect",
