@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1790,6 +1790,7 @@
    "https://jobs.apple.com/en-us/details/200698373-3631/pr-manager-apple-watch-home-audio-and-services-korea?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698376-0836/senior-regulatory-program-manager-apple-services?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200698383-3715/battery-product-design-engineer-intern?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698384-6482/business-development-manager-apple-pay-ecommerce-japan-and-south-korea?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200698391-0836/hardware-systems-validation-test-automation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698399-7139/global-sourcing-supply-manager?team=OPMFG",
@@ -5653,6 +5654,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075043",
    "https://apply.careers.microsoft.com/careers/job/1970393557075047",
    "https://apply.careers.microsoft.com/careers/job/1970393557075051",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075088",
    "https://apply.careers.microsoft.com/careers/job/1970393557075098",
    "https://apply.careers.microsoft.com/careers/job/1970393557075102",
    "https://apply.careers.microsoft.com/careers/job/1970393557075111",
@@ -12532,6 +12534,7 @@
    "https://jobs.apple.com/en-us/details/200698373-3631/pr-manager-apple-watch-home-audio-and-services-korea?team=MKTG": "PR Manager, Apple Watch, Home & Audio and Services - Korea",
    "https://jobs.apple.com/en-us/details/200698376-0836/senior-regulatory-program-manager-apple-services?team=SFTWR": "Senior Regulatory Program Manager, Apple Services",
    "https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI": "Machine Learning Engineer - Proactive",
+   "https://jobs.apple.com/en-us/details/200698383-3715/battery-product-design-engineer-intern?team=HRDWR": "Battery Product Design Engineer - Intern",
    "https://jobs.apple.com/en-us/details/200698384-6482/business-development-manager-apple-pay-ecommerce-japan-and-south-korea?team=SLDEV": "Business Development Manager, Apple Pay eCommerce, Japan and South Korea",
    "https://jobs.apple.com/en-us/details/200698391-0836/hardware-systems-validation-test-automation-engineer?team=HRDWR": "Hardware Systems Validation & Test Automation Engineer",
    "https://jobs.apple.com/en-us/details/200698399-7139/global-sourcing-supply-manager?team=OPMFG": "Global Sourcing & Supply Manager",
@@ -12826,7 +12829,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -13061,7 +13064,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Technician-Machinery---Equip-C-Shift_R028067": "Mfg Technician Machinery & Equip C Shift",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027691": "DFT Lead Engineer",
@@ -14848,7 +14851,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
@@ -16172,6 +16175,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075043": "Principal Data Scientist",
    "https://apply.careers.microsoft.com/careers/job/1970393557075047": "Senior Director, Microsoft Azure Catalyst & Agentic Operations Product Marketing",
    "https://apply.careers.microsoft.com/careers/job/1970393557075051": "Principal Software Engineer - AI Training Systems (CoreAI)",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075088": "Cloud Solution Architecture - Infra & AI",
    "https://apply.careers.microsoft.com/careers/job/1970393557075098": "Senior Hardware Board Design Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557075102": "Digital Solution Area Specialist Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557075111": "Silicon Physical Design Engineer II",
@@ -21342,6 +21346,7 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
+  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
