@@ -1,7 +1,6 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3111,6 +3110,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/136074306319721158-customer-engineer-digital-natives",
    "https://www.google.com/about/careers/applications/jobs/results/136076691100312262-senior-staff-software-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/136089218446172870-senior-data-engineer-merchant-shopping",
+   "https://www.google.com/about/careers/applications/jobs/results/136261764462322374-senior-software-engineer-aiml-google-labs",
    "https://www.google.com/about/careers/applications/jobs/results/136306987246723782-software-engineering-associate-greach-program-for-people-with-disabilities-japanese",
    "https://www.google.com/about/careers/applications/jobs/results/136388216889451206-tpu-validation-manager",
    "https://www.google.com/about/careers/applications/jobs/results/136546867881091782-senior-software-engineer-aiml-google-cloud",
@@ -9448,7 +9448,8 @@
    "https://careers.qualcomm.com/careers/job/446722572680",
    "https://careers.qualcomm.com/careers/job/446722572903",
    "https://careers.qualcomm.com/careers/job/446722581214",
-   "https://careers.qualcomm.com/careers/job/446722583621"
+   "https://careers.qualcomm.com/careers/job/446722583621",
+   "https://careers.qualcomm.com/careers/job/446722585666"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -13943,6 +13944,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/136074306319721158-customer-engineer-digital-natives": "Customer Engineer, Digital Natives",
    "https://www.google.com/about/careers/applications/jobs/results/136076691100312262-senior-staff-software-engineer": "Senior Staff Software Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/136089218446172870-senior-data-engineer-merchant-shopping": "Senior Data Engineer, Merchant Shopping",
+   "https://www.google.com/about/careers/applications/jobs/results/136261764462322374-senior-software-engineer-aiml-google-labs": "Senior Software Engineer, AI/ML, Google Labs",
    "https://www.google.com/about/careers/applications/jobs/results/136306987246723782-software-engineering-associate-greach-program-for-people-with-disabilities-japanese": "Software Engineering Associate, gReach Program for People with Disabilities \u969c\u304c\u3044\u8005\u96c7\u7528 (Japanese)",
    "https://www.google.com/about/careers/applications/jobs/results/136388216889451206-tpu-validation-manager": "TPU Validation Manager",
    "https://www.google.com/about/careers/applications/jobs/results/136546867881091782-senior-software-engineer-aiml-google-cloud": "Senior Software Engineer, AI/ML, Google Cloud",
@@ -20069,7 +20071,8 @@
    "https://careers.qualcomm.com/careers/job/446722572680": "Physical Design Engineer, Sr Lead",
    "https://careers.qualcomm.com/careers/job/446722572903": "DFT Senior Engineer",
    "https://careers.qualcomm.com/careers/job/446722581214": "Sr HardWare Program Manager",
-   "https://careers.qualcomm.com/careers/job/446722583621": "ASIC/NoC CAD Design & Deployment Engineer - Qualcomm - Guyancourt"
+   "https://careers.qualcomm.com/careers/job/446722583621": "ASIC/NoC CAD Design & Deployment Engineer - Qualcomm - Guyancourt",
+   "https://careers.qualcomm.com/careers/job/446722585666": "AI and DSP Applications Software (Engineer to Sr level)"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
@@ -21659,7 +21662,6 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
