@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1024,6 +1025,7 @@
    "10620612",
    "10622464",
    "10624369",
+   "10624891",
    "3168925",
    "3205794"
   ],
@@ -1894,6 +1896,7 @@
    "https://jobs.apple.com/en-us/details/200698776-0157/change-management-training-lead-applecare-technologies?team=CUST",
    "https://jobs.apple.com/en-us/details/200698781-0836/senior-product-manager-retail-technology-personalization?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200698783-3875/us-business-pro?team=APPST",
+   "https://jobs.apple.com/en-us/details/200698812-0670/media-strategist-apple-tv?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698818-3350/swift-software-engineer-productivity-apps?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698824-0836/technical-product-manager-ecommerce?team=MLAI"
   ],
@@ -4334,7 +4337,8 @@
    "5493962008",
    "5498542008",
    "5501845008",
-   "5501856008"
+   "5501856008",
+   "5506048008"
   ],
   "Marvell": [
    "/job/Austin-TX/Enterprise-Crisis-Management-Owner_2602518",
@@ -6219,6 +6223,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114227",
    "https://apply.careers.microsoft.com/careers/job/1970393557114229",
    "https://apply.careers.microsoft.com/careers/job/1970393557114231",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114270",
    "https://apply.careers.microsoft.com/careers/job/1970393557114370",
    "https://apply.careers.microsoft.com/careers/job/1970393557114378",
    "https://apply.careers.microsoft.com/careers/job/1970393557114415",
@@ -6263,6 +6268,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557115427",
    "https://apply.careers.microsoft.com/careers/job/1970393557130479",
    "https://apply.careers.microsoft.com/careers/job/1970393557130651",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130666",
    "https://apply.careers.microsoft.com/careers/job/1970393557130677",
    "https://apply.careers.microsoft.com/careers/job/1970393557130791",
    "https://apply.careers.microsoft.com/careers/job/1970393557130801",
@@ -8605,6 +8611,7 @@
    "https://careers.qualcomm.com/careers/job/446718043315",
    "https://careers.qualcomm.com/careers/job/446718044098",
    "https://careers.qualcomm.com/careers/job/446718055817",
+   "https://careers.qualcomm.com/careers/job/446718103204",
    "https://careers.qualcomm.com/careers/job/446718120116",
    "https://careers.qualcomm.com/careers/job/446718146936",
    "https://careers.qualcomm.com/careers/job/446718149954",
@@ -8910,6 +8917,7 @@
    "https://careers.qualcomm.com/careers/job/446720713298",
    "https://careers.qualcomm.com/careers/job/446720740525",
    "https://careers.qualcomm.com/careers/job/446720740540",
+   "https://careers.qualcomm.com/careers/job/446720740550",
    "https://careers.qualcomm.com/careers/job/446720740649",
    "https://careers.qualcomm.com/careers/job/446720740912",
    "https://careers.qualcomm.com/careers/job/446720749612",
@@ -9035,6 +9043,7 @@
    "https://careers.qualcomm.com/careers/job/446721079556",
    "https://careers.qualcomm.com/careers/job/446721085221",
    "https://careers.qualcomm.com/careers/job/446721085767",
+   "https://careers.qualcomm.com/careers/job/446721085772",
    "https://careers.qualcomm.com/careers/job/446721085855",
    "https://careers.qualcomm.com/careers/job/446721086997",
    "https://careers.qualcomm.com/careers/job/446721086999",
@@ -9095,6 +9104,7 @@
    "https://careers.qualcomm.com/careers/job/446721160080",
    "https://careers.qualcomm.com/careers/job/446721161154",
    "https://careers.qualcomm.com/careers/job/446721161405",
+   "https://careers.qualcomm.com/careers/job/446721161408",
    "https://careers.qualcomm.com/careers/job/446721161553",
    "https://careers.qualcomm.com/careers/job/446721164775",
    "https://careers.qualcomm.com/careers/job/446721165073",
@@ -9325,6 +9335,7 @@
    "https://careers.qualcomm.com/careers/job/446721802563",
    "https://careers.qualcomm.com/careers/job/446721803999",
    "https://careers.qualcomm.com/careers/job/446721805331",
+   "https://careers.qualcomm.com/careers/job/446721807877",
    "https://careers.qualcomm.com/careers/job/446721825099",
    "https://careers.qualcomm.com/careers/job/446721828468",
    "https://careers.qualcomm.com/careers/job/446721829462",
@@ -9637,7 +9648,8 @@
    "https://careers.qualcomm.com/careers/job/446722593694",
    "https://careers.qualcomm.com/careers/job/446722594015",
    "https://careers.qualcomm.com/careers/job/446722594432",
-   "https://careers.qualcomm.com/careers/job/446722595202"
+   "https://careers.qualcomm.com/careers/job/446722595202",
+   "https://careers.qualcomm.com/careers/job/446722596987"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -12147,6 +12159,7 @@
    "10620612": "Sr. Memory Subsystem Engineer, MLA Technology",
    "10622464": "Design Verification Manager, Amazon Leo",
    "10624369": "Sr. ASIC Manager, Annapurna Labs",
+   "10624891": "Senior ASIC AI/ML Engineer, Annapurna Labs, MLA SOC, Methodology & Infrastructure",
    "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware",
    "3205794": "Sr. ASIC Design Engineer, Cloud-Scale Machine Learning Acceleration team - Annapurna Labs"
   },
@@ -12999,6 +13012,7 @@
    "https://jobs.apple.com/en-us/details/200698776-0157/change-management-training-lead-applecare-technologies?team=CUST": "Change Management Training Lead, AppleCare Technologies",
    "https://jobs.apple.com/en-us/details/200698781-0836/senior-product-manager-retail-technology-personalization?team=SLDEV": "Senior Product Manager, Retail Technology, Personalization",
    "https://jobs.apple.com/en-us/details/200698783-3875/us-business-pro?team=APPST": "US-Business Pro",
+   "https://jobs.apple.com/en-us/details/200698812-0670/media-strategist-apple-tv?team=MKTG": "Media Strategist, Apple TV",
    "https://jobs.apple.com/en-us/details/200698818-3350/swift-software-engineer-productivity-apps?team=SFTWR": "Swift Software Engineer - Productivity Apps",
    "https://jobs.apple.com/en-us/details/200698824-0836/technical-product-manager-ecommerce?team=MLAI": "Technical Product Manager, eCommerce"
   },
@@ -15282,7 +15296,8 @@
    "5493962008": "Design Verification, Intern Summer 2027",
    "5498542008": "Senior Director of System Engineering",
    "5501845008": "Executive Administrative Assistant ",
-   "5501856008": "Sr Package Assembly Engineer "
+   "5501856008": "Sr Package Assembly Engineer ",
+   "5506048008": "Laser Development Intern \u2013 Summer 2027"
   },
   "Marvell": {
    "/job/Austin-TX/Enterprise-Crisis-Management-Owner_2602518": "Enterprise Crisis Management Owner",
@@ -17096,6 +17111,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114227": "Senior Security Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114229": "Cloud Solution Architecture - Data & AI",
    "https://apply.careers.microsoft.com/careers/job/1970393557114231": "Critical Environment Program Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114270": "Data Center Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557114370": "Digital Cloud Solution Architect - Azure (Danish market)",
    "https://apply.careers.microsoft.com/careers/job/1970393557114378": "Digital Cloud Solution Architecture - Cloud & AI",
    "https://apply.careers.microsoft.com/careers/job/1970393557114415": "Software Engineer - Observability",
@@ -17140,6 +17156,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557115427": "Data Center Technician",
    "https://apply.careers.microsoft.com/careers/job/1970393557130479": "Principal Software Engineer: Foundry Agents - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557130651": "Solution Engineer-Digital Native",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130666": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557130677": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557130791": "Sr Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557130801": "Cloud Solution Architect - Security (SFMC)",
@@ -18814,7 +18831,7 @@
    "76526c4a-9154-4c03-98ee-687fdae924b8": "Senior Labor Relations Partner",
    "76583c87-78ea-4886-906d-81b0a9c05bfe": "Support Delivery Lead",
    "76709e27-2fe8-4930-ac87-76a8ef484a67": "Cloud GTM Program Lead",
-   "76c2a136-4e93-4e1a-bbdf-de4268498838": "Mobile Full-Stack Staff Software Engineer, Consumer Monetization",
+   "76c2a136-4e93-4e1a-bbdf-de4268498838": "Staff Android Software Engineer, Consumer Monetization",
    "770d5c3f-4e72-4b49-aec4-d444e8ad7a64": "Software Engineer, Compute Foundations Systems",
    "772faf37-f0a0-4ea2-9f94-f9ea2c4a8914": "Account Director, Manufacturing- Tokyo",
    "775240dd-6d36-401a-acca-128df0459610": "iOS Engineer, Applied Foundations",
@@ -19462,6 +19479,7 @@
    "https://careers.qualcomm.com/careers/job/446718043315": "Senior engineer / Lead engineer - Linux Kernel Software engineer",
    "https://careers.qualcomm.com/careers/job/446718044098": "Peripherals Design Verification -Sr Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446718055817": "Lead Server Product Architect- Sr Director",
+   "https://careers.qualcomm.com/careers/job/446718103204": "Sr. Engineer, AI Software/Machine Learning Engineering (C++)",
    "https://careers.qualcomm.com/careers/job/446718120116": "Entry Level & Senior Software Engineer, AI Software Platform (Onsite)",
    "https://careers.qualcomm.com/careers/job/446718146936": "Graphics Compiler \u2013 Python Tool Development",
    "https://careers.qualcomm.com/careers/job/446718149954": "Senior Software Engineer, Core AI Software - Haifa",
@@ -19763,6 +19781,7 @@
    "https://careers.qualcomm.com/careers/job/446720713298": "SoC Physical Design Engineer, Senior Staff",
    "https://careers.qualcomm.com/careers/job/446720740525": "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
    "https://careers.qualcomm.com/careers/job/446720740540": "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+   "https://careers.qualcomm.com/careers/job/446720740550": "Engineer, AI Software/Machine Learning (C++)",
    "https://careers.qualcomm.com/careers/job/446720740649": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
    "https://careers.qualcomm.com/careers/job/446720740912": "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
    "https://careers.qualcomm.com/careers/job/446720749612": "Digital Design R&D (Physical Design) Engineer (Lead/Staff/Sr Staff)",
@@ -19885,6 +19904,7 @@
    "https://careers.qualcomm.com/careers/job/446721079556": "Software Engineer, LiteRT / On-Device AI",
    "https://careers.qualcomm.com/careers/job/446721085221": "Staff Tech Modem Software RF Engineer",
    "https://careers.qualcomm.com/careers/job/446721085767": "Senior RFIC Design Engineer",
+   "https://careers.qualcomm.com/careers/job/446721085772": "Senior Embedded Digital Software Engineer",
    "https://careers.qualcomm.com/careers/job/446721085855": "Senior Machine Learning Software Engineer",
    "https://careers.qualcomm.com/careers/job/446721086997": "Support Engineer",
    "https://careers.qualcomm.com/careers/job/446721086999": "RISCV CPU Design Verification Staff Engineer",
@@ -19944,6 +19964,7 @@
    "https://careers.qualcomm.com/careers/job/446721160080": "SIPI Engineer, Sr.",
    "https://careers.qualcomm.com/careers/job/446721161154": "#Digital Hardware Engineer",
    "https://careers.qualcomm.com/careers/job/446721161405": "#Wireless Subsystem Test and Software Tools Engineer",
+   "https://careers.qualcomm.com/careers/job/446721161408": "#Wireless Software Engineer",
    "https://careers.qualcomm.com/careers/job/446721161553": "#Wireless Firmware Engineer",
    "https://careers.qualcomm.com/careers/job/446721164775": "Automotive Display Software Engineer",
    "https://careers.qualcomm.com/careers/job/446721165073": "Senior Lead Engineer _Customer Engineering_Power&Thermal",
@@ -20159,6 +20180,7 @@
    "https://careers.qualcomm.com/careers/job/446721802563": "Sr. Staff Hardware Design Engineer, AI Accelerators",
    "https://careers.qualcomm.com/careers/job/446721803999": "Analog Mixed Signal/Power Management Design Engineer (Sr up to Staff)",
    "https://careers.qualcomm.com/careers/job/446721805331": "System Architect Staff Engineer",
+   "https://careers.qualcomm.com/careers/job/446721807877": "Modem System Test Engineer \u2013 6G/5G Air Interface",
    "https://careers.qualcomm.com/careers/job/446721825099": "RF Electromagnetic (EM) Engineer (Sr or Staff)",
    "https://careers.qualcomm.com/careers/job/446721828468": "Staff - Automotive RTOS, Application Engineer",
    "https://careers.qualcomm.com/careers/job/446721829462": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
@@ -20463,7 +20485,8 @@
    "https://careers.qualcomm.com/careers/job/446722593694": "IT Support Analyst",
    "https://careers.qualcomm.com/careers/job/446722594015": "FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge",
    "https://careers.qualcomm.com/careers/job/446722594432": "Camera / ISP Software Engineer, VR/XR",
-   "https://careers.qualcomm.com/careers/job/446722595202": "FY27 Intern - GPU Formal Engineer - 6 months, Cambridge"
+   "https://careers.qualcomm.com/careers/job/446722595202": "FY27 Intern - GPU Formal Engineer - 6 months, Cambridge",
+   "https://careers.qualcomm.com/careers/job/446722596987": "Mixed-Signal Physical Design Engineer - Cork, Ireland"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
