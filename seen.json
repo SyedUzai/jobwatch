@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1835,6 +1835,7 @@
    "https://jobs.apple.com/en-us/details/200698210-3543/wireless-product-validation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200698223-3543/multimodal-sensing-algorithms-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698232-0670/marketing-producer-apple-ads-marketing?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698234-2114/business-strategy-and-new-product-concept-lead-apple-health?team=DESGN",
    "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR",
@@ -1913,6 +1914,7 @@
    "https://jobs.apple.com/en-us/details/200698860-0670/services-partner-marketing?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698860-0836/services-partner-marketing?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698865-0157/producer-apple-store-online-operational-production-design?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698875-3956/managing-producer-content-production-applecare-support?team=CUST"
   ],
   "Arm": [
@@ -6300,6 +6302,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130930",
    "https://apply.careers.microsoft.com/careers/job/1970393557131017",
    "https://apply.careers.microsoft.com/careers/job/1970393557131130",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131247",
    "https://apply.careers.microsoft.com/careers/job/1970393557131488",
    "https://apply.careers.microsoft.com/careers/job/1970393557132052"
   ],
@@ -7732,6 +7735,7 @@
    "37ee9010-079f-4932-9fc9-45cd9372b6dd",
    "3813977e-5940-456d-bf5a-16efcdc3a6dc",
    "38388825-65f9-46c5-b5f4-c783d1fb17d4",
+   "38518a76-0273-42be-bc70-70e991fde976",
    "3874db80-f3ec-4dd1-8d56-6441e8f7299d",
    "38b069ad-857c-485e-b201-3bd7c0b91da4",
    "38ddaa2c-a490-427a-8457-0e92bf00138c",
@@ -12977,6 +12981,7 @@
    "https://jobs.apple.com/en-us/details/200698210-3543/wireless-product-validation-engineer?team=HRDWR": "Wireless Product Validation Engineer",
    "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=HRDWR": "Wireless System Engineer (Ranging and Sensing)",
    "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=MLAI": "Senior Machine Learning Engineer - Ads Auction",
+   "https://jobs.apple.com/en-us/details/200698223-3543/multimodal-sensing-algorithms-engineer?team=HRDWR": "Multimodal Sensing & Algorithms Engineer",
    "https://jobs.apple.com/en-us/details/200698232-0670/marketing-producer-apple-ads-marketing?team=MKTG": "Marketing Producer, Apple Ads Marketing",
    "https://jobs.apple.com/en-us/details/200698234-2114/business-strategy-and-new-product-concept-lead-apple-health?team=DESGN": "Business Strategy and New Product Concept Lead, Apple Health",
    "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR": "Software Engineer, Production Systems",
@@ -13055,6 +13060,7 @@
    "https://jobs.apple.com/en-us/details/200698860-0670/services-partner-marketing?team=MKTG": "Services Partner Marketing",
    "https://jobs.apple.com/en-us/details/200698860-0836/services-partner-marketing?team=MKTG": "Services Partner Marketing",
    "https://jobs.apple.com/en-us/details/200698865-0157/producer-apple-store-online-operational-production-design?team=SLDEV": "Producer, Apple Store Online Operational Production Design",
+   "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR": "iOS Software Engineer Voice Input/Dictation, Siri Dictation",
    "https://jobs.apple.com/en-us/details/200698875-3956/managing-producer-content-production-applecare-support?team=CUST": "Managing Producer, Content Production AppleCare Support"
   },
   "Arm": {
@@ -17214,6 +17220,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130930": "Optical Interconnect Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131017": "Solution Area Specialists - AI BS",
    "https://apply.careers.microsoft.com/careers/job/1970393557131130": "Sr. Partner Development Manager - GSI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131247": "Senior and Principal Software Engineer - Purchase Experiences",
    "https://apply.careers.microsoft.com/careers/job/1970393557131488": "Principal AI Security Architect - CTJ - POLY",
    "https://apply.careers.microsoft.com/careers/job/1970393557132052": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms"
   },
@@ -18635,6 +18642,7 @@
    "37ee9010-079f-4932-9fc9-45cd9372b6dd": "Engineering Manager, Model Experimentation Platform",
    "3813977e-5940-456d-bf5a-16efcdc3a6dc": "Product Designer, Payments",
    "38388825-65f9-46c5-b5f4-c783d1fb17d4": "Product Marketing Lead, API Models & Research",
+   "38518a76-0273-42be-bc70-70e991fde976": "Account Director, Large Enterprise (AMER - West)",
    "3874db80-f3ec-4dd1-8d56-6441e8f7299d": "Product Designer, People Innovation Labs",
    "38b069ad-857c-485e-b201-3bd7c0b91da4": "Model Policy Manager, Emerging AI Misuse",
    "38ddaa2c-a490-427a-8457-0e92bf00138c": "ChatGPT Performance Engineer",
@@ -18963,7 +18971,7 @@
    "8afcc20f-c4ca-4c9e-959c-2447b1c5c8da": "Product Marketing Manager, Hardware (Korea)",
    "8b237859-7e49-4e46-8850-575b78f76aee": "Recruiter, Data Center Infrastructure",
    "8c460221-77ba-4120-b74e-3b1ad7c82818": "IT Support Dublin, EMEA Regional Lead",
-   "8c95db0d-982e-43cf-95e4-e30cb09e6c9c": "Account Director, Large Enterprise",
+   "8c95db0d-982e-43cf-95e4-e30cb09e6c9c": "Account Director, Large Enterprise (AMER - East)",
    "8caa3654-aa0e-48f3-a231-5e9dc276253d": "Engineering Manager, MLE",
    "8cad7bcc-3720-4534-822d-d9722599e8a6": "Applied AI Engineer, Startups",
    "8d332d03-1f38-40e3-85be-b4c99231a896": "Transformation Leads Regional Manager",
