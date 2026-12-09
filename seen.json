@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2740,6 +2741,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/103586998672859846-software-engineer-ii-cloud-ml-compute-services",
    "https://www.google.com/about/careers/applications/jobs/results/103671884406497990-product-strategy-and-operations-lead-artificial-intelligence-and-infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/103757254397698758-regional-product-lead-ai-solutions-psa-emea-english-german",
+   "https://www.google.com/about/careers/applications/jobs/results/103779692380594886-product-deployment-engineer-gtech-ads-search",
    "https://www.google.com/about/careers/applications/jobs/results/103809821576176326-ip-design-verification-lead-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/103864714479444678-forward-deployed-engineer-iv-generative-ai-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/103947933765771974-staff-forward-deployed-engineer-genai-google-cloud",
@@ -13615,6 +13617,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/103586998672859846-software-engineer-ii-cloud-ml-compute-services": "Software Engineer II, Cloud ML, Compute Services",
    "https://www.google.com/about/careers/applications/jobs/results/103671884406497990-product-strategy-and-operations-lead-artificial-intelligence-and-infrastructure": "Product Strategy and Operations Lead, Artificial Intelligence and Infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/103757254397698758-regional-product-lead-ai-solutions-psa-emea-english-german": "Regional Product Lead, AI Solutions, PSA EMEA (English, German)",
+   "https://www.google.com/about/careers/applications/jobs/results/103779692380594886-product-deployment-engineer-gtech-ads-search": "Product Deployment Engineer, gTech Ads, Search",
    "https://www.google.com/about/careers/applications/jobs/results/103809821576176326-ip-design-verification-lead-google-cloud": "IP Design Verification Lead, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/103864714479444678-forward-deployed-engineer-iv-generative-ai-google-cloud": "Forward Deployed Engineer IV, Generative AI, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/103947933765771974-staff-forward-deployed-engineer-genai-google-cloud": "Staff Forward Deployed Engineer, GenAI, Google Cloud",
@@ -18165,7 +18168,7 @@
    "2ccf7ce8-7440-4c1c-a652-589c0e53b0bf": "Partner Director, KPMG Global",
    "2d1901e0-e5ad-4c2e-88f8-dd9d21257f62": "Data Engineering Manager, IO/Devices",
    "2d286e1b-1d57-4ef9-a121-4e781c5b3896": "Certification Assessment Specialist",
-   "2d54a2c3-3fc5-4492-bfe3-724357977379": "Senior Special Programs Security Manager (CSSO/CPSO)",
+   "2d54a2c3-3fc5-4492-bfe3-724357977379": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
    "2d7f1028-ce9b-49c7-acc8-782714ca1cf4": "Full Stack Software Engineer, Agent Enablement",
    "2df14230-1cb5-4727-a34e-f480303e4212": "Manufacturing Quality Engineer, Data Center Equipment",
    "2eb52315-a00b-4322-a3c8-dc722f08f8ad": "Engineering Leader, Agent Kernel",
