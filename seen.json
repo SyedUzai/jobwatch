@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -7225,6 +7225,7 @@
    "0ec48064-8816-4df1-af2e-30fdc01ca4af",
    "0ed5f6c7-3977-4da9-9961-202fe76de456",
    "0f4da2b4-df8a-4560-809d-d0a6ac1ad9bc",
+   "0f589a54-2a20-48ee-90ac-e89cd39606f4",
    "0f58ac8e-6dd2-400d-9c34-29c62b7804b5",
    "0f600ed1-d70a-4648-820f-a1d1da3f7617",
    "0f887fe6-39f4-44f6-8ee5-230c3002f0d7",
@@ -17719,6 +17720,7 @@
    "0ec48064-8816-4df1-af2e-30fdc01ca4af": "Growth Client Partner, Scaled Ads (MM - UKI)",
    "0ed5f6c7-3977-4da9-9961-202fe76de456": "Applied AI Engineer, Digital Natives",
    "0f4da2b4-df8a-4560-809d-d0a6ac1ad9bc": "Product Manager, Financial Engineering",
+   "0f589a54-2a20-48ee-90ac-e89cd39606f4": "Partner Director, Capgemini AMER",
    "0f58ac8e-6dd2-400d-9c34-29c62b7804b5": "Mechanical Commissioning Lead",
    "0f887fe6-39f4-44f6-8ee5-230c3002f0d7": "Software Engineer, Private Computing",
    "0fc4742f-21f9-40a3-925e-adeb0a6920c1": "Training - Runtime Foundations Engineer",
