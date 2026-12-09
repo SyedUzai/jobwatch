@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -9296,7 +9297,8 @@
    "https://careers.qualcomm.com/careers/job/446722570080",
    "https://careers.qualcomm.com/careers/job/446722570186",
    "https://careers.qualcomm.com/careers/job/446722570328",
-   "https://careers.qualcomm.com/careers/job/446722571748"
+   "https://careers.qualcomm.com/careers/job/446722571748",
+   "https://careers.qualcomm.com/careers/job/446722572680"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -14842,7 +14844,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
@@ -19755,7 +19757,8 @@
    "https://careers.qualcomm.com/careers/job/446722570080": "Sr AI and Algorithms Engineer",
    "https://careers.qualcomm.com/careers/job/446722570186": "Staff Engineer, Hardware Systems Design (AI Data Center)",
    "https://careers.qualcomm.com/careers/job/446722570328": "Staff Engineer, ASIC Customer Quality",
-   "https://careers.qualcomm.com/careers/job/446722571748": "CPU RISC-V Design Engineer"
+   "https://careers.qualcomm.com/careers/job/446722571748": "CPU RISC-V Design Engineer",
+   "https://careers.qualcomm.com/careers/job/446722572680": "Physical Design Engineer, Sr Lead"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
