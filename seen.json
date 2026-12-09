@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -267,6 +267,7 @@
    "https://careers-amd.icims.com/jobs/92671/login",
    "https://careers-amd.icims.com/jobs/92761/login",
    "https://careers-amd.icims.com/jobs/93016/login",
+   "https://careers-amd.icims.com/jobs/93073/login",
    "https://careers-amd.icims.com/jobs/93101/login",
    "https://careers-amd.icims.com/jobs/93134/login",
    "https://careers-amd.icims.com/jobs/93223/login",
@@ -550,6 +551,7 @@
    "https://careers.amd.com/careers-home/jobs/92938?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/93016?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/93022?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/93073?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/93099?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/93101?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/93134?lang=en-us",
@@ -1247,6 +1249,7 @@
    "https://jobs.apple.com/en-us/details/200682110-3715/korea-app-store-producer?team=MKTG",
    "https://jobs.apple.com/en-us/details/200682872-3715/senior-product-data-scientist-icloud?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200683509-2114/site-reliability-engineer-sre-london?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200683609-6242/logistics-operations-specialist-data-center-operations?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200683624-5635/inventory-control-specialist-data-center-operations?team=CORSV",
    "https://jobs.apple.com/en-us/details/200684666-0670/technical-data-product-manager-icloud-data?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200684994-2484/ca-senior-manager?team=APPST",
@@ -1868,6 +1871,7 @@
    "https://jobs.apple.com/en-us/details/200698556-3956/engineering-program-manager-retail-technology?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698571-0157/senior-program-manager?team=CORSV",
    "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200698588-3543/embedded-software-engineer-thermal-management?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698627-0836/hardware-systems-engineer-multi-physics-iphone-system-technologies?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698629-0157/power-integrity-engineer-iphone?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR",
@@ -1878,6 +1882,7 @@
    "https://jobs.apple.com/en-us/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698754-2114/business-development-manager-applecare-emeia?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200698776-0157/change-management-training-lead-applecare-technologies?team=CUST",
+   "https://jobs.apple.com/en-us/details/200698781-0836/senior-product-manager-retail-technology-personalization?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200698783-3875/us-business-pro?team=APPST"
   ],
   "Arm": [
@@ -4305,7 +4310,8 @@
    "5492833008",
    "5493962008",
    "5498542008",
-   "5501845008"
+   "5501845008",
+   "5501856008"
   ],
   "Marvell": [
    "/job/Austin-TX/Enterprise-Crisis-Management-Owner_2602518",
@@ -5074,6 +5080,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557024893",
    "https://apply.careers.microsoft.com/careers/job/1970393557025048",
    "https://apply.careers.microsoft.com/careers/job/1970393557025051",
+   "https://apply.careers.microsoft.com/careers/job/1970393557025075",
    "https://apply.careers.microsoft.com/careers/job/1970393557025691",
    "https://apply.careers.microsoft.com/careers/job/1970393557025713",
    "https://apply.careers.microsoft.com/careers/job/1970393557025847",
@@ -5495,6 +5502,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557053621",
    "https://apply.careers.microsoft.com/careers/job/1970393557053623",
    "https://apply.careers.microsoft.com/careers/job/1970393557053721",
+   "https://apply.careers.microsoft.com/careers/job/1970393557053794",
    "https://apply.careers.microsoft.com/careers/job/1970393557053800",
    "https://apply.careers.microsoft.com/careers/job/1970393557053853",
    "https://apply.careers.microsoft.com/careers/job/1970393557053854",
@@ -11331,6 +11339,7 @@
    "https://careers-amd.icims.com/jobs/92671/login": "Technical Program Manager \u2013 Custom ASIC (Semi-Custom Engineering)",
    "https://careers-amd.icims.com/jobs/92761/login": "Senior Marketing Manager - HPC & AI for Science",
    "https://careers-amd.icims.com/jobs/93016/login": "Embedded Software Engineer - Linux,Security,C/C++",
+   "https://careers-amd.icims.com/jobs/93073/login": "Program Manager",
    "https://careers-amd.icims.com/jobs/93101/login": "Senior Data Science Manager",
    "https://careers-amd.icims.com/jobs/93134/login": "Data Center GPU and AI Embedded Firmware Architect",
    "https://careers-amd.icims.com/jobs/93223/login": "CPU RTL Design Engineer",
@@ -11609,6 +11618,7 @@
    "https://careers.amd.com/careers-home/jobs/92938?lang=en-us": "Analog/Mixed-Signal SerDes Design Engineer",
    "https://careers.amd.com/careers-home/jobs/93016?lang=en-us": "Embedded Software Engineer - Linux,Security,C/C++",
    "https://careers.amd.com/careers-home/jobs/93022?lang=en-us": "Lead Physical Design Engineer (IR Drop analysis)",
+   "https://careers.amd.com/careers-home/jobs/93073?lang=en-us": "Program Manager",
    "https://careers.amd.com/careers-home/jobs/93099?lang=en-us": "Senior Software System Engineer",
    "https://careers.amd.com/careers-home/jobs/93101?lang=en-us": "Senior Data Science Manager",
    "https://careers.amd.com/careers-home/jobs/93134?lang=en-us": "Data Center GPU and AI Embedded Firmware Architect",
@@ -12293,6 +12303,7 @@
    "https://jobs.apple.com/en-us/details/200682110-3715/korea-app-store-producer?team=MKTG": "Korea App Store Producer",
    "https://jobs.apple.com/en-us/details/200682872-3715/senior-product-data-scientist-icloud?team=SFTWR": "Senior Product Data Scientist, iCloud",
    "https://jobs.apple.com/en-us/details/200683509-2114/site-reliability-engineer-sre-london?team=SFTWR": "Site Reliability Engineer (SRE), London",
+   "https://jobs.apple.com/en-us/details/200683609-6242/logistics-operations-specialist-data-center-operations?team=OPMFG": "Logistics Operations Specialist, Data Center Operations",
    "https://jobs.apple.com/en-us/details/200683624-5635/inventory-control-specialist-data-center-operations?team=CORSV": "Inventory Control Specialist, Data Center Operations",
    "https://jobs.apple.com/en-us/details/200684666-0670/technical-data-product-manager-icloud-data?team=SFTWR": "Technical Data Product Manager, iCloud Data",
    "https://jobs.apple.com/en-us/details/200684994-2484/ca-senior-manager?team=APPST": "CA-Senior Manager",
@@ -12897,6 +12908,7 @@
    "https://jobs.apple.com/en-us/details/200698556-3956/engineering-program-manager-retail-technology?team=SFTWR": "Engineering Program Manager, Retail Technology",
    "https://jobs.apple.com/en-us/details/200698571-0157/senior-program-manager?team=CORSV": "Senior Program Manager",
    "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV": "Senior Program Manager",
+   "https://jobs.apple.com/en-us/details/200698588-3543/embedded-software-engineer-thermal-management?team=SFTWR": "Embedded Software Engineer - Thermal Management",
    "https://jobs.apple.com/en-us/details/200698627-0836/hardware-systems-engineer-multi-physics-iphone-system-technologies?team=HRDWR": "Hardware Systems Engineer, Multi-Physics (iPhone System Technologies)",
    "https://jobs.apple.com/en-us/details/200698629-0157/power-integrity-engineer-iphone?team=HRDWR": "Power Integrity Engineer - iPhone",
    "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR": "iOS Software Engineer, Health Research",
@@ -12907,6 +12919,7 @@
    "https://jobs.apple.com/en-us/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR": "Machine Learning Engineer \u2013 Apple Ads",
    "https://jobs.apple.com/en-us/details/200698754-2114/business-development-manager-applecare-emeia?team=SLDEV": "Business Development Manager, AppleCare EMEIA",
    "https://jobs.apple.com/en-us/details/200698776-0157/change-management-training-lead-applecare-technologies?team=CUST": "Change Management Training Lead, AppleCare Technologies",
+   "https://jobs.apple.com/en-us/details/200698781-0836/senior-product-manager-retail-technology-personalization?team=SLDEV": "Senior Product Manager, Retail Technology, Personalization",
    "https://jobs.apple.com/en-us/details/200698783-3875/us-business-pro?team=APPST": "US-Business Pro"
   },
   "Arm": {
@@ -15177,7 +15190,8 @@
    "5492833008": "Staff/ Sr. Staff Product Engineer",
    "5493962008": "Design Verification, Intern Summer 2027",
    "5498542008": "Senior Director of System Engineering",
-   "5501845008": "Executive Administrative Assistant "
+   "5501845008": "Executive Administrative Assistant ",
+   "5501856008": "Sr Package Assembly Engineer "
   },
   "Marvell": {
    "/job/Austin-TX/Enterprise-Crisis-Management-Owner_2602518": "Enterprise Crisis Management Owner",
@@ -15909,6 +15923,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557024893": "Senior Logic Design Engineer - Microsoft Azure",
    "https://apply.careers.microsoft.com/careers/job/1970393557025048": "Principal Applied Scientist- M365 Copilot",
    "https://apply.careers.microsoft.com/careers/job/1970393557025051": "Senior Critical Environment Technician (Electrical / Mechanical Maintenance - Shifts)",
+   "https://apply.careers.microsoft.com/careers/job/1970393557025075": "Critical Environment Technician (shifts)",
    "https://apply.careers.microsoft.com/careers/job/1970393557025691": "Principal Security Program Manager - Windows Servicing and Delivery",
    "https://apply.careers.microsoft.com/careers/job/1970393557025713": "Digital Solution Engineering",
    "https://apply.careers.microsoft.com/careers/job/1970393557025847": "Principal Applied Scientist",
@@ -16315,6 +16330,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557053621": "Senior Business Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557053623": "Sr. Account Executive - BFSI",
    "https://apply.careers.microsoft.com/careers/job/1970393557053721": "Pursuit Lead",
+   "https://apply.careers.microsoft.com/careers/job/1970393557053794": "Critical Environment Technician Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557053800": "Critical Environment Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557053854": "Senior Emulation Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557053859": "Senior Finance Manager - Azure",
