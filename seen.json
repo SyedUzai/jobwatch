@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3026,6 +3027,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/129884296373510854-search-special-projects-lead-agencies-and-partners",
    "https://www.google.com/about/careers/applications/jobs/results/130041250584634054-logistics-operations-manager-warehouse-operations",
    "https://www.google.com/about/careers/applications/jobs/results/130155875745571526-engineering-manager-agentic-commerce-bets",
+   "https://www.google.com/about/careers/applications/jobs/results/130543204486259398-software-engineer-iii-aiml-genai-security",
    "https://www.google.com/about/careers/applications/jobs/results/130549360248136390-product-deployment-engineer-measurement-gtech-ads-spain-and-portugal-spanish-english",
    "https://www.google.com/about/careers/applications/jobs/results/130593924828799686-staff-software-engineer-full-stack",
    "https://www.google.com/about/careers/applications/jobs/results/130863780845232838-digital-news-ecosystem-director-global-communications-and-public-affairs",
@@ -7195,6 +7197,7 @@
    "893399168655",
    "893399169490",
    "893399169609",
+   "893399171062",
    "https://jobs.nvidia.com/careers/job/893391504263",
    "https://jobs.nvidia.com/careers/job/893392262739",
    "https://jobs.nvidia.com/careers/job/893392589950",
@@ -13808,6 +13811,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/129884296373510854-search-special-projects-lead-agencies-and-partners": "Search Special Projects Lead, Agencies and Partners",
    "https://www.google.com/about/careers/applications/jobs/results/130041250584634054-logistics-operations-manager-warehouse-operations": "Logistics Operations Manager, Warehouse Operations",
    "https://www.google.com/about/careers/applications/jobs/results/130155875745571526-engineering-manager-agentic-commerce-bets": "Engineering Manager, Agentic Commerce Bets",
+   "https://www.google.com/about/careers/applications/jobs/results/130543204486259398-software-engineer-iii-aiml-genai-security": "Software Engineer III, AI/ML GenAI + Security",
    "https://www.google.com/about/careers/applications/jobs/results/130549360248136390-product-deployment-engineer-measurement-gtech-ads-spain-and-portugal-spanish-english": "Product Deployment Engineer, Measurement, gTech Ads Spain and Portugal (Spanish, English)",
    "https://www.google.com/about/careers/applications/jobs/results/130593924828799686-staff-software-engineer-full-stack": "Staff Software Engineer, Full Stack",
    "https://www.google.com/about/careers/applications/jobs/results/130863780845232838-digital-news-ecosystem-director-global-communications-and-public-affairs": "Digital News Ecosystem Director, Global Communications and Public Affairs",
@@ -17806,6 +17810,7 @@
    "893399168655": "Senior Solutions Architect, FDE",
    "893399169490": "Licensing and Tooling Manager, EDA Scheduler",
    "893399169609": "Senior Software Automation Engineer",
+   "893399171062": "Manager, Solutions Architecture - FSI Solution Architect Manager",
    "https://jobs.nvidia.com/careers/job/893391504263": "Power Architecture Engineer",
    "https://jobs.nvidia.com/careers/job/893392262739": "Senior PCB Design Layout Engineer",
    "https://jobs.nvidia.com/careers/job/893392589950": "Power Architecture Engineer",
