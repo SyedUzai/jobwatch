@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1370,6 +1370,7 @@
    "https://jobs.apple.com/en-us/details/200695782-0670/account-manager-apple-ad-sales?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200695782-2459/account-manager-apple-ad-sales?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200695788-1731/pmu-design-verification-engineer-m-f-d?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200695801-1246/community-specialist-channel-retail?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200695802-0836/software-engineer-camera?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200695823-0836/senior-applied-ai-engineer-proactive?team=MLAI",
    "https://jobs.apple.com/en-us/details/200695847-3956/engineering-project-manager-customer-systems-platform-services?team=SFTWR",
@@ -3369,6 +3370,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/77680133900509894-software-engineer-health-frontier",
    "https://www.google.com/about/careers/applications/jobs/results/77730362469294790-forward-deployed-engineer-iii-data-cloud-google-cloud-english-portuguese",
    "https://www.google.com/about/careers/applications/jobs/results/77768561908425414-data-cloud-sales-specialist-google-cloud-mandarin-and-english",
+   "https://www.google.com/about/careers/applications/jobs/results/77812276085564102-data-center-facilities-technician",
    "https://www.google.com/about/careers/applications/jobs/results/77824301993992902-staff-software-engineer-pixel-graphics-gpu-software",
    "https://www.google.com/about/careers/applications/jobs/results/77951158148047558-software-engineer-infrastructure-retail-ads",
    "https://www.google.com/about/careers/applications/jobs/results/77965803986526918-senior-software-engineer-aiml-genai-google-ads",
@@ -4596,6 +4598,7 @@
    "59fe4991-f584-4f16-8933-bc904b32c362",
    "5d054283-328a-4f9b-b813-57fd390a3a24",
    "630d72b5-d3de-45fa-9cd8-5bc26fbbca1c",
+   "6a550e45-e9fd-410a-bcf6-3bfc41d5790a",
    "6f0e64ff-9f4e-473e-9112-738d0d2d7373",
    "72b7ec26-5af8-41b2-9574-916bbd53eecc",
    "75043d8d-78f5-433a-bc29-370e46636bec",
@@ -6279,6 +6282,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130930",
    "https://apply.careers.microsoft.com/careers/job/1970393557131017",
    "https://apply.careers.microsoft.com/careers/job/1970393557131130",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131488",
    "https://apply.careers.microsoft.com/careers/job/1970393557132052"
   ],
   "Nvidia": [
@@ -12496,6 +12500,7 @@
    "https://jobs.apple.com/en-us/details/200695782-0670/account-manager-apple-ad-sales?team=SLDEV": "Account Manager, Apple Ad Sales",
    "https://jobs.apple.com/en-us/details/200695782-2459/account-manager-apple-ad-sales?team=SLDEV": "Account Manager, Apple Ad Sales",
    "https://jobs.apple.com/en-us/details/200695788-1731/pmu-design-verification-engineer-m-f-d?team=HRDWR": "PMU Design Verification Engineer (m/f/d)",
+   "https://jobs.apple.com/en-us/details/200695801-1246/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
    "https://jobs.apple.com/en-us/details/200695802-0836/software-engineer-camera?team=HRDWR": "Software Engineer - Camera",
    "https://jobs.apple.com/en-us/details/200695847-3956/engineering-project-manager-customer-systems-platform-services?team=SFTWR": "Engineering Project Manager, Customer Systems Platform Services",
    "https://jobs.apple.com/en-us/details/200695870-0157/silicon-validation-engineering-program-manager?team=HRDWR": "Silicon Validation Engineering Program Manager",
@@ -13297,7 +13302,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -13538,7 +13543,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Wafer-Fab-Material-Handler_R025767": "Wafer Fab Material Handler",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027691": "DFT Lead Engineer",
@@ -14394,6 +14399,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/77680133900509894-software-engineer-health-frontier": "Software Engineer, Health Frontier",
    "https://www.google.com/about/careers/applications/jobs/results/77730362469294790-forward-deployed-engineer-iii-data-cloud-google-cloud-english-portuguese": "Forward Deployed Engineer III, Data Cloud, Google Cloud (English, Portuguese)",
    "https://www.google.com/about/careers/applications/jobs/results/77768561908425414-data-cloud-sales-specialist-google-cloud-mandarin-and-english": "Data Cloud Sales Specialist, Google Cloud (Mandarin and English)",
+   "https://www.google.com/about/careers/applications/jobs/results/77812276085564102-data-center-facilities-technician": "Data Center Facilities Technician",
    "https://www.google.com/about/careers/applications/jobs/results/77824301993992902-staff-software-engineer-pixel-graphics-gpu-software": "Staff Software Engineer, Pixel Graphics GPU Software",
    "https://www.google.com/about/careers/applications/jobs/results/77951158148047558-software-engineer-infrastructure-retail-ads": "Software Engineer, Infrastructure, Retail Ads",
    "https://www.google.com/about/careers/applications/jobs/results/77965803986526918-senior-software-engineer-aiml-genai-google-ads": "Senior Software Engineer, AI/ML GenAI, Google Ads",
@@ -15540,6 +15546,7 @@
    "59fe4991-f584-4f16-8933-bc904b32c362": "Technical Product Engineer",
    "5d054283-328a-4f9b-b813-57fd390a3a24": "Supply Chain Specialist, Procurement",
    "630d72b5-d3de-45fa-9cd8-5bc26fbbca1c": "Sourcing Manager",
+   "6a550e45-e9fd-410a-bcf6-3bfc41d5790a": "Silicon Validation Engineer",
    "6f0e64ff-9f4e-473e-9112-738d0d2d7373": "Mechanical Engineering Lead - AI Rack Scale Systems",
    "72b7ec26-5af8-41b2-9574-916bbd53eecc": "Recruiting Operations Lead",
    "75043d8d-78f5-433a-bc29-370e46636bec": "SoC Power Analysis & Optimization Engineer",
@@ -17167,6 +17174,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130930": "Optical Interconnect Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131017": "Solution Area Specialists - AI BS",
    "https://apply.careers.microsoft.com/careers/job/1970393557131130": "Sr. Partner Development Manager - GSI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131488": "Principal AI Security Architect - CTJ - POLY",
    "https://apply.careers.microsoft.com/careers/job/1970393557132052": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms"
   },
   "Nvidia": {
