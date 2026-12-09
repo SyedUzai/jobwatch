@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1542,6 +1542,7 @@
    "https://jobs.apple.com/en-us/details/200697159-3749/soc-physical-design-engineer-pnr?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697165-0836/senior-global-pricing-strategy-lead-services?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200697166-0836/security-software-engineering-manager-platform-and-frameworks?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200697168-3435/manufacturing-quality-engineer-brittles?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200697170-3956/system-stability-engineer-iphone?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697173-0157/cpu-clock-implementation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697174-0836/us-carrier-sales-account-executive?team=SLDEV",
@@ -1812,7 +1813,8 @@
    "https://jobs.apple.com/en-us/details/200698556-3956/engineering-program-manager-retail-technology?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV",
    "https://jobs.apple.com/en-us/details/200698629-0157/power-integrity-engineer-iphone?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200698664-0836/senior-product-manager-apple-store-online?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208",
@@ -12282,6 +12284,7 @@
    "https://jobs.apple.com/en-us/details/200697159-3749/soc-physical-design-engineer-pnr?team=HRDWR": "SoC Physical Design Engineer, PnR",
    "https://jobs.apple.com/en-us/details/200697165-0836/senior-global-pricing-strategy-lead-services?team=SFTWR": "Senior Global Pricing Strategy Lead - Services",
    "https://jobs.apple.com/en-us/details/200697166-0836/security-software-engineering-manager-platform-and-frameworks?team=SFTWR": "Security Software Engineering Manager - Platform and Frameworks",
+   "https://jobs.apple.com/en-us/details/200697168-3435/manufacturing-quality-engineer-brittles?team=OPMFG": "Manufacturing Quality Engineer, Brittles",
    "https://jobs.apple.com/en-us/details/200697170-3956/system-stability-engineer-iphone?team=HRDWR": "System Stability Engineer - iPhone",
    "https://jobs.apple.com/en-us/details/200697173-0157/cpu-clock-implementation-engineer?team=HRDWR": "CPU Clock Implementation Engineer",
    "https://jobs.apple.com/en-us/details/200697174-0836/us-carrier-sales-account-executive?team=SLDEV": "US Carrier Sales Account Executive",
@@ -12552,7 +12555,8 @@
    "https://jobs.apple.com/en-us/details/200698556-3956/engineering-program-manager-retail-technology?team=SFTWR": "Engineering Program Manager, Retail Technology",
    "https://jobs.apple.com/en-us/details/200698571-0836/senior-program-manager?team=CORSV": "Senior Program Manager",
    "https://jobs.apple.com/en-us/details/200698629-0157/power-integrity-engineer-iphone?team=HRDWR": "Power Integrity Engineer - iPhone",
-   "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR": "iOS Software Engineer, Health Research"
+   "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR": "iOS Software Engineer, Health Research",
+   "https://jobs.apple.com/en-us/details/200698664-0836/senior-product-manager-apple-store-online?team=SLDEV": "Senior Product Manager, Apple Store Online"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/memory-controller-performance-architect/33099/100445444208": "Memory Controller Performance Architect",
@@ -12822,7 +12826,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -13057,7 +13061,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Mfg-Technician-Machinery---Equip-C-Shift_R028067": "Mfg Technician Machinery & Equip C Shift",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027691": "DFT Lead Engineer",
@@ -14844,7 +14848,7 @@
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": "Principal Network Engineer/AI Fabrics Architect, AI Solutions Lab",
    "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": "Network Site Reliability Engineer, Senior Staff AI Solutions Lab",
-   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal System Diagnostics Engineer",
+   "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": "Principal  System Diagnostics Engineer",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
