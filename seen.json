@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Intel": 1,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -468,6 +467,7 @@
    "https://careers.amd.com/careers-home/jobs/105102?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105103?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105135?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/105137?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105234?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105267?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us",
@@ -522,6 +522,7 @@
    "https://careers.amd.com/careers-home/jobs/109889?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/110056?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/110118?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/110812?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/84941?lang=en-us",
@@ -759,6 +760,7 @@
    "https://global-external-amd.icims.com/jobs/104772/login",
    "https://global-external-amd.icims.com/jobs/105102/login",
    "https://global-external-amd.icims.com/jobs/105103/login",
+   "https://global-external-amd.icims.com/jobs/105137/login",
    "https://global-external-amd.icims.com/jobs/105234/login",
    "https://global-external-amd.icims.com/jobs/105443/login",
    "https://global-external-amd.icims.com/jobs/105664/login",
@@ -790,6 +792,7 @@
    "https://global-external-amd.icims.com/jobs/108930/login",
    "https://global-external-amd.icims.com/jobs/109491/login",
    "https://global-external-amd.icims.com/jobs/110118/login",
+   "https://global-external-amd.icims.com/jobs/110812/login",
    "https://global-external-amd.icims.com/jobs/78139/login",
    "https://global-external-amd.icims.com/jobs/86821/login",
    "https://global-external-amd.icims.com/jobs/86851/login",
@@ -3353,6 +3356,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/143335463929684678-machine-learning-hardware-architect-google-cloud-silicon",
    "https://www.google.com/about/careers/applications/jobs/results/143337053067584198-senior-software-engineer-engineering-productivity-google-cloud-business-platform",
    "https://www.google.com/about/careers/applications/jobs/results/143366934228804294-staff-software-developer-google-chat-clientside-encryption",
+   "https://www.google.com/about/careers/applications/jobs/results/143423296010887878-security-software-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/143569333488886470-software-engineer-iii-filestore-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/143713541310816966-music-label-business-development-and-partnerships-manager-youtube-japanese-english",
    "https://www.google.com/about/careers/applications/jobs/results/143919373323510470-software-engineer-iii-site-reliability-engineering",
@@ -9859,7 +9863,8 @@
    "https://careers.qualcomm.com/careers/job/446722594432",
    "https://careers.qualcomm.com/careers/job/446722594583",
    "https://careers.qualcomm.com/careers/job/446722595202",
-   "https://careers.qualcomm.com/careers/job/446722596987"
+   "https://careers.qualcomm.com/careers/job/446722596987",
+   "https://careers.qualcomm.com/careers/job/446722600692"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -11831,6 +11836,7 @@
    "https://careers.amd.com/careers-home/jobs/105102?lang=en-us": "GPU Kernel Development Engineer",
    "https://careers.amd.com/careers-home/jobs/105103?lang=en-us": "Senior Lead Engineer -DFT",
    "https://careers.amd.com/careers-home/jobs/105135?lang=en-us": "Programmable Clock lead, Adaptive Computing Group",
+   "https://careers.amd.com/careers-home/jobs/105137?lang=en-us": "Process Engineer",
    "https://careers.amd.com/careers-home/jobs/105234?lang=en-us": "Staff/Principal Platform Security Firmware Engineer",
    "https://careers.amd.com/careers-home/jobs/105267?lang=en-us": "AI Engineer Intern (Life Sciences)",
    "https://careers.amd.com/careers-home/jobs/105443?lang=en-us": "Senior Network Engineer \u2013 GPU Cluster Networking",
@@ -11885,6 +11891,7 @@
    "https://careers.amd.com/careers-home/jobs/109889?lang=en-us": "Signal Integrity Engineer \u2013 High-Speed Interfaces",
    "https://careers.amd.com/careers-home/jobs/110056?lang=en-us": "Senior IC Layout design Engineer",
    "https://careers.amd.com/careers-home/jobs/110118?lang=en-us": "Sys/Test Validation Engineer",
+   "https://careers.amd.com/careers-home/jobs/110812?lang=en-us": "Senior Design Verification Engineer",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us": "Lead HPC & AI Performance Engineer",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us": "Physical Design Engineer",
    "https://careers.amd.com/careers-home/jobs/84941?lang=en-us": "Principal Modeling Architect - DC GPU",
@@ -12116,6 +12123,7 @@
    "https://global-external-amd.icims.com/jobs/104772/login": "SOC Verification Engineer: GDP DV",
    "https://global-external-amd.icims.com/jobs/105102/login": "GPU Kernel Development Engineer",
    "https://global-external-amd.icims.com/jobs/105103/login": "Senior Lead Engineer -DFT",
+   "https://global-external-amd.icims.com/jobs/105137/login": "Process Engineer",
    "https://global-external-amd.icims.com/jobs/105234/login": "Staff/Principal Platform Security Firmware Engineer",
    "https://global-external-amd.icims.com/jobs/105443/login": "Senior Network Engineer \u2013 GPU Cluster Networking",
    "https://global-external-amd.icims.com/jobs/105664/login": "DC GPU Software Developer Lead - Exerciser",
@@ -12147,6 +12155,7 @@
    "https://global-external-amd.icims.com/jobs/108930/login": "Senior Staff SOC DFx Verification Engineer",
    "https://global-external-amd.icims.com/jobs/109491/login": "Senior System/Test Validation Engineer",
    "https://global-external-amd.icims.com/jobs/110118/login": "Sys/Test Validation Engineer",
+   "https://global-external-amd.icims.com/jobs/110812/login": "Senior Design Verification Engineer",
    "https://global-external-amd.icims.com/jobs/78139/login": "Lead HPC & AI Performance Engineer",
    "https://global-external-amd.icims.com/jobs/86821/login": "Senior Lead Verification Engineer",
    "https://global-external-amd.icims.com/jobs/86851/login": "Principal Cache RTL Design - CPU Team",
@@ -13574,7 +13583,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -14608,6 +14617,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/143335463929684678-machine-learning-hardware-architect-google-cloud-silicon": "Machine Learning Hardware Architect, Google Cloud Silicon",
    "https://www.google.com/about/careers/applications/jobs/results/143337053067584198-senior-software-engineer-engineering-productivity-google-cloud-business-platform": "Senior Software Engineer, Engineering Productivity, Google Cloud Business Platform",
    "https://www.google.com/about/careers/applications/jobs/results/143366934228804294-staff-software-developer-google-chat-clientside-encryption": "Staff Software Developer, Google Chat Client-Side Encryption",
+   "https://www.google.com/about/careers/applications/jobs/results/143423296010887878-security-software-engineer-google-cloud": "Security Software Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/143569333488886470-software-engineer-iii-filestore-google-cloud": "Software Engineer III, Filestore, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/143713541310816966-music-label-business-development-and-partnerships-manager-youtube-japanese-english": "Music Label Business Development and Partnerships Manager, YouTube (Japanese, English)",
    "https://www.google.com/about/careers/applications/jobs/results/143919373323510470-software-engineer-iii-site-reliability-engineering": "Software Engineer III, Site Reliability Engineering",
@@ -20913,7 +20923,8 @@
    "https://careers.qualcomm.com/careers/job/446722594432": "Camera / ISP Software Engineer, VR/XR",
    "https://careers.qualcomm.com/careers/job/446722594583": "IC Packaging Engineer, up to Sr. Staff",
    "https://careers.qualcomm.com/careers/job/446722595202": "FY27 Intern - GPU Formal Engineer - 6 months, Cambridge",
-   "https://careers.qualcomm.com/careers/job/446722596987": "Mixed-Signal Physical Design Engineer - Cork, Ireland"
+   "https://careers.qualcomm.com/careers/job/446722596987": "Mixed-Signal Physical Design Engineer - Cork, Ireland",
+   "https://careers.qualcomm.com/careers/job/446722600692": "BT - Design Verification Sr Lead Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
