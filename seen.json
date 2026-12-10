@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3282,6 +3282,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/137073204043621062-tvpo-performance-lead-youtube",
    "https://www.google.com/about/careers/applications/jobs/results/137174058465665734-senior-ddr-design-verification-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/137239230299415238-senior-staff-software-engineer-managed-spark-agentic-data-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/137393574244164294-senior-software-engineer-bigquery-managed-storage",
    "https://www.google.com/about/careers/applications/jobs/results/137563647432893126-senior-software-engineer-aiml-google-cloud-platforms",
    "https://www.google.com/about/careers/applications/jobs/results/137623743957476038-software-engineer-iii-infrastructure-google-cloud-compute-infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/137762597834236614-software-engineering-manager-kernel-development",
@@ -13538,7 +13539,7 @@
    "/job/AUS-Sydney--Pitt-St/Commercial-Account-Executive--Australia--NSW--Remote-_R027387-1": "Commercial Account Executive (Australia, NSW, Remote)",
    "/job/BGR-Plovdiv/DFT-Engineer_R028018": "DFT Engineer",
    "/job/BGR-Plovdiv/DV-Engineer_R028011": "SW Engineer",
-   "/job/BGR-Plovdiv/SW-Engineer_R028008": "SW Engineer",
+   "/job/BGR-Plovdiv/SW-Engineer_R028008": "DV Engineer",
    "/job/BGR-Plovdiv/SW-Engineer_R028009": "SW Engineer",
    "/job/BGR-Plovdiv/SW-Engineer_R028014": "SW Engineer",
    "/job/BGR-Sofia-Garitage-Park---Bldg-2/DV-Engineer_R028013": "DV Engineer",
@@ -14566,6 +14567,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/137073204043621062-tvpo-performance-lead-youtube": "TVPO Performance Lead, YouTube",
    "https://www.google.com/about/careers/applications/jobs/results/137174058465665734-senior-ddr-design-verification-engineer-google-cloud": "Senior DDR Design Verification Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/137239230299415238-senior-staff-software-engineer-managed-spark-agentic-data-cloud": "Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/137393574244164294-senior-software-engineer-bigquery-managed-storage": "Senior Software Engineer, BigQuery Managed Storage",
    "https://www.google.com/about/careers/applications/jobs/results/137563647432893126-senior-software-engineer-aiml-google-cloud-platforms": "Senior Software Engineer, AI/ML, Google Cloud Platforms",
    "https://www.google.com/about/careers/applications/jobs/results/137623743957476038-software-engineer-iii-infrastructure-google-cloud-compute-infrastructure": "Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/137762597834236614-software-engineering-manager-kernel-development": "Software Engineering Manager, Kernel Development",
@@ -20438,7 +20440,7 @@
    "https://careers.qualcomm.com/careers/job/446721204836": "Design Verification - Senior Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446721205127": "Engineer, Principal",
    "https://careers.qualcomm.com/careers/job/446721205700": "Senior R&D Engineer, XR AI Software and Systems",
-   "https://careers.qualcomm.com/careers/job/446721207131": "Senior Staff, DFT Engineering",
+   "https://careers.qualcomm.com/careers/job/446721207131": "Principal/Senior Staff, DFT Engineering",
    "https://careers.qualcomm.com/careers/job/446721208524": "Staff Embedded Software Engineer - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446721212936": "SystemC Modeling Engineer \u2013 Turing AI Accelerator Subsystem",
    "https://careers.qualcomm.com/careers/job/446721218104": "Camera ISP System Engineer, up to Staff (IoT)",
