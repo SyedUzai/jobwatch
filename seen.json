@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1937,10 +1937,13 @@
    "https://jobs.apple.com/en-us/details/200698903-0836/field-marketer-apple-ads?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698903-2459/field-marketer-apple-ads?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698903-3577/field-marketer-apple-ads?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200698929-0836/display-quality-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698938-0836/wireless-rf-ota-cellular-validation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698938-3760/wireless-rf-ota-cellular-validation-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698939-0836/wireless-rf-ota-cellular-validation-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200698939-3760/wireless-rf-ota-cellular-validation-engineer?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200698939-3760/wireless-rf-ota-cellular-validation-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698950-3278/apple-ads-field-marketer-apac?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200698961-6482/afs-b-e-business-development-program-management-japan?team=CORSV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -11109,7 +11112,9 @@
    "8458879",
    "8464008",
    "8465430",
-   "8470516"
+   "8470516",
+   "8471762",
+   "8472088"
   ],
   "d-Matrix": [
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675",
@@ -13215,10 +13220,13 @@
    "https://jobs.apple.com/en-us/details/200698903-0836/field-marketer-apple-ads?team=MKTG": "Field Marketer, Apple Ads",
    "https://jobs.apple.com/en-us/details/200698903-2459/field-marketer-apple-ads?team=MKTG": "Field Marketer, Apple Ads",
    "https://jobs.apple.com/en-us/details/200698903-3577/field-marketer-apple-ads?team=MKTG": "Field Marketer, Apple Ads",
+   "https://jobs.apple.com/en-us/details/200698929-0836/display-quality-engineer?team=HRDWR": "Display Quality Engineer",
    "https://jobs.apple.com/en-us/details/200698938-0836/wireless-rf-ota-cellular-validation-engineer?team=HRDWR": "Wireless RF OTA Cellular Validation Engineer",
    "https://jobs.apple.com/en-us/details/200698938-3760/wireless-rf-ota-cellular-validation-engineer?team=HRDWR": "Wireless RF OTA Cellular Validation Engineer",
    "https://jobs.apple.com/en-us/details/200698939-0836/wireless-rf-ota-cellular-validation-engineer?team=HRDWR": "Wireless RF OTA Cellular Validation Engineer",
-   "https://jobs.apple.com/en-us/details/200698939-3760/wireless-rf-ota-cellular-validation-engineer?team=HRDWR": "Wireless RF OTA Cellular Validation Engineer"
+   "https://jobs.apple.com/en-us/details/200698939-3760/wireless-rf-ota-cellular-validation-engineer?team=HRDWR": "Wireless RF OTA Cellular Validation Engineer",
+   "https://jobs.apple.com/en-us/details/200698950-3278/apple-ads-field-marketer-apac?team=SLDEV": "Apple Ads - Field Marketer, APAC",
+   "https://jobs.apple.com/en-us/details/200698961-6482/afs-b-e-business-development-program-management-japan?team=CORSV": "AFS B&E Business Development & Program Management \u2013 Japan"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -22051,7 +22059,9 @@
    "8458879": "Staff Product Data Scientist, Expansion",
    "8464008": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
    "8465430": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-   "8470516": "Staff Systems Engineer, Fleet Resiliency"
+   "8470516": "Staff Systems Engineer, Fleet Resiliency",
+   "8471762": "Software Engineer",
+   "8472088": "Systems Test Engineer"
   },
   "d-Matrix": {
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675": "Director, Software Quality Engineering",
