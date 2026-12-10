@@ -1,7 +1,6 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1953,6 +1952,7 @@
    "https://jobs.apple.com/en-us/details/200698783-3875/us-business-pro?team=APPST",
    "https://jobs.apple.com/en-us/details/200698800-0365/tools-and-automation-manager-vision-products-software?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698812-0670/media-strategist-apple-tv?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200698817-0836/senior-software-engineer-apple-ads?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698818-3350/swift-software-engineer-productivity-apps?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698824-0836/technical-product-manager-ecommerce?team=MLAI",
    "https://jobs.apple.com/en-us/details/200698831-2149/community-specialist-channel-retail?team=SLDEV",
@@ -6237,6 +6237,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557076181",
    "https://apply.careers.microsoft.com/careers/job/1970393557076187",
    "https://apply.careers.microsoft.com/careers/job/1970393557076192",
+   "https://apply.careers.microsoft.com/careers/job/1970393557076194",
    "https://apply.careers.microsoft.com/careers/job/1970393557076203",
    "https://apply.careers.microsoft.com/careers/job/1970393557076214",
    "https://apply.careers.microsoft.com/careers/job/1970393557076215",
@@ -8220,6 +8221,7 @@
    "577e6673-0a4a-491b-9a0d-facbdd3bdf3c",
    "57bbaedc-30c1-4f1d-b194-e32a6adf874c",
    "57cfe1d3-27b6-4761-909c-fec7829e9227",
+   "588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
    "5899e8d5-132f-40b3-9ff6-37830644743f",
    "58b8ac53-8be9-4120-a9f6-a8811cb7f5a9",
    "58c28108-5bc6-449d-8461-9274f5abd7e6",
@@ -8896,7 +8898,8 @@
    "fd5522f1-8e39-4d60-8b8a-34fae61104cb",
    "fd8dadd2-64c9-4465-8868-dc32cdc8271d",
    "fecac6f9-2b94-454e-95ef-80d9b7abeb5a",
-   "ff2490f4-84db-4c2e-b41f-8247e5613601"
+   "ff2490f4-84db-4c2e-b41f-8247e5613601",
+   "ffabb49d-c6cd-42c0-829f-d058ff314d47"
   ],
   "Qualcomm": [
    "https://careers.qualcomm.com/careers/job/446704579019",
@@ -13570,6 +13573,7 @@
    "https://jobs.apple.com/en-us/details/200698783-3875/us-business-pro?team=APPST": "US-Business Pro",
    "https://jobs.apple.com/en-us/details/200698800-0365/tools-and-automation-manager-vision-products-software?team=SFTWR": "Tools and Automation Manager, Vision Products Software",
    "https://jobs.apple.com/en-us/details/200698812-0670/media-strategist-apple-tv?team=MKTG": "Media Strategist, Apple TV",
+   "https://jobs.apple.com/en-us/details/200698817-0836/senior-software-engineer-apple-ads?team=SFTWR": "Senior Software Engineer, Apple Ads",
    "https://jobs.apple.com/en-us/details/200698818-3350/swift-software-engineer-productivity-apps?team=SFTWR": "Swift Software Engineer - Productivity Apps",
    "https://jobs.apple.com/en-us/details/200698824-0836/technical-product-manager-ecommerce?team=MLAI": "Technical Product Manager, eCommerce",
    "https://jobs.apple.com/en-us/details/200698831-2149/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
@@ -17631,6 +17635,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557076181": "Senior Hardware Signal & Power Integrity Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557076187": "Senior Product Marketing Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557076192": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557076194": "Global Incident Management Lead",
    "https://apply.careers.microsoft.com/careers/job/1970393557076203": "Research Intern - AI Serving Systems and Hardware - Microsoft Research",
    "https://apply.careers.microsoft.com/careers/job/1970393557076214": "Cloud Solution Architect Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557076223": "Software Engineer II - CTJ - Top Secret",
@@ -19567,7 +19572,7 @@
    "4f0d64b8-bfa7-4c30-9972-a10d74b49075": "Software Engineer, Life Sciences",
    "4f2d9849-ad00-48d5-a22f-0cb943723999": "EDA Cloud & Developer Infrastructure Engineer",
    "4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb": "Performance Modeling Engineer ~2",
-   "50053f7b-c154-45af-b497-3298c826a15f": "Account Director, Startups | New Business",
+   "50053f7b-c154-45af-b497-3298c826a15f": "Account Director, AI Natives & Startups | New Business",
    "500c16b5-26ca-46be-9280-abbfff3b5c2b": "Trusted Access Lead, Critical Harm Operations",
    "502fcf97-75b2-4e54-9957-a29cee8eb1ca": "Applied AI Engineer, Startups (Mandarin-speaking)",
    "503e4d0c-b4cb-44f2-83b1-02ff7af0870a": "Sales Manager, Global Ads Solutions - Technology",
@@ -19601,6 +19606,7 @@
    "577e6673-0a4a-491b-9a0d-facbdd3bdf3c": "Applied AI Engineer, Codex Core Agent",
    "57bbaedc-30c1-4f1d-b194-e32a6adf874c": "Android Engineer, Growth",
    "57cfe1d3-27b6-4761-909c-fec7829e9227": "Applied AI Architect - Tokyo",
+   "588ed38f-cdd8-49aa-9a1e-c4a44cf35285": "Strategic Finance, B2B Partnerships & Marketplace",
    "5899e8d5-132f-40b3-9ff6-37830644743f": "Strategy & Operations Lead, France",
    "58b8ac53-8be9-4120-a9f6-a8811cb7f5a9": "US Congressional Lead",
    "58c28108-5bc6-449d-8461-9274f5abd7e6": "Technical Program Manager, Model Deployment & Capacity",
@@ -19723,7 +19729,7 @@
    "72a513ec-d75c-48d5-9fa5-7eac3d7d12b2": "Risk & Fraud Analyst",
    "72aea491-406c-4a6f-abb4-66115f45d37c": "Field Service Engineer ",
    "72bbf10a-5300-4aa6-8bf9-38cb2a60811a": "Senior Technical Recruiter",
-   "72c497c3-0350-42d6-b538-abd9e9af9041": "Account Director, Startups Expansion",
+   "72c497c3-0350-42d6-b538-abd9e9af9041": "Account Director, AI Naties & Startups | Expansion",
    "73728d6c-8d8d-4aed-86c6-c2e73d9efec9": "Dedicated Support Engineer - Tokyo",
    "73875295-889e-4373-b20f-654e85c66ba4": "Applied Scientist, Product Policy Research & Measurement",
    "73a111f9-e83d-4cce-9148-2a32ccf1d251": "Senior Legal Discovery Program Manager",
@@ -20273,7 +20279,8 @@
    "fd5522f1-8e39-4d60-8b8a-34fae61104cb": "Federal Account Director, Intelligence Community",
    "fd8dadd2-64c9-4465-8868-dc32cdc8271d": "Applied Scientist, Life Sciences - Molecular Biology",
    "fecac6f9-2b94-454e-95ef-80d9b7abeb5a": "Account Director, Large Enterprise",
-   "ff2490f4-84db-4c2e-b41f-8247e5613601": "Researcher, Frontier Robustness"
+   "ff2490f4-84db-4c2e-b41f-8247e5613601": "Researcher, Frontier Robustness",
+   "ffabb49d-c6cd-42c0-829f-d058ff314d47": "Engineering Manager, Infrastructure - Core Experimentation"
   },
   "Qualcomm": {
    "https://careers.qualcomm.com/careers/job/446704579019": "Senior Staff Engineer - Project Engineer Linux IOT Projects",
