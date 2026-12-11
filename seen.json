@@ -1,7 +1,8 @@
 {
  "failures": {
+  "Intel": 1,
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1272,6 +1273,8 @@
    "https://jobs.apple.com/en-us/details/200665950-0836/global-market-analyst-market-intelligence?team=CORSV",
    "https://jobs.apple.com/en-us/details/200668017-0836/battery-management-systems-electrical-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200668017-3543/battery-management-systems-electrical-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200668131-3278/regional-supply-demand-planner-12-months-contract?team=OPMFG",
+   "https://jobs.apple.com/en-us/details/200668133-3278/regional-supply-demand-planner?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200670394-0836/emc-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200670706-3543/software-engineer-universal-media?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200671717-1418/site-reliability-engineer-enterprise-technology-services?team=CORSV",
@@ -2057,7 +2060,8 @@
    "https://jobs.apple.com/en-us/details/200699187-0836/systems-software-engineer-compute?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699189-0836/aiml-sr-os-software-engineer-evaluation?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699194-0836/aiml-machine-learning-researcher-mid-training-for-foundation-models?team=MLAI",
-   "https://jobs.apple.com/en-us/details/200699209-0836/engineering-program-manager-epm-siri-programs-release?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200699209-0836/engineering-program-manager-epm-siri-programs-release?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699215-3337/senior-software-engineer-apple-data-platform?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -2453,6 +2457,7 @@
    "/job/USA-CA---Promontory-E/Program-Manager---Product---Program-Management--Agentic-AI--ValueOps---R-D-Transformation-_R027898",
    "/job/USA-CA-Bay-Area-Remote-Location/Global-Solution-Architect---ValueOps---Remote_R027932",
    "/job/USA-CA-Culver-City-Remote-location/Global-Commercial-Partner-Practice-Development---Activation-Lead_R027931",
+   "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/HBM---D2D-IP-Applications-Support-Team-Manager_R028075",
    "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/Head-of-Risk-and-Insurance_R028145",
    "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/IC-Design-Engineer_R027810",
    "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/IC-Design-Engineer_R027811",
@@ -2785,6 +2790,7 @@
    "https://jobs.ashbyhq.com/cerebras/dbb21f89-1e93-4142-99da-8fe7c5d62e8b",
    "https://jobs.ashbyhq.com/cerebras/dbeeb53b-1bfd-4454-8285-4ec5dbceebc3",
    "https://jobs.ashbyhq.com/cerebras/ddc0eea7-3d35-41b5-98de-8978b1c7cdcf",
+   "https://jobs.ashbyhq.com/cerebras/e2beb9e5-4119-4d35-8ba8-811ef817e696",
    "https://jobs.ashbyhq.com/cerebras/e391dd3c-5908-4533-93f3-fe471187dfa9",
    "https://jobs.ashbyhq.com/cerebras/e46c1d18-14b2-4b13-a5f9-1de10f401a2e",
    "https://jobs.ashbyhq.com/cerebras/e616412a-6412-4f0d-93b9-47644d3e99fa",
@@ -13148,6 +13154,8 @@
    "https://jobs.apple.com/en-us/details/200665950-0836/global-market-analyst-market-intelligence?team=CORSV": "Global Market Analyst, Market Intelligence",
    "https://jobs.apple.com/en-us/details/200668017-0836/battery-management-systems-electrical-engineer?team=HRDWR": "Battery Management Systems - Electrical Engineer",
    "https://jobs.apple.com/en-us/details/200668017-3543/battery-management-systems-electrical-engineer?team=HRDWR": "Battery Management Systems - Electrical Engineer",
+   "https://jobs.apple.com/en-us/details/200668131-3278/regional-supply-demand-planner-12-months-contract?team=OPMFG": "Regional Supply Demand Planner (12 Months Contract)",
+   "https://jobs.apple.com/en-us/details/200668133-3278/regional-supply-demand-planner?team=OPMFG": "Regional Supply/Demand Planner",
    "https://jobs.apple.com/en-us/details/200670394-0836/emc-design-engineer?team=HRDWR": "EMC Design Engineer",
    "https://jobs.apple.com/en-us/details/200670706-3543/software-engineer-universal-media?team=SFTWR": "Software Engineer - Universal Media",
    "https://jobs.apple.com/en-us/details/200671717-1418/site-reliability-engineer-enterprise-technology-services?team=CORSV": "Site Reliability Engineer, Enterprise Technology Services",
@@ -13916,7 +13924,8 @@
    "https://jobs.apple.com/en-us/details/200699187-0836/systems-software-engineer-compute?team=SFTWR": "Systems Software Engineer, Compute",
    "https://jobs.apple.com/en-us/details/200699189-0836/aiml-sr-os-software-engineer-evaluation?team=SFTWR": "AIML - Sr OS Software Engineer, Evaluation",
    "https://jobs.apple.com/en-us/details/200699194-0836/aiml-machine-learning-researcher-mid-training-for-foundation-models?team=MLAI": "AIML - Machine Learning Researcher, Mid-Training for Foundation Models",
-   "https://jobs.apple.com/en-us/details/200699209-0836/engineering-program-manager-epm-siri-programs-release?team=SFTWR": "Engineering Program Manager (EPM) - Siri Programs & Release"
+   "https://jobs.apple.com/en-us/details/200699209-0836/engineering-program-manager-epm-siri-programs-release?team=SFTWR": "Engineering Program Manager (EPM) - Siri Programs & Release",
+   "https://jobs.apple.com/en-us/details/200699215-3337/senior-software-engineer-apple-data-platform?team=SFTWR": "Senior Software Engineer, Apple Data Platform"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -14299,6 +14308,7 @@
    "/job/USA-CA---Promontory-E/Program-Manager---Product---Program-Management--Agentic-AI--ValueOps---R-D-Transformation-_R027898": "Program Manager \u2013 Product & Program Management (Agentic AI, ValueOps & R&D Transformation)",
    "/job/USA-CA-Bay-Area-Remote-Location/Global-Solution-Architect---ValueOps---Remote_R027932": "Global Solution Architect - ValueOps - Remote",
    "/job/USA-CA-Culver-City-Remote-location/Global-Commercial-Partner-Practice-Development---Activation-Lead_R027931": "Global Commercial Partner Practice Development & Activation Lead",
+   "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/HBM---D2D-IP-Applications-Support-Team-Manager_R028075": "HBM & D2D IP Applications Support Team Manager",
    "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/Head-of-Risk-and-Insurance_R028145": "Head of Risk and Insurance",
    "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/IC-Design-Engineer_R027811": "IC Design Engineer",
    "/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/IC-Design-Engineer_R027812": "IC Design Engineer",
@@ -14621,6 +14631,7 @@
    "https://jobs.ashbyhq.com/cerebras/dbb21f89-1e93-4142-99da-8fe7c5d62e8b": "Infrastructure Systems Engineer \u2013 Linux, Storage & Automation",
    "https://jobs.ashbyhq.com/cerebras/dbeeb53b-1bfd-4454-8285-4ec5dbceebc3": "Principal AI Security Engineer",
    "https://jobs.ashbyhq.com/cerebras/ddc0eea7-3d35-41b5-98de-8978b1c7cdcf": "AI Inference Core - Senior Senior Software Engineer for DevOps",
+   "https://jobs.ashbyhq.com/cerebras/e2beb9e5-4119-4d35-8ba8-811ef817e696": "Lead RTL Design Engineer",
    "https://jobs.ashbyhq.com/cerebras/e391dd3c-5908-4533-93f3-fe471187dfa9": "Senior Software Engineer, ML API \u2013 AI Inference",
    "https://jobs.ashbyhq.com/cerebras/e46c1d18-14b2-4b13-a5f9-1de10f401a2e": "Software Supply Chain Security Engineer",
    "https://jobs.ashbyhq.com/cerebras/e616412a-6412-4f0d-93b9-47644d3e99fa": "PCB Layout Engineering Lead",
