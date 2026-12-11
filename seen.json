@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3235,6 +3236,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/116192177930805958-software-engineer-manager-tpu-silicon-validation",
    "https://www.google.com/about/careers/applications/jobs/results/116214695370597062-advanced-package-design-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/116238829865575110-research-engineer-gemini-agent-safety-post-training-deepmind",
+   "https://www.google.com/about/careers/applications/jobs/results/116420785081328326-electrical-technician-ii-elektro-technicustechnicus-elektro-dutch",
    "https://www.google.com/about/careers/applications/jobs/results/116477023383102150-senior-software-engineer-embedded-systemsfirmware-platforms-and-devices",
    "https://www.google.com/about/careers/applications/jobs/results/116496170347307718-engineering-manager-site-reliability-engineering-colossus-sre",
    "https://www.google.com/about/careers/applications/jobs/results/116500860451594950-staff-technical-solutions-consultant",
@@ -5750,6 +5752,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557042183",
    "https://apply.careers.microsoft.com/careers/job/1970393557042197",
    "https://apply.careers.microsoft.com/careers/job/1970393557042211",
+   "https://apply.careers.microsoft.com/careers/job/1970393557042226",
    "https://apply.careers.microsoft.com/careers/job/1970393557042243",
    "https://apply.careers.microsoft.com/careers/job/1970393557042245",
    "https://apply.careers.microsoft.com/careers/job/1970393557042258",
@@ -15189,6 +15192,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/116148535694369478-senior-software-engineer-infrastructure": "Senior Software Engineer, Infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/116192177930805958-software-engineer-manager-tpu-silicon-validation": "Software Engineer Manager, TPU Silicon Validation",
    "https://www.google.com/about/careers/applications/jobs/results/116214695370597062-advanced-package-design-engineer": "Advanced Package Design Engineer",
+   "https://www.google.com/about/careers/applications/jobs/results/116420785081328326-electrical-technician-ii-elektro-technicustechnicus-elektro-dutch": "Electrical Technician II (Elektro Technicus/Technicus Elektro) (Dutch)",
    "https://www.google.com/about/careers/applications/jobs/results/116477023383102150-senior-software-engineer-embedded-systemsfirmware-platforms-and-devices": "Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices",
    "https://www.google.com/about/careers/applications/jobs/results/116496170347307718-engineering-manager-site-reliability-engineering-colossus-sre": "Engineering Manager, Site Reliability Engineering, Colossus SRE",
    "https://www.google.com/about/careers/applications/jobs/results/116500860451594950-staff-technical-solutions-consultant": "Staff Technical Solutions Consultant",
@@ -17553,6 +17557,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557042183": "Senior Customer Experience Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557042197": "Principal Firmware Validation Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557042211": "Senior/Principal Software Engineer - Microsoft Red Team",
+   "https://apply.careers.microsoft.com/careers/job/1970393557042226": "Senior Firmware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557042243": "Principal Software Engineering Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557042245": "Principal Firmware Development Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557042258": "Principal AI Back-End Network Systems Lead",
