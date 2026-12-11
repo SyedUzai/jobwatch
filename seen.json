@@ -2133,7 +2133,9 @@
    "https://jobs.apple.com/en-us/details/200699327-0836/back-end-engineer-mso?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699329-2381/ca-business-expert?team=APPST",
    "https://jobs.apple.com/en-us/details/200699337-3401/mems-sensor-architect?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200699345-0836/perception-algorithms-engineer-special-project?team=MLAI"
+   "https://jobs.apple.com/en-us/details/200699345-0836/perception-algorithms-engineer-special-project?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200699360-0157/senior-manager-readiness-and-executive-relations-sds?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699360-3956/senior-manager-readiness-and-executive-relations-sds?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -8125,6 +8127,7 @@
    "893399247116",
    "893399247169",
    "893399247175",
+   "893399247954",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -10783,6 +10786,7 @@
    "https://careers.rivian.com/careers-home/jobs/40183?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40188?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40190?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/40194?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40346?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40474?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US",
@@ -10964,6 +10968,7 @@
    "https://us-careers-rivian.icims.com/jobs/40183/login",
    "https://us-careers-rivian.icims.com/jobs/40188/login",
    "https://us-careers-rivian.icims.com/jobs/40190/login",
+   "https://us-careers-rivian.icims.com/jobs/40194/login",
    "https://us-careers-rivian.icims.com/jobs/40346/login",
    "https://us-careers-rivian.icims.com/jobs/40474/login",
    "https://us-careers-rivian.icims.com/jobs/40540/login",
@@ -14275,7 +14280,9 @@
    "https://jobs.apple.com/en-us/details/200699327-0836/back-end-engineer-mso?team=SFTWR": "Back End Engineer (MSO)",
    "https://jobs.apple.com/en-us/details/200699329-2381/ca-business-expert?team=APPST": "CA-Business Expert",
    "https://jobs.apple.com/en-us/details/200699337-3401/mems-sensor-architect?team=HRDWR": "MEMS Sensor Architect",
-   "https://jobs.apple.com/en-us/details/200699345-0836/perception-algorithms-engineer-special-project?team=MLAI": "Perception Algorithms Engineer - Special Project"
+   "https://jobs.apple.com/en-us/details/200699345-0836/perception-algorithms-engineer-special-project?team=MLAI": "Perception Algorithms Engineer - Special Project",
+   "https://jobs.apple.com/en-us/details/200699360-0157/senior-manager-readiness-and-executive-relations-sds?team=SLDEV": "Senior Manager, Readiness and Executive Relations - SDS",
+   "https://jobs.apple.com/en-us/details/200699360-3956/senior-manager-readiness-and-executive-relations-sds?team=SLDEV": "Senior Manager, Readiness and Executive Relations - SDS"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -20040,6 +20047,7 @@
    "893399247116": "Senior Reliability Engineer, DGX Cloud",
    "893399247169": "Senior Software Engineer - Physical AI",
    "893399247175": "Senior IC System Level Test Engineer",
+   "893399247954": "Senior Hardware Test Engineer",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -22645,6 +22653,7 @@
    "https://careers.rivian.com/careers-home/jobs/40183?lang=en-us&previousLocale=en-US": "Lead, Charging Design, Commercial Facilities - East",
    "https://careers.rivian.com/careers-home/jobs/40188?lang=en-us&previousLocale=en-US": "Sr. Manager Material Supply (Warehouse)",
    "https://careers.rivian.com/careers-home/jobs/40190?lang=en-us&previousLocale=en-US": "Lead, Charging Real Estate, Commercial Facilities",
+   "https://careers.rivian.com/careers-home/jobs/40194?lang=en-us&previousLocale=en-US": "Staff Embedded Motor Controls Software Engineer",
    "https://careers.rivian.com/careers-home/jobs/40346?lang=en-us&previousLocale=en-US": "Sr. Field Service Technician, Night Shift - Fishers, IN",
    "https://careers.rivian.com/careers-home/jobs/40474?lang=en-us&previousLocale=en-US": "Senior Global Supply Manager - Drive Unit Components",
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
@@ -22817,6 +22826,7 @@
    "https://us-careers-rivian.icims.com/jobs/40183/login": "Lead, Charging Design, Commercial Facilities - East",
    "https://us-careers-rivian.icims.com/jobs/40188/login": "Sr. Manager Material Supply (Warehouse)",
    "https://us-careers-rivian.icims.com/jobs/40190/login": "Lead, Charging Real Estate, Commercial Facilities",
+   "https://us-careers-rivian.icims.com/jobs/40194/login": "Staff Embedded Motor Controls Software Engineer",
    "https://us-careers-rivian.icims.com/jobs/40346/login": "Sr. Field Service Technician, Night Shift - Fishers, IN",
    "https://us-careers-rivian.icims.com/jobs/40474/login": "Senior Global Supply Manager - Drive Unit Components",
    "https://us-careers-rivian.icims.com/jobs/40540/login": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
