@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -277,6 +277,7 @@
    "https://careers-amd.icims.com/jobs/91962/login",
    "https://careers-amd.icims.com/jobs/92399/login",
    "https://careers-amd.icims.com/jobs/92404/login",
+   "https://careers-amd.icims.com/jobs/92480/login",
    "https://careers-amd.icims.com/jobs/92539/login",
    "https://careers-amd.icims.com/jobs/92671/login",
    "https://careers-amd.icims.com/jobs/92761/login",
@@ -584,6 +585,7 @@
    "https://careers.amd.com/careers-home/jobs/91962?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/92399?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/92404?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/92480?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/92515?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/92517?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/92539?lang=en-us",
@@ -1884,6 +1886,8 @@
    "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200697897-3950/global-sourcing-and-supply-manager?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200697945-3715/people-business-partner?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200697946-2275/k-12-education-business-development-executive?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200697946-2605/k-12-education-business-development-executive?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200697956-0215/internship-machine-learning-research-recurrent-models-generative-models-interpretability?team=MLAI",
    "https://jobs.apple.com/en-us/details/200697958-0157/senior-qa-automation-architect-apple-store-online?team=CORSV",
    "https://jobs.apple.com/en-us/details/200697970-0157/ww-retail-fulfillment-operations-planner?team=OPMFG",
@@ -6829,6 +6833,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114229",
    "https://apply.careers.microsoft.com/careers/job/1970393557114231",
    "https://apply.careers.microsoft.com/careers/job/1970393557114270",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114290",
    "https://apply.careers.microsoft.com/careers/job/1970393557114317",
    "https://apply.careers.microsoft.com/careers/job/1970393557114363",
    "https://apply.careers.microsoft.com/careers/job/1970393557114370",
@@ -6881,7 +6886,9 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557115393",
    "https://apply.careers.microsoft.com/careers/job/1970393557115400",
    "https://apply.careers.microsoft.com/careers/job/1970393557115406",
+   "https://apply.careers.microsoft.com/careers/job/1970393557115426",
    "https://apply.careers.microsoft.com/careers/job/1970393557115427",
+   "https://apply.careers.microsoft.com/careers/job/1970393557115431",
    "https://apply.careers.microsoft.com/careers/job/1970393557115436",
    "https://apply.careers.microsoft.com/careers/job/1970393557130479",
    "https://apply.careers.microsoft.com/careers/job/1970393557130649",
@@ -6915,6 +6922,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131472",
    "https://apply.careers.microsoft.com/careers/job/1970393557131473",
    "https://apply.careers.microsoft.com/careers/job/1970393557131488",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131934",
    "https://apply.careers.microsoft.com/careers/job/1970393557132022",
    "https://apply.careers.microsoft.com/careers/job/1970393557132052",
    "https://apply.careers.microsoft.com/careers/job/1970393557132053",
@@ -6925,7 +6933,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557132410",
    "https://apply.careers.microsoft.com/careers/job/1970393557132472",
    "https://apply.careers.microsoft.com/careers/job/1970393557132511",
-   "https://apply.careers.microsoft.com/careers/job/1970393557135086"
+   "https://apply.careers.microsoft.com/careers/job/1970393557135086",
+   "https://apply.careers.microsoft.com/careers/job/1970393557135709"
   ],
   "Nvidia": [
    "893375056870",
@@ -10751,6 +10760,7 @@
    "https://careers.rivian.com/careers-home/jobs/41200?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41266?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41333?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/41344?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
@@ -10929,6 +10939,7 @@
    "https://us-careers-rivian.icims.com/jobs/41200/login",
    "https://us-careers-rivian.icims.com/jobs/41266/login",
    "https://us-careers-rivian.icims.com/jobs/41333/login",
+   "https://us-careers-rivian.icims.com/jobs/41344/login",
    "https://us-careers-rivian.icims.com/jobs/41530/login",
    "https://us-careers-rivian.icims.com/jobs/41532/login"
   ],
@@ -11512,7 +11523,8 @@
    "5317076007",
    "5317414007",
    "5319016007",
-   "5320842007"
+   "5320842007",
+   "5324520007"
   ],
   "Waymo": [
    "6499165",
@@ -12403,6 +12415,7 @@
    "https://careers-amd.icims.com/jobs/91962/login": "Sr. Data Center GPU Firmware Engineer",
    "https://careers-amd.icims.com/jobs/92399/login": "Senior Manager, Data Center Power and Thermal , Partner Management \u2013 Data Center Solutions Product Management",
    "https://careers-amd.icims.com/jobs/92404/login": "Sr. Manager, Networking Partner Management, Product Management \u2013 Data Center Solutions",
+   "https://careers-amd.icims.com/jobs/92480/login": "Principal Hardware Engineer, Networking Switch Bring Up and Rack Level Performance Validation",
    "https://careers-amd.icims.com/jobs/92539/login": "Platform Validation Lead - IO Interfaces",
    "https://careers-amd.icims.com/jobs/92671/login": "Technical Program Manager \u2013 Custom ASIC (Semi-Custom Engineering)",
    "https://careers-amd.icims.com/jobs/92761/login": "Senior Marketing Manager - HPC & AI for Science",
@@ -12705,6 +12718,7 @@
    "https://careers.amd.com/careers-home/jobs/91962?lang=en-us": "Sr. Data Center GPU Firmware Engineer",
    "https://careers.amd.com/careers-home/jobs/92399?lang=en-us": "Senior Manager, Data Center Power and Thermal , Partner Management \u2013 Data Center Solutions Product Management",
    "https://careers.amd.com/careers-home/jobs/92404?lang=en-us": "Sr. Manager, Networking Partner Management, Product Management \u2013 Data Center Solutions",
+   "https://careers.amd.com/careers-home/jobs/92480?lang=en-us": "Principal Hardware Engineer, Networking Switch Bring Up and Rack Level Performance Validation",
    "https://careers.amd.com/careers-home/jobs/92515?lang=en-us": "Physical Design Lead with STA",
    "https://careers.amd.com/careers-home/jobs/92517?lang=en-us": "Lead Physical Design Engineer - Full Chip Timing",
    "https://careers.amd.com/careers-home/jobs/92539?lang=en-us": "Platform Validation Lead - IO Interfaces",
@@ -13975,6 +13989,8 @@
    "https://jobs.apple.com/en-us/details/200697889-3543/wireless-antenna-engineering-program-manager?team=HRDWR": "Wireless/Antenna Engineering Program Manager",
    "https://jobs.apple.com/en-us/details/200697897-3950/global-sourcing-and-supply-manager?team=OPMFG": "Global Sourcing and Supply Manager",
    "https://jobs.apple.com/en-us/details/200697945-3715/people-business-partner?team=CORSV": "People Business Partner",
+   "https://jobs.apple.com/en-us/details/200697946-2275/k-12-education-business-development-executive?team=SLDEV": "K-12 Education Business Development Executive",
+   "https://jobs.apple.com/en-us/details/200697946-2605/k-12-education-business-development-executive?team=SLDEV": "K-12 Education Business Development Executive",
    "https://jobs.apple.com/en-us/details/200697956-0215/internship-machine-learning-research-recurrent-models-generative-models-interpretability?team=MLAI": "Internship - Machine Learning Research (recurrent models | generative models | interpretability)",
    "https://jobs.apple.com/en-us/details/200697958-0157/senior-qa-automation-architect-apple-store-online?team=CORSV": "Senior QA Automation Architect, Apple Store Online",
    "https://jobs.apple.com/en-us/details/200697970-0157/ww-retail-fulfillment-operations-planner?team=OPMFG": "WW Retail Fulfillment Operations Planner",
@@ -18697,6 +18713,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114229": "Cloud Solution Architecture - Data & AI",
    "https://apply.careers.microsoft.com/careers/job/1970393557114231": "Critical Environment Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557114270": "Data Center Program Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114290": "ASIC Design Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114317": "Software Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557114363": "EMEA Lease Electrical Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114370": "Digital Cloud Solution Architect - Azure (Danish market)",
@@ -18749,7 +18766,9 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557115393": "Software Engineer 2",
    "https://apply.careers.microsoft.com/careers/job/1970393557115400": "Regional Grid Code Compliance Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557115406": "IT Operations Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557115426": "Senior Data Center Electrical Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557115427": "Data Center Technician",
+   "https://apply.careers.microsoft.com/careers/job/1970393557115431": "Senior Critical Environment Mechanical Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557115436": "Data Center Build Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557130479": "Principal Software Engineer: Foundry Agents - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557130649": "Digital Solution Engineer - Security - Arabic Speaker",
@@ -18783,6 +18802,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131472": "Customer Experience Engineering Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131473": "Firmware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131488": "Principal AI Security Architect - CTJ - POLY",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131934": "Principal Forward Deployed Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557132022": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557132052": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
    "https://apply.careers.microsoft.com/careers/job/1970393557132053": "Senior Program Manager",
@@ -18793,7 +18813,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557132410": "Senior Software Engineer--M365 Gateway Fabric Team",
    "https://apply.careers.microsoft.com/careers/job/1970393557132472": "Senior Design Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557132511": "Senior Engineering Manager",
-   "https://apply.careers.microsoft.com/careers/job/1970393557135086": "Senior Data Center Technician"
+   "https://apply.careers.microsoft.com/careers/job/1970393557135086": "Senior Data Center Technician",
+   "https://apply.careers.microsoft.com/careers/job/1970393557135709": "SoC Integration Engineer"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -22562,6 +22583,7 @@
    "https://careers.rivian.com/careers-home/jobs/41200?lang=en-us&previousLocale=en-US": "Senior Counsel, Sales and Service",
    "https://careers.rivian.com/careers-home/jobs/41266?lang=en-us&previousLocale=en-US": "UIUC Research Park Intern - Data Analytics Intern",
    "https://careers.rivian.com/careers-home/jobs/41333?lang=en-us&previousLocale=en-US": "Sr. IT System Engineer",
+   "https://careers.rivian.com/careers-home/jobs/41344?lang=en-us&previousLocale=en-US": "Sr. Administrative Assistant",
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US": "Staff Manufacturing Engineer (Body & Closures)",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
@@ -22731,6 +22753,7 @@
    "https://us-careers-rivian.icims.com/jobs/41200/login": "Senior Counsel, Sales and Service",
    "https://us-careers-rivian.icims.com/jobs/41266/login": "UIUC Research Park Intern - Data Analytics Intern",
    "https://us-careers-rivian.icims.com/jobs/41333/login": "Sr. IT System Engineer",
+   "https://us-careers-rivian.icims.com/jobs/41344/login": "Sr. Administrative Assistant",
    "https://us-careers-rivian.icims.com/jobs/41530/login": "Staff Manufacturing Engineer (Body & Closures)",
    "https://us-careers-rivian.icims.com/jobs/41532/login": "Staff Design Release Engineer, Halfshafts & Spline Shafts"
   },
@@ -23282,7 +23305,8 @@
    "5317076007": "Physical Design Engineer, STA",
    "5317414007": "Field Application Engineering Manager",
    "5319016007": "Staff Applied AI Engineer, Operations",
-   "5320842007": "Senior Recruiter, Hardware"
+   "5320842007": "Senior Recruiter, Hardware",
+   "5324520007": "Senior Linux Platform Engineer, RISC-V"
   },
   "Waymo": {
    "6499165": "Machine Learning Engineer, Simulation Realism",
