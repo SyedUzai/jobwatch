@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2303,6 +2303,7 @@
    "/job/Brazil-Remote-Location/Solutions-Architect_R027942",
    "/job/Brazil-Remote-Location/Solutions-Architect_R027970",
    "/job/Brazil-Remote-Location/Technical-Adoption-Manager_R028027-1",
+   "/job/Brazil-Remote-Location/Technical-Adoption-Manager_R028281",
    "/job/CAN-Ontario-Remote-Location/Head-of-VCF-Professional-Services-Portfolio---Americas_R027298-1",
    "/job/CHE-Remote-Location/Kubernetes-Platform-Architect_R026834",
    "/job/CHN-Beijing-InfoTech/Software-Applications-Engineer_R027826-1",
@@ -2353,6 +2354,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845",
+   "/job/IND-Bangalore-Electronic-City---S1/Sr-Memory-Layout-Design-Engineer_R028242",
    "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033",
@@ -2407,6 +2409,9 @@
    "/job/Singapore-Depot-Road/Equipment-Associate-Engineer_R028153-2",
    "/job/Singapore-Depot-Road/Equipment-Associate-Engineer_R028154-2",
    "/job/Singapore-Depot-Road/Equipment-Associate-Engineer_R028155-2",
+   "/job/Singapore-Depot-Road/FAB-Asst_R028239-3",
+   "/job/Singapore-Depot-Road/FAB-Asst_R028240-2",
+   "/job/Singapore-Depot-Road/FAB-Asst_R028241-1",
    "/job/Singapore-Depot-Road/Fab-Assistant_R026594",
    "/job/Singapore-Depot-Road/SGP-Wafer-Fab-Process-Engineer--Lithography-_R028157-3",
    "/job/Singapore-Depot-Road/Senior-Staff-Process-Integration-Engineer_R027958-7",
@@ -10337,7 +10342,8 @@
    "https://careers.qualcomm.com/careers/job/446722610979",
    "https://careers.qualcomm.com/careers/job/446722612246",
    "https://careers.qualcomm.com/careers/job/446722622400",
-   "https://careers.qualcomm.com/careers/job/446722624941"
+   "https://careers.qualcomm.com/careers/job/446722624941",
+   "https://careers.qualcomm.com/careers/job/446722624948"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -14140,6 +14146,7 @@
    "/job/Brazil-Remote-Location/Solutions-Architect_R027942": "Solutions Architect",
    "/job/Brazil-Remote-Location/Solutions-Architect_R027970": "Solutions Architect",
    "/job/Brazil-Remote-Location/Technical-Adoption-Manager_R028027-1": "Technical Adoption Manager",
+   "/job/Brazil-Remote-Location/Technical-Adoption-Manager_R028281": "Technical Adoption Manager",
    "/job/CHE-Remote-Location/Kubernetes-Platform-Architect_R026834": "Principal Kubernetes Solutions Architect",
    "/job/CHN-Beijing-InfoTech/Software-Applications-Engineer_R027826-1": "Software Applications Engineer",
    "/job/China-Shenzhen-Nanshan-District-Tiley-Center-Plaza/Application-Engineer_R026920-4": "Application Engineer",
@@ -14188,6 +14195,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/STA-Engineer_R028102": "STA Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Sr-Memory-Layout-Design-Engineer_R028242": "Sr. Memory Layout Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
@@ -14240,6 +14248,9 @@
    "/job/Singapore-Depot-Road/Equipment-Associate-Engineer_R028153-2": "Equipment Associate Engineer",
    "/job/Singapore-Depot-Road/Equipment-Associate-Engineer_R028154-2": "Equipment Associate Engineer",
    "/job/Singapore-Depot-Road/Equipment-Associate-Engineer_R028155-2": "Equipment Associate Engineer",
+   "/job/Singapore-Depot-Road/FAB-Asst_R028239-3": "FAB Asst",
+   "/job/Singapore-Depot-Road/FAB-Asst_R028240-2": "FAB Asst",
+   "/job/Singapore-Depot-Road/FAB-Asst_R028241-1": "FAB Asst",
    "/job/Singapore-Depot-Road/Fab-Assistant_R026594": "Fab Assistant",
    "/job/Singapore-Depot-Road/SGP-Wafer-Fab-Process-Engineer--Lithography-_R028157-3": "SGP Wafer Fab Process Engineer (Lithography)",
    "/job/Singapore-Depot-Road/Senior-Staff-Process-Integration-Engineer_R027958-7": "Senior/Staff Process Integration Engineer",
@@ -21909,7 +21920,8 @@
    "https://careers.qualcomm.com/careers/job/446722610979": "VLSI Design Engineer for Server / Data Center Products - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446722612246": "Large System Power Design Engineer (Data Centre Products) - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446722622400": "FY27 Intern - Software Engineering Intern - Ramat Gan",
-   "https://careers.qualcomm.com/careers/job/446722624941": "Senior Staff Engineer - Chipset Systems and Architecture"
+   "https://careers.qualcomm.com/careers/job/446722624941": "Senior Staff Engineer - Chipset Systems and Architecture",
+   "https://careers.qualcomm.com/careers/job/446722624948": "Analog/Mixed Signal ASIC Design Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
@@ -22769,7 +22781,7 @@
    "5301371007": "Senior Application Security Engineer",
    "5301373007": "Senior Identity Management Engineer",
    "5301863007": "APAC Regional Logistics & Trade Operations Manager",
-   "5302197007": "Senior Specialist, Global Sourcing (Indirect)",
+   "5302197007": "Staff Global Sourcing Specialist (Indirect)",
    "5302318007": "Legal Operations",
    "5302697007": "Technical Program Manager, Silicon Enablement and System Software ",
    "5303225007": "Technical Program Manager, Systems Enablement - AI Systems",
