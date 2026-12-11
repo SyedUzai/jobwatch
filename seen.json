@@ -1,7 +1,6 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1368,6 +1367,7 @@
    "https://jobs.apple.com/en-us/details/200689510-0836/build-and-release-engineer-hss?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200689539-0836/staff-engineering-program-manager-lead-service-special-projects?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200689632-3337/senior-security-engineer-strategic-risk?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200689705-2114/platform-specialist-global-enterprise-accounts?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200690092-1052/site-reliability-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200690318-3715/failure-analysis-engineer-electrical-engineering?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200690366-1731/documentation-engineer-technical-writer-m-f-d-structured-authoring-dita-docbook?team=HRDWR",
@@ -3892,6 +3892,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/91398400104112838-people-operations-workflow-reimagination-lead",
    "https://www.google.com/about/careers/applications/jobs/results/91483466226377414-software-engineer-iii-search-ads-generative-and-agentic-content",
    "https://www.google.com/about/careers/applications/jobs/results/91765900054536902-asic-design-verification-engineer-tpu-chip-implementation-and-infrastructure",
+   "https://www.google.com/about/careers/applications/jobs/results/91878929635123910-industry-manager-ecommerce-large-customer-sales-mandarin-english",
    "https://www.google.com/about/careers/applications/jobs/results/91925169253032646-senior-emulation-verification-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/91928705084859078-forward-deployed-engineer-data-cloud-google-cloud-emea",
    "https://www.google.com/about/careers/applications/jobs/results/92190108605653702-delivery-engineering-strategy-and-operations-manager-google-cloud",
@@ -10418,6 +10419,7 @@
    "https://careers.qualcomm.com/careers/job/446722472734",
    "https://careers.qualcomm.com/careers/job/446722472737",
    "https://careers.qualcomm.com/careers/job/446722476109",
+   "https://careers.qualcomm.com/careers/job/446722476244",
    "https://careers.qualcomm.com/careers/job/446722477352",
    "https://careers.qualcomm.com/careers/job/446722477792",
    "https://careers.qualcomm.com/careers/job/446722479160",
@@ -10487,7 +10489,8 @@
    "https://careers.qualcomm.com/careers/job/446722612246",
    "https://careers.qualcomm.com/careers/job/446722622400",
    "https://careers.qualcomm.com/careers/job/446722624941",
-   "https://careers.qualcomm.com/careers/job/446722624948"
+   "https://careers.qualcomm.com/careers/job/446722624948",
+   "https://careers.qualcomm.com/careers/job/446722625660"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -13377,6 +13380,7 @@
    "https://jobs.apple.com/en-us/details/200689510-0836/build-and-release-engineer-hss?team=SFTWR": "Build and Release Engineer - HSS",
    "https://jobs.apple.com/en-us/details/200689539-0836/staff-engineering-program-manager-lead-service-special-projects?team=SFTWR": "Staff Engineering Program Manager, Lead , Service Special Projects",
    "https://jobs.apple.com/en-us/details/200689632-3337/senior-security-engineer-strategic-risk?team=SFTWR": "Senior Security Engineer - Strategic Risk",
+   "https://jobs.apple.com/en-us/details/200689705-2114/platform-specialist-global-enterprise-accounts?team=SLDEV": "Platform Specialist - Global Enterprise Accounts",
    "https://jobs.apple.com/en-us/details/200690092-1052/site-reliability-engineer?team=SFTWR": "Site Reliability Engineer",
    "https://jobs.apple.com/en-us/details/200690318-3715/failure-analysis-engineer-electrical-engineering?team=HRDWR": "Failure Analysis Engineer - Electrical Engineering",
    "https://jobs.apple.com/en-us/details/200690366-1731/documentation-engineer-technical-writer-m-f-d-structured-authoring-dita-docbook?team=HRDWR": "Documentation Engineer / Technical Writer (m/f/d) \u2013 Structured Authoring (DITA / DocBook)",
@@ -15777,6 +15781,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/91337772345762502-forward-deployed-engineer-kaggle-deepmind-fixedterm-contract": "Forward Deployed Engineer, Kaggle, DeepMind (Fixed-Term Contract)",
    "https://www.google.com/about/careers/applications/jobs/results/91398400104112838-people-operations-workflow-reimagination-lead": "People Operations Workflow Re-imagination Lead",
    "https://www.google.com/about/careers/applications/jobs/results/91483466226377414-software-engineer-iii-search-ads-generative-and-agentic-content": "Software Engineer III, Search Ads Generative and Agentic Content",
+   "https://www.google.com/about/careers/applications/jobs/results/91878929635123910-industry-manager-ecommerce-large-customer-sales-mandarin-english": "Industry Manager, E-Commerce, Large Customer Sales (Mandarin, English)",
    "https://www.google.com/about/careers/applications/jobs/results/91925169253032646-senior-emulation-verification-engineer-google-cloud": "Senior Emulation Verification Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/91928705084859078-forward-deployed-engineer-data-cloud-google-cloud-emea": "Forward Deployed Engineer, Data Cloud, Google Cloud EMEA",
    "https://www.google.com/about/careers/applications/jobs/results/92190108605653702-delivery-engineering-strategy-and-operations-manager-google-cloud": "Delivery Engineering Strategy and Operations Manager, Google Cloud",
@@ -22141,6 +22146,7 @@
    "https://careers.qualcomm.com/careers/job/446722472734": "Principal Solution Architect \u2013 Teamcenter PLM (Semiconductor)",
    "https://careers.qualcomm.com/careers/job/446722472737": "#SW Applications - Audio Tuning Engineer",
    "https://careers.qualcomm.com/careers/job/446722476109": "FPGA prototyping/FPGA design Engineer",
+   "https://careers.qualcomm.com/careers/job/446722476244": "Next-Gen, High-Speed HBM, LPDDR Memory Controller ASIC Digital Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722477352": "2026 Intern(6 months)-Power Test Engineer",
    "https://careers.qualcomm.com/careers/job/446722477792": "SoC Physical Design Engineer (Up to Principle level)",
    "https://careers.qualcomm.com/careers/job/446722479160": "Lead Engineer (Linux Software)",
@@ -22210,7 +22216,8 @@
    "https://careers.qualcomm.com/careers/job/446722612246": "Large System Power Design Engineer (Data Centre Products) - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446722622400": "FY27 Intern - Software Engineering Intern - Ramat Gan",
    "https://careers.qualcomm.com/careers/job/446722624941": "Senior Staff Engineer - Chipset Systems and Architecture",
-   "https://careers.qualcomm.com/careers/job/446722624948": "Analog/Mixed Signal ASIC Design Engineer"
+   "https://careers.qualcomm.com/careers/job/446722624948": "Analog/Mixed Signal ASIC Design Engineer",
+   "https://careers.qualcomm.com/careers/job/446722625660": "Senior Director, Software Engineering \u2014 QDAPS"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
@@ -23858,7 +23865,6 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
