@@ -1,7 +1,6 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -10294,6 +10293,7 @@
    "https://careers.qualcomm.com/careers/job/446722610336",
    "https://careers.qualcomm.com/careers/job/446722610979",
    "https://careers.qualcomm.com/careers/job/446722612246",
+   "https://careers.qualcomm.com/careers/job/446722622400",
    "https://careers.qualcomm.com/careers/job/446722624941"
   ],
   "Rivian": [
@@ -21819,6 +21819,7 @@
    "https://careers.qualcomm.com/careers/job/446722610336": "RTL Verification Engineer - Hod HaSharon",
    "https://careers.qualcomm.com/careers/job/446722610979": "VLSI Design Engineer for Server / Data Center Products - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446722612246": "Large System Power Design Engineer (Data Centre Products) - Cork, Ireland",
+   "https://careers.qualcomm.com/careers/job/446722622400": "FY27 Intern - Software Engineering Intern - Ramat Gan",
    "https://careers.qualcomm.com/careers/job/446722624941": "Senior Staff Engineer - Chipset Systems and Architecture"
   },
   "Rivian": {
