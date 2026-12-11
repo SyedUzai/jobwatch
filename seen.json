@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Broadcom": 1,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1193,8 +1192,10 @@
    "https://jobs.apple.com/en-us/details/200555687-0836/rf-system-integration-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200555687-3543/rf-system-integration-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200581775-1199/input-mac-product-design-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200581775-1199/product-design-engineer-mac-input?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200581775-1199/system-product-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200581775-3715/input-mac-product-design-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200581775-3715/product-design-engineer-mac-input?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200581775-3715/system-product-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200581776-3435/in-region-product-design-engineer-mechanical?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200581776-3435/product-design-engineer-ipad?team=HRDWR",
@@ -3765,6 +3766,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/83932103044932294-technical-safety-and-fire-engineering-lead",
    "https://www.google.com/about/careers/applications/jobs/results/83976057740239558-data-center-facilities-electrical-technician",
    "https://www.google.com/about/careers/applications/jobs/results/84010142600700614-data-cloud-sales-specialist-i-google-cloud-japanese-english",
+   "https://www.google.com/about/careers/applications/jobs/results/84084491705819846-senior-silicon-physical-design-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/84139154828337862-staff-software-engineer-ai-transformation-google-cloud-business-platforms",
    "https://www.google.com/about/careers/applications/jobs/results/84195066712597190-senior-research-engineer-formal-solvers-and-ai-chip-design",
    "https://www.google.com/about/careers/applications/jobs/results/84273619516957382-senior-software-engineer-aiml-recommendations-rankings-predictions-youtube",
@@ -6839,7 +6841,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557132407",
    "https://apply.careers.microsoft.com/careers/job/1970393557132410",
    "https://apply.careers.microsoft.com/careers/job/1970393557132472",
-   "https://apply.careers.microsoft.com/careers/job/1970393557132511"
+   "https://apply.careers.microsoft.com/careers/job/1970393557132511",
+   "https://apply.careers.microsoft.com/careers/job/1970393557135086"
   ],
   "Nvidia": [
    "893375056870",
@@ -9081,6 +9084,7 @@
    "e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee",
    "e4d3b6d8-3db2-46aa-becf-0ca92f1a8799",
    "e4ef18a1-f2f7-4920-a53c-aeadd184d124",
+   "e578b71c-63e8-4130-b8a6-d2240551f290",
    "e586578c-2489-4214-92c4-d9639339fe59",
    "e6050096-9dcc-4054-8f3c-02af8b5bcbeb",
    "e665817a-bf86-4208-8cf3-c1754c28b401",
@@ -13169,8 +13173,10 @@
    "https://jobs.apple.com/en-us/details/200555687-0836/rf-system-integration-engineer?team=HRDWR": "RF System Integration Engineer",
    "https://jobs.apple.com/en-us/details/200555687-3543/rf-system-integration-engineer?team=HRDWR": "RF System Integration Engineer",
    "https://jobs.apple.com/en-us/details/200581775-1199/input-mac-product-design-engineer?team=HRDWR": "Input / Mac Product Design Engineer",
+   "https://jobs.apple.com/en-us/details/200581775-1199/product-design-engineer-mac-input?team=HRDWR": "Product Design Engineer - Mac/Input",
    "https://jobs.apple.com/en-us/details/200581775-1199/system-product-design-engineer?team=HRDWR": "System Product Design Engineer",
    "https://jobs.apple.com/en-us/details/200581775-3715/input-mac-product-design-engineer?team=HRDWR": "Input / Mac Product Design Engineer",
+   "https://jobs.apple.com/en-us/details/200581775-3715/product-design-engineer-mac-input?team=HRDWR": "Product Design Engineer - Mac/Input",
    "https://jobs.apple.com/en-us/details/200581775-3715/system-product-design-engineer?team=HRDWR": "System Product Design Engineer",
    "https://jobs.apple.com/en-us/details/200581776-3435/in-region-product-design-engineer-mechanical?team=HRDWR": "In-Region Product Design Engineer - ( Mechanical)",
    "https://jobs.apple.com/en-us/details/200581776-3435/product-design-engineer-ipad?team=HRDWR": "Product Design Engineer - iPad",
@@ -15628,6 +15634,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/83932103044932294-technical-safety-and-fire-engineering-lead": "Technical Safety and Fire Engineering Lead",
    "https://www.google.com/about/careers/applications/jobs/results/83976057740239558-data-center-facilities-electrical-technician": "Data Center Facilities Electrical Technician",
    "https://www.google.com/about/careers/applications/jobs/results/84010142600700614-data-cloud-sales-specialist-i-google-cloud-japanese-english": "Data Cloud Sales Specialist I, Google Cloud (Japanese, English)",
+   "https://www.google.com/about/careers/applications/jobs/results/84084491705819846-senior-silicon-physical-design-engineer": "Senior Silicon Physical Design Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/84139154828337862-staff-software-engineer-ai-transformation-google-cloud-business-platforms": "Staff Software Engineer, AI Transformation, Google Cloud Business Platforms",
    "https://www.google.com/about/careers/applications/jobs/results/84195066712597190-senior-research-engineer-formal-solvers-and-ai-chip-design": "Senior Research Engineer, Formal Solvers and AI Chip Design",
    "https://www.google.com/about/careers/applications/jobs/results/84273619516957382-senior-software-engineer-aiml-recommendations-rankings-predictions-youtube": "Senior Software Engineer, AI/ML Recommendations, Rankings, Predictions, YouTube",
@@ -18574,7 +18581,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557132407": "Senior Software Engineer--M365 Networking Team",
    "https://apply.careers.microsoft.com/careers/job/1970393557132410": "Senior Software Engineer--M365 Gateway Fabric Team",
    "https://apply.careers.microsoft.com/careers/job/1970393557132472": "Senior Design Verification Engineer",
-   "https://apply.careers.microsoft.com/careers/job/1970393557132511": "Senior Engineering Manager"
+   "https://apply.careers.microsoft.com/careers/job/1970393557132511": "Senior Engineering Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557135086": "Senior Data Center Technician"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -20801,6 +20809,7 @@
    "e4b8cbbd-0ae9-468c-9bb2-7c3cb7edd0ee": "EMEA Product Marketing Manager, ChatGPT",
    "e4d3b6d8-3db2-46aa-becf-0ca92f1a8799": "Technical Investigator, Misalignment",
    "e4ef18a1-f2f7-4920-a53c-aeadd184d124": "ASIC Firmware Engineer, Modeling",
+   "e578b71c-63e8-4130-b8a6-d2240551f290": "Senior Counsel, Competition",
    "e586578c-2489-4214-92c4-d9639339fe59": "Account Director, Mid-Market Enterprise",
    "e6050096-9dcc-4054-8f3c-02af8b5bcbeb": "Account Director, Public Sector - Tokyo",
    "e665817a-bf86-4208-8cf3-c1754c28b401": "Applied AI Architect",
