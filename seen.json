@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2080,7 +2080,8 @@
    "https://jobs.apple.com/en-us/details/200699209-0836/engineering-program-manager-epm-siri-programs-release?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699215-3337/senior-software-engineer-apple-data-platform?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699238-7062/operations-program-manager-korea?team=OPMFG",
-   "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV"
+   "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699268-1936/business-manager-app-store-india?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -4190,6 +4191,7 @@
    "/job/Malaysia-Kulim/Project-Cost-Engineer--Contract-_JR0289654",
    "/job/Malaysia-Kulim/SOC-Functional-Validation-Engineer---Platform-Validation-and-Automation_JR0289395",
    "/job/Malaysia-Kulim/Semiconductor-Manufacturing-Engineer_JR0288754",
+   "/job/Malaysia-Kulim/Senior-Module-Development-Engineer_JR0289987",
    "/job/Malaysia-Kulim/Senior-Quality-Engineer---Process-Control_JR0289588",
    "/job/Malaysia-Kulim/Stress-Lab-Engineer_JR0289858",
    "/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289819-1",
@@ -4228,6 +4230,7 @@
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289399",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289403",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289407",
+   "/job/Malaysia-Penang/Package-Design-Electrical-Engineer_JR0289983",
    "/job/Malaysia-Penang/Platform-Hardware-Design-Engineer_JR0288401",
    "/job/Malaysia-Penang/Pre-Silicon-System-Validation-Engineer_JR0289398",
    "/job/Malaysia-Penang/Product-Development-Engineer_JR0289285-1",
@@ -4239,6 +4242,7 @@
    "/job/Malaysia-Penang/Site-Business-Operations-Program-Manager_JR0289660",
    "/job/Malaysia-Penang/SoC-Functional-Validation-Engineer---Content--Capabilities-and-Methodologies--CCM-_JR0289402",
    "/job/Malaysia-Penang/SoC-Functional-Validation-Engineer---Content--Capabilities-and-Methodologies--CCM-_JR0289405",
+   "/job/Malaysia-Penang/Software-Development-Engineer_JR0289999",
    "/job/Malaysia-Penang/Staff-EMIB-T-Substrate-Yield-Engineer_JR0287734-1",
    "/job/Malaysia-Penang/Staff-SOC-DFT-Engineer_JR0284938",
    "/job/Malaysia-Penang/Supply-Chain-Analyst_JR0289852",
@@ -10174,6 +10178,8 @@
    "https://careers.qualcomm.com/careers/job/446721991169",
    "https://careers.qualcomm.com/careers/job/446721996624",
    "https://careers.qualcomm.com/careers/job/446721996709",
+   "https://careers.qualcomm.com/careers/job/446721996779",
+   "https://careers.qualcomm.com/careers/job/446721996787",
    "https://careers.qualcomm.com/careers/job/446721997561",
    "https://careers.qualcomm.com/careers/job/446721997569",
    "https://careers.qualcomm.com/careers/job/446721998219",
@@ -14056,7 +14062,8 @@
    "https://jobs.apple.com/en-us/details/200699209-0836/engineering-program-manager-epm-siri-programs-release?team=SFTWR": "Engineering Program Manager (EPM) - Siri Programs & Release",
    "https://jobs.apple.com/en-us/details/200699215-3337/senior-software-engineer-apple-data-platform?team=SFTWR": "Senior Software Engineer, Apple Data Platform",
    "https://jobs.apple.com/en-us/details/200699238-7062/operations-program-manager-korea?team=OPMFG": "Operations Program Manager - Korea",
-   "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV": "Technical Integration Specialist"
+   "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV": "Technical Integration Specialist",
+   "https://jobs.apple.com/en-us/details/200699268-1936/business-manager-app-store-india?team=SFTWR": "Business Manager, App Store India"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -16033,6 +16040,7 @@
    "/job/Malaysia-Kulim/Project-Cost-Engineer--Contract-_JR0289654": "Project Cost Engineer (Contract)",
    "/job/Malaysia-Kulim/SOC-Functional-Validation-Engineer---Platform-Validation-and-Automation_JR0289395": "SOC Functional Validation Engineer - Platform Validation and Automation",
    "/job/Malaysia-Kulim/Semiconductor-Manufacturing-Engineer_JR0288754": "Semiconductor Manufacturing Engineer",
+   "/job/Malaysia-Kulim/Senior-Module-Development-Engineer_JR0289987": "Senior Module Development Engineer",
    "/job/Malaysia-Kulim/Senior-Quality-Engineer---Process-Control_JR0289588": "Senior Quality Engineer - Process Control",
    "/job/Malaysia-Kulim/Stress-Lab-Engineer_JR0289858": "Stress Lab Engineer",
    "/job/Malaysia-Kulim/Yield-Analytics-Engineer_JR0289819-1": "Yield Analytics Engineer",
@@ -16070,6 +16078,7 @@
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289399": "PCH Functional Validation Engineer",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289403": "PCH Functional Validation Engineer",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289407": "PCH Functional Validation Engineer",
+   "/job/Malaysia-Penang/Package-Design-Electrical-Engineer_JR0289983": "Package Design Electrical Engineer",
    "/job/Malaysia-Penang/Platform-Hardware-Design-Engineer_JR0288401": "Platform Hardware Design Engineer",
    "/job/Malaysia-Penang/Pre-Silicon-System-Validation-Engineer_JR0289398": "Pre-Silicon System Validation Engineer",
    "/job/Malaysia-Penang/Product-Quality-and-Reliability-Senior-Manager_JR0289774": "Product Quality and Reliability Senior Manager",
@@ -16080,6 +16089,7 @@
    "/job/Malaysia-Penang/Site-Business-Operations-Program-Manager_JR0289660": "Site Business Operations Program Manager",
    "/job/Malaysia-Penang/SoC-Functional-Validation-Engineer---Content--Capabilities-and-Methodologies--CCM-_JR0289402": "SoC Functional Validation Engineer \u2013 Content, Capabilities and Methodologies (CCM)",
    "/job/Malaysia-Penang/SoC-Functional-Validation-Engineer---Content--Capabilities-and-Methodologies--CCM-_JR0289405": "SoC Functional Validation Engineer \u2013 Content, Capabilities and Methodologies (CCM)",
+   "/job/Malaysia-Penang/Software-Development-Engineer_JR0289999": "Software Development Engineer",
    "/job/Malaysia-Penang/Staff-EMIB-T-Substrate-Yield-Engineer_JR0287734-1": "Staff EMIB-T Substrate Yield Engineer",
    "/job/Malaysia-Penang/Staff-SOC-DFT-Engineer_JR0284938": "Staff SOC DFT Engineer",
    "/job/Malaysia-Penang/Supply-Chain-Analyst_JR0289852": "Supply Chain Analyst",
@@ -21886,6 +21896,8 @@
    "https://careers.qualcomm.com/careers/job/446721991169": "System Performance Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446721996624": "CPU Design Sr Staff Verification Eng / Mgr",
    "https://careers.qualcomm.com/careers/job/446721996709": "WiFi MAC Design - Lead Engineer",
+   "https://careers.qualcomm.com/careers/job/446721996779": "WLAN Networking - Principal Engineer",
+   "https://careers.qualcomm.com/careers/job/446721996787": "Wireless LAN WIFI Networking Senior Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446721997561": "ISP Design Engineer, up to Staff",
    "https://careers.qualcomm.com/careers/job/446721997569": "Design Verification WLAN - Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446721998219": "Senior Embedded Software Engineer - Cork, Ireland",
