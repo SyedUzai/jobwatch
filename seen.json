@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Intel": 1,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1423,6 +1422,7 @@
    "https://jobs.apple.com/en-us/details/200695201-3760/ml-data-operations-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200695202-1418/r2r-accountant?team=CORSV",
    "https://jobs.apple.com/en-us/details/200695214-3956/test-engineer-custom-overlay-development-and-station-bring-up?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200695221-3956/software-engineering-manager-devops-retail-engineering-apps-services?team=CORSV",
    "https://jobs.apple.com/en-us/details/200695235-3956/manager-supply-chain-solutions-is-t-ops-engineering?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200695238-0157/senior-engineering-manager-people-engineering-g-a-solutions-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200695274-0836/software-engineer-data-quality-tools-automation-aiml-data-operations?team=SFTWR",
@@ -13300,6 +13300,7 @@
    "https://jobs.apple.com/en-us/details/200695201-3760/ml-data-operations-engineer?team=HRDWR": "ML Data Operations Engineer",
    "https://jobs.apple.com/en-us/details/200695202-1418/r2r-accountant?team=CORSV": "R2R Accountant",
    "https://jobs.apple.com/en-us/details/200695214-3956/test-engineer-custom-overlay-development-and-station-bring-up?team=SFTWR": "Test Engineer, Custom Overlay Development and Station Bring-Up",
+   "https://jobs.apple.com/en-us/details/200695221-3956/software-engineering-manager-devops-retail-engineering-apps-services?team=CORSV": "Software Engineering Manager, DevOps - Retail Engineering Apps & Services",
    "https://jobs.apple.com/en-us/details/200695235-3956/manager-supply-chain-solutions-is-t-ops-engineering?team=OPMFG": "Manager, Supply Chain Solutions - IS&T Ops Engineering",
    "https://jobs.apple.com/en-us/details/200695238-0157/senior-engineering-manager-people-engineering-g-a-solutions-engineering?team=SFTWR": "Senior Engineering Manager, People Engineering - G&A Solutions Engineering",
    "https://jobs.apple.com/en-us/details/200695309-6172/data-center-environment-health-and-safety-ehs-lead?team=CORSV": "Data Center Environment, Health and Safety (EHS) Lead",
