@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -176,6 +176,7 @@
    "https://canadacareers-amd.icims.com/jobs/107082/login",
    "https://canadacareers-amd.icims.com/jobs/107920/login",
    "https://canadacareers-amd.icims.com/jobs/110580/login",
+   "https://canadacareers-amd.icims.com/jobs/111867/login",
    "https://canadacareers-amd.icims.com/jobs/84595/login",
    "https://canadacareers-amd.icims.com/jobs/86897/login",
    "https://canadacareers-amd.icims.com/jobs/88718/login",
@@ -548,6 +549,7 @@
    "https://careers.amd.com/careers-home/jobs/111282?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/111306?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/111605?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/111867?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/84941?lang=en-us",
@@ -1940,6 +1942,7 @@
    "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=MLAI",
    "https://jobs.apple.com/en-us/details/200698223-3543/multimodal-sensing-algorithms-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698229-0836/senior-machine-learning-engineer-ads-bidding-pacing?team=MLAI",
    "https://jobs.apple.com/en-us/details/200698232-0670/marketing-producer-apple-ads-marketing?team=MKTG",
    "https://jobs.apple.com/en-us/details/200698234-2114/business-strategy-and-new-product-concept-lead-apple-health?team=DESGN",
    "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR",
@@ -2104,7 +2107,8 @@
    "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699268-1936/business-manager-app-store-india?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699288-0157/project-manager-americas-business-process-reengineering?team=OPMFG",
-   "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -4401,6 +4405,7 @@
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289391",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Reliability-Lab-Engineer_JR0289861",
+   "/job/US-Arizona-Phoenix/Advanced-Packaging-TD-Substrate-Finance-Analyst_JR0290038",
    "/job/US-Arizona-Phoenix/Assembly-and-Test-Commodity-Manager_JR0284805",
    "/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938",
    "/job/US-Arizona-Phoenix/Construction-Contracts-Manager_JR0289853-1",
@@ -4670,6 +4675,7 @@
    "/job/US-Texas-Austin/PROM-Super-HIP-ASIC-Design-and-Verification-Engineer_JR0289633",
    "/job/US-Texas-Austin/Pre-si-Power-and-Performance-System-Validation-Engineer_JR0287296",
    "/job/US-Texas-Austin/Pre-si-Power-and-Performance-System-Validation-Engineer_JR0288345-1",
+   "/job/US-Texas-Austin/RTL-Design-Engineer-Intern_JR0286697",
    "/job/US-Texas-Austin/Senior-CPU-Design-Verification-Engineer_JR0288981",
    "/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1",
    "/job/US-Texas-Austin/Senior-CPU-Performance-Architect_JR0282127",
@@ -9050,6 +9056,7 @@
    "ca9e0aeb-6df1-4b73-8ec0-2e9e124712f1",
    "cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
    "cb9280db-df39-4c88-b411-5fdf149a6e52",
+   "cbda9e12-7087-4829-aa4a-41c8550e9564",
    "cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
    "cc15b36b-023e-4748-928a-625dbf2c497b",
    "cc1ea124-47ad-4b81-9e4e-0c69e525b62a",
@@ -10542,9 +10549,16 @@
    "https://careers.qualcomm.com/careers/job/446722622400",
    "https://careers.qualcomm.com/careers/job/446722624941",
    "https://careers.qualcomm.com/careers/job/446722624948",
+   "https://careers.qualcomm.com/careers/job/446722625652",
+   "https://careers.qualcomm.com/careers/job/446722625654",
+   "https://careers.qualcomm.com/careers/job/446722625656",
+   "https://careers.qualcomm.com/careers/job/446722625658",
+   "https://careers.qualcomm.com/careers/job/446722625659",
    "https://careers.qualcomm.com/careers/job/446722625660",
+   "https://careers.qualcomm.com/careers/job/446722625662",
    "https://careers.qualcomm.com/careers/job/446722641697",
-   "https://careers.qualcomm.com/careers/job/446722641715"
+   "https://careers.qualcomm.com/careers/job/446722641715",
+   "https://careers.qualcomm.com/careers/job/446722647097"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -12279,6 +12293,7 @@
    "https://canadacareers-amd.icims.com/jobs/107082/login": "IP Silicon Validation/ Systems Application Engineer",
    "https://canadacareers-amd.icims.com/jobs/107920/login": "Program Manager 1",
    "https://canadacareers-amd.icims.com/jobs/110580/login": "Design Verification Engineer",
+   "https://canadacareers-amd.icims.com/jobs/111867/login": "Senior Software Development Engineer",
    "https://canadacareers-amd.icims.com/jobs/84595/login": "Physical Design Engineer",
    "https://canadacareers-amd.icims.com/jobs/86897/login": "SOC CAD Engineer",
    "https://canadacareers-amd.icims.com/jobs/88718/login": "Design Engineer for DFT",
@@ -12644,6 +12659,7 @@
    "https://careers.amd.com/careers-home/jobs/111282?lang=en-us": "Senior Software Engineer - GPU Performance Optimization and Reliability",
    "https://careers.amd.com/careers-home/jobs/111306?lang=en-us": "Silicon Design Engineer",
    "https://careers.amd.com/careers-home/jobs/111605?lang=en-us": "Sr. Silicon Design Engineer",
+   "https://careers.amd.com/careers-home/jobs/111867?lang=en-us": "Senior Software Development Engineer",
    "https://careers.amd.com/careers-home/jobs/78139?lang=en-us": "Lead HPC & AI Performance Engineer",
    "https://careers.amd.com/careers-home/jobs/84595?lang=en-us": "Physical Design Engineer",
    "https://careers.amd.com/careers-home/jobs/84941?lang=en-us": "Principal Modeling Architect - DC GPU",
@@ -14006,6 +14022,7 @@
    "https://jobs.apple.com/en-us/details/200698212-3956/wireless-system-engineer-ranging-and-sensing?team=HRDWR": "Wireless System Engineer (Ranging and Sensing)",
    "https://jobs.apple.com/en-us/details/200698222-0836/senior-machine-learning-engineer-ads-auction?team=MLAI": "Senior Machine Learning Engineer - Ads Auction",
    "https://jobs.apple.com/en-us/details/200698223-3543/multimodal-sensing-algorithms-engineer?team=HRDWR": "Multimodal Sensing & Algorithms Engineer",
+   "https://jobs.apple.com/en-us/details/200698229-0836/senior-machine-learning-engineer-ads-bidding-pacing?team=MLAI": "Senior Machine Learning Engineer - Ads Bidding & Pacing",
    "https://jobs.apple.com/en-us/details/200698232-0670/marketing-producer-apple-ads-marketing?team=MKTG": "Marketing Producer, Apple Ads Marketing",
    "https://jobs.apple.com/en-us/details/200698234-2114/business-strategy-and-new-product-concept-lead-apple-health?team=DESGN": "Business Strategy and New Product Concept Lead, Apple Health",
    "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR": "Software Engineer, Production Systems",
@@ -14170,7 +14187,8 @@
    "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV": "Technical Integration Specialist",
    "https://jobs.apple.com/en-us/details/200699268-1936/business-manager-app-store-india?team=SFTWR": "Business Manager, App Store India",
    "https://jobs.apple.com/en-us/details/200699288-0157/project-manager-americas-business-process-reengineering?team=OPMFG": "Project Manager- Americas Business Process Reengineering",
-   "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR": "Software Engineer Security Server Applications, Enterprise Technology Services"
+   "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR": "Software Engineer Security Server Applications, Enterprise Technology Services",
+   "https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR": "Devices HW Tools and AI Engineer"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -16322,6 +16340,7 @@
    "/job/US-Arizona-Phoenix/ATD-MIHL-Equipment-Development-Engineer_JR0289363": "ATD MIHL Equipment Development Engineer",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392": "Advanced Packaging Failure Analysis Engineer \u2013 Federal",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Reliability-Lab-Engineer_JR0289861": "Advanced Packaging Reliability Lab Engineer",
+   "/job/US-Arizona-Phoenix/Advanced-Packaging-TD-Substrate-Finance-Analyst_JR0290038": "Advanced Packaging TD/Substrate Finance Analyst",
    "/job/US-Arizona-Phoenix/Assembly-and-Test-Commodity-Manager_JR0284805": "Assembly and Test Commodity Manager",
    "/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938": "Automation and ServiceNow - Intern",
    "/job/US-Arizona-Phoenix/Construction-Contracts-Manager_JR0289853-1": "Construction Contracts Manager",
@@ -16582,6 +16601,7 @@
    "/job/US-Texas-Austin/PROM-Super-HIP-ASIC-Design-and-Verification-Engineer_JR0289633": "PROM Super HIP ASIC Design and Verification Engineer",
    "/job/US-Texas-Austin/Pre-si-Power-and-Performance-System-Validation-Engineer_JR0287296": "Pre-si Power and Performance System Validation Engineer",
    "/job/US-Texas-Austin/Pre-si-Power-and-Performance-System-Validation-Engineer_JR0288345-1": "Pre-si Power and Performance System Validation Engineer",
+   "/job/US-Texas-Austin/RTL-Design-Engineer-Intern_JR0286697": "RTL Design Engineer Intern",
    "/job/US-Texas-Austin/Senior-CPU-Design-Verification-Engineer_JR0288981": "Senior CPU Design Verification Engineer",
    "/job/US-Texas-Austin/Senior-CPU-Front-End-Methodology-Engineer_JR0286460-1": "Senior CPU Front End Methodology Engineer",
    "/job/US-Texas-Austin/Senior-CPU-Performance-Architect_JR0282127": "Senior CPU Performance Architect",
@@ -20879,6 +20899,7 @@
    "ca9e0aeb-6df1-4b73-8ec0-2e9e124712f1": "Applied AI Engineer, Plugins",
    "cac51f7d-d5d8-482b-96c0-beb3aabf5ff5": "Engineering Manager, AI for Law",
    "cb9280db-df39-4c88-b411-5fdf149a6e52": "Product Manufacturing Engineer",
+   "cbda9e12-7087-4829-aa4a-41c8550e9564": "Product Manager | ChatGPT Mobile & Ecosystem",
    "cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b": "Product Manager, Youth",
    "cc15b36b-023e-4748-928a-625dbf2c497b": "Customer Success Manager, Ads Solutions (Seattle)",
    "cc1ea124-47ad-4b81-9e4e-0c69e525b62a": "Full Stack Software Engineer, Consumer Health",
@@ -22337,9 +22358,16 @@
    "https://careers.qualcomm.com/careers/job/446722622400": "FY27 Intern - Software Engineering Intern - Ramat Gan",
    "https://careers.qualcomm.com/careers/job/446722624941": "Senior Staff Engineer - Chipset Systems and Architecture",
    "https://careers.qualcomm.com/careers/job/446722624948": "Analog/Mixed Signal ASIC Design Engineer",
+   "https://careers.qualcomm.com/careers/job/446722625652": "Senior Staff Engineer, Software Engineering \u2014 QDAPS",
+   "https://careers.qualcomm.com/careers/job/446722625654": "Staff Engineer, Software Test \u2014 QDAPS",
+   "https://careers.qualcomm.com/careers/job/446722625656": "Principal Engineer, Software Engineering \u2014 QDAPS",
+   "https://careers.qualcomm.com/careers/job/446722625658": "Principal Engineer, Software Engineering \u2014 QDAPS",
+   "https://careers.qualcomm.com/careers/job/446722625659": "Staff Engineer, Software Engineering \u2014 QDAPS",
    "https://careers.qualcomm.com/careers/job/446722625660": "Senior Director, Software Engineering \u2014 QDAPS",
+   "https://careers.qualcomm.com/careers/job/446722625662": "Senior Engineer, Software Engineering \u2014 QDAPS",
    "https://careers.qualcomm.com/careers/job/446722641697": "Staff Software Engineer",
-   "https://careers.qualcomm.com/careers/job/446722641715": "HW SoC/IP modeling and performance analyst Senior or Staff Engineer - Qualcomm - France"
+   "https://careers.qualcomm.com/careers/job/446722641715": "HW SoC/IP modeling and performance analyst Senior or Staff Engineer - Qualcomm - France",
+   "https://careers.qualcomm.com/careers/job/446722647097": "Implementation Timing / STA Design Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
