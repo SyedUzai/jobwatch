@@ -2131,7 +2131,9 @@
    "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699327-0836/back-end-engineer-mso?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200699337-3401/mems-sensor-architect?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200699329-2381/ca-business-expert?team=APPST",
+   "https://jobs.apple.com/en-us/details/200699337-3401/mems-sensor-architect?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200699345-0836/perception-algorithms-engineer-special-project?team=MLAI"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -6915,6 +6917,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557115427",
    "https://apply.careers.microsoft.com/careers/job/1970393557115431",
    "https://apply.careers.microsoft.com/careers/job/1970393557115436",
+   "https://apply.careers.microsoft.com/careers/job/1970393557115449",
    "https://apply.careers.microsoft.com/careers/job/1970393557130479",
    "https://apply.careers.microsoft.com/careers/job/1970393557130649",
    "https://apply.careers.microsoft.com/careers/job/1970393557130651",
@@ -8121,6 +8124,7 @@
    "893399233379",
    "893399247116",
    "893399247169",
+   "893399247175",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -9084,6 +9088,7 @@
    "c58aecd7-b306-4c06-9648-8090d0a93217",
    "c6b7bcc8-5454-4e6e-844f-c6a55607309a",
    "c717b98e-5394-4ad1-ae3f-e036717ad9b5",
+   "c7ac8c42-5718-492b-9e6e-bb6a05ee917a",
    "c7af5de8-ecd3-4d0e-99fb-72a8d81111e3",
    "c7bcdaec-9714-44b0-8ba8-adc824594b54",
    "c7c5ef17-af83-483c-a825-f461f9f63b17",
@@ -10795,6 +10800,7 @@
    "https://careers.rivian.com/careers-home/jobs/41344?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -10973,7 +10979,8 @@
    "https://us-careers-rivian.icims.com/jobs/41333/login",
    "https://us-careers-rivian.icims.com/jobs/41344/login",
    "https://us-careers-rivian.icims.com/jobs/41530/login",
-   "https://us-careers-rivian.icims.com/jobs/41532/login"
+   "https://us-careers-rivian.icims.com/jobs/41532/login",
+   "https://us-careers-rivian.icims.com/jobs/41695/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -14266,7 +14273,9 @@
    "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR": "Software Engineer Security Server Applications, Enterprise Technology Services",
    "https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR": "Devices HW Tools and AI Engineer",
    "https://jobs.apple.com/en-us/details/200699327-0836/back-end-engineer-mso?team=SFTWR": "Back End Engineer (MSO)",
-   "https://jobs.apple.com/en-us/details/200699337-3401/mems-sensor-architect?team=HRDWR": "MEMS Sensor Architect"
+   "https://jobs.apple.com/en-us/details/200699329-2381/ca-business-expert?team=APPST": "CA-Business Expert",
+   "https://jobs.apple.com/en-us/details/200699337-3401/mems-sensor-architect?team=HRDWR": "MEMS Sensor Architect",
+   "https://jobs.apple.com/en-us/details/200699345-0836/perception-algorithms-engineer-special-project?team=MLAI": "Perception Algorithms Engineer - Special Project"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -18827,6 +18836,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557115427": "Data Center Technician",
    "https://apply.careers.microsoft.com/careers/job/1970393557115431": "Senior Critical Environment Mechanical Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557115436": "Data Center Build Program Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557115449": "Critical Environment (CE) Energy Marshall",
    "https://apply.careers.microsoft.com/careers/job/1970393557130479": "Principal Software Engineer: Foundry Agents - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393557130649": "Digital Solution Engineer - Security - Arabic Speaker",
    "https://apply.careers.microsoft.com/careers/job/1970393557130651": "Solution Engineer-Digital Native",
@@ -20029,6 +20039,7 @@
    "893399233379": "Senior Firmware Verification and Bringup Engineer",
    "893399247116": "Senior Reliability Engineer, DGX Cloud",
    "893399247169": "Senior Software Engineer - Physical AI",
+   "893399247175": "Senior IC System Level Test Engineer",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -20982,6 +20993,7 @@
    "c58aecd7-b306-4c06-9648-8090d0a93217": "Head of Applied AI Architects \u2013 Commercial Sales (Midmarket, SMB)",
    "c6b7bcc8-5454-4e6e-844f-c6a55607309a": "Executive Programs Lead, Americas",
    "c717b98e-5394-4ad1-ae3f-e036717ad9b5": "B2B Partnerships Lead, Business Development",
+   "c7ac8c42-5718-492b-9e6e-bb6a05ee917a": "Security Engineer, Host Assurance",
    "c7af5de8-ecd3-4d0e-99fb-72a8d81111e3": "Executive Business Partner, OpenAI for Government",
    "c7bcdaec-9714-44b0-8ba8-adc824594b54": "Software Engineer, Implicit Signals",
    "c7c5ef17-af83-483c-a825-f461f9f63b17": "Research Program Manager ",
@@ -22650,6 +22662,7 @@
    "https://careers.rivian.com/careers-home/jobs/41344?lang=en-us&previousLocale=en-US": "Sr. Administrative Assistant",
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US": "Staff Manufacturing Engineer (Body & Closures)",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
+   "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US": "Sr. Manager, AMR Engineering",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -22819,7 +22832,8 @@
    "https://us-careers-rivian.icims.com/jobs/41333/login": "Sr. IT System Engineer",
    "https://us-careers-rivian.icims.com/jobs/41344/login": "Sr. Administrative Assistant",
    "https://us-careers-rivian.icims.com/jobs/41530/login": "Staff Manufacturing Engineer (Body & Closures)",
-   "https://us-careers-rivian.icims.com/jobs/41532/login": "Staff Design Release Engineer, Halfshafts & Spline Shafts"
+   "https://us-careers-rivian.icims.com/jobs/41532/login": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
+   "https://us-careers-rivian.icims.com/jobs/41695/login": "Sr. Manager, AMR Engineering"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
