@@ -1,10 +1,7 @@
 {
  "failures": {
-  "Broadcom": 1,
-  "Intel": 1,
-  "Marvell": 1,
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -24352,9 +24349,6 @@
  },
  "version": 2,
  "warned": {
-  "Broadcom": true,
-  "Intel": true,
-  "Marvell": true,
   "SambaNova": true,
   "Samsung": true,
   "Tesla": true,
