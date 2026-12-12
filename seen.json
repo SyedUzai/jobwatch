@@ -1,8 +1,8 @@
 {
  "failures": {
-  "Broadcom": 4,
-  "Intel": 3,
-  "Marvell": 4,
+  "Broadcom": 5,
+  "Intel": 4,
+  "Marvell": 5,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -1112,6 +1112,7 @@
    "10627207",
    "10627429",
    "10627449",
+   "10627458",
    "3168925",
    "3205794"
   ],
@@ -13368,6 +13369,7 @@
    "10627207": "Design Verification Engineer, Amazon Leo",
    "10627429": "Principal CSM-T, EC2 Capacity",
    "10627449": "Sr. Technical Program Manager, Silicon NPI, Amazon Leo",
+   "10627458": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
    "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware",
    "3205794": "Sr. ASIC Design Engineer, Cloud-Scale Machine Learning Acceleration team - Annapurna Labs"
   },
