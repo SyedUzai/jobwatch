@@ -1,8 +1,8 @@
 {
  "failures": {
-  "Broadcom": 5,
-  "Intel": 5,
-  "Marvell": 5,
+  "Broadcom": 4,
+  "Intel": 4,
+  "Marvell": 4,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -4477,6 +4477,7 @@
    "/job/US-Arizona-Phoenix/AI-Developer-Relations---Docs-and-Learning-Experience_JR0288049",
    "/job/US-Arizona-Phoenix/AMHS-Equipment-Technician---Day-Shift-5_JR0288273",
    "/job/US-Arizona-Phoenix/ATD-MIHL-Equipment-Development-Engineer_JR0289363",
+   "/job/US-Arizona-Phoenix/Active-Directory-Architect_JR0289362",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289391",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Reliability-Lab-Engineer_JR0289861",
@@ -16572,6 +16573,7 @@
    "/job/US-Arizona-Phoenix/AI-Developer-Relations---Docs-and-Learning-Experience_JR0288049": "AI Developer Relations - Docs and Learning Experience",
    "/job/US-Arizona-Phoenix/AMHS-Equipment-Technician---Day-Shift-5_JR0288273": "AMHS Equipment Technician - Day Shift 5",
    "/job/US-Arizona-Phoenix/ATD-MIHL-Equipment-Development-Engineer_JR0289363": "ATD MIHL Equipment Development Engineer",
+   "/job/US-Arizona-Phoenix/Active-Directory-Architect_JR0289362": "Active Directory Architect",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Failure-Analysis-Engineer---Federal_JR0289392": "Advanced Packaging Failure Analysis Engineer \u2013 Federal",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-Reliability-Lab-Engineer_JR0289861": "Advanced Packaging Reliability Lab Engineer",
    "/job/US-Arizona-Phoenix/Advanced-Packaging-TD-Substrate-Finance-Analyst_JR0290038": "Advanced Packaging TD/Substrate Finance Analyst",
