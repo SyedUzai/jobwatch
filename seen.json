@@ -1,8 +1,8 @@
 {
  "failures": {
-  "Broadcom": 3,
-  "Intel": 2,
-  "Marvell": 3,
+  "Broadcom": 4,
+  "Intel": 3,
+  "Marvell": 4,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -24349,6 +24349,7 @@
  "version": 2,
  "warned": {
   "Broadcom": true,
+  "Intel": true,
   "Marvell": true,
   "SambaNova": true,
   "Samsung": true,
