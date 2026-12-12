@@ -1,7 +1,7 @@
 {
  "failures": {
   "Broadcom": 6,
-  "Intel": 5,
+  "Intel": 6,
   "Marvell": 6,
   "SambaNova": 6,
   "Samsung": 6,
