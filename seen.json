@@ -1,5 +1,7 @@
 {
  "failures": {
+  "Broadcom": 1,
+  "Intel": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -1108,6 +1110,7 @@
    "10626600",
    "10627207",
    "10627429",
+   "10627449",
    "3168925",
    "3205794"
   ],
@@ -2162,7 +2165,8 @@
    "https://jobs.apple.com/en-us/details/200699395-0157/manufacturing-design-engineer-mde-residual-stress-deformation-mechanics?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699395-0836/manufacturing-design-engineer-mde-residual-stress-deformation-mechanics?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699400-0836/senior-manager-global-customer-lifecycle-marketing?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200699402-0157/project-manager-digital-commerce-apple-store-online?team=SLDEV"
+   "https://jobs.apple.com/en-us/details/200699402-0157/project-manager-digital-commerce-apple-store-online?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699415-3543/senior-os-engineer-media-playback-media-graphics-compute-technologies?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -13346,6 +13350,7 @@
    "10626600": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
    "10627207": "Design Verification Engineer, Amazon Leo",
    "10627429": "Principal CSM-T, EC2 Capacity",
+   "10627449": "Sr. Technical Program Manager, Silicon NPI, Amazon Leo",
    "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware",
    "3205794": "Sr. ASIC Design Engineer, Cloud-Scale Machine Learning Acceleration team - Annapurna Labs"
   },
@@ -14382,7 +14387,8 @@
    "https://jobs.apple.com/en-us/details/200699395-0157/manufacturing-design-engineer-mde-residual-stress-deformation-mechanics?team=OPMFG": "Manufacturing Design Engineer (MDE) \u2013 Residual Stress & Deformation Mechanics",
    "https://jobs.apple.com/en-us/details/200699395-0836/manufacturing-design-engineer-mde-residual-stress-deformation-mechanics?team=OPMFG": "Manufacturing Design Engineer (MDE) \u2013 Residual Stress & Deformation Mechanics",
    "https://jobs.apple.com/en-us/details/200699400-0836/senior-manager-global-customer-lifecycle-marketing?team=SLDEV": "Senior Manager, Global Customer Lifecycle Marketing",
-   "https://jobs.apple.com/en-us/details/200699402-0157/project-manager-digital-commerce-apple-store-online?team=SLDEV": "Project Manager - Digital Commerce (Apple Store Online)"
+   "https://jobs.apple.com/en-us/details/200699402-0157/project-manager-digital-commerce-apple-store-online?team=SLDEV": "Project Manager - Digital Commerce (Apple Store Online)",
+   "https://jobs.apple.com/en-us/details/200699415-3543/senior-os-engineer-media-playback-media-graphics-compute-technologies?team=SFTWR": "Senior OS Engineer, Media Playback - Media, Graphics & Compute Technologies"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
