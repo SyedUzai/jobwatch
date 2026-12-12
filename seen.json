@@ -1,5 +1,7 @@
 {
  "failures": {
+  "Broadcom": 1,
+  "Marvell": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -10691,6 +10693,7 @@
    "https://careers.qualcomm.com/careers/job/446722625652",
    "https://careers.qualcomm.com/careers/job/446722625654",
    "https://careers.qualcomm.com/careers/job/446722625656",
+   "https://careers.qualcomm.com/careers/job/446722625657",
    "https://careers.qualcomm.com/careers/job/446722625658",
    "https://careers.qualcomm.com/careers/job/446722625659",
    "https://careers.qualcomm.com/careers/job/446722625660",
@@ -22656,6 +22659,7 @@
    "https://careers.qualcomm.com/careers/job/446722625652": "Senior Staff Engineer, Software Engineering \u2014 QDAPS",
    "https://careers.qualcomm.com/careers/job/446722625654": "Staff Engineer, Software Test \u2014 QDAPS",
    "https://careers.qualcomm.com/careers/job/446722625656": "Principal Engineer, Software Engineering \u2014 QDAPS",
+   "https://careers.qualcomm.com/careers/job/446722625657": "Staff Engineer, Software Test \u2014 QDAPS",
    "https://careers.qualcomm.com/careers/job/446722625658": "Principal Engineer, Software Engineering \u2014 QDAPS",
    "https://careers.qualcomm.com/careers/job/446722625659": "Staff Engineer, Software Engineering \u2014 QDAPS",
    "https://careers.qualcomm.com/careers/job/446722625660": "Senior Director, Software Engineering \u2014 QDAPS",
