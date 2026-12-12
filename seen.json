@@ -10885,6 +10885,7 @@
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -11065,7 +11066,8 @@
    "https://us-careers-rivian.icims.com/jobs/41344/login",
    "https://us-careers-rivian.icims.com/jobs/41530/login",
    "https://us-careers-rivian.icims.com/jobs/41532/login",
-   "https://us-careers-rivian.icims.com/jobs/41695/login"
+   "https://us-careers-rivian.icims.com/jobs/41695/login",
+   "https://us-careers-rivian.icims.com/jobs/41827/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -22839,6 +22841,7 @@
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US": "Staff Manufacturing Engineer (Body & Closures)",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US": "Sr. Manager, AMR Engineering",
+   "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US": "Staff Technical Program Manager, Service Engineering",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -23010,7 +23013,8 @@
    "https://us-careers-rivian.icims.com/jobs/41344/login": "Sr. Administrative Assistant",
    "https://us-careers-rivian.icims.com/jobs/41530/login": "Staff Manufacturing Engineer (Body & Closures)",
    "https://us-careers-rivian.icims.com/jobs/41532/login": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
-   "https://us-careers-rivian.icims.com/jobs/41695/login": "Sr. Manager, AMR Engineering"
+   "https://us-careers-rivian.icims.com/jobs/41695/login": "Sr. Manager, AMR Engineering",
+   "https://us-careers-rivian.icims.com/jobs/41827/login": "Staff Technical Program Manager, Service Engineering"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
