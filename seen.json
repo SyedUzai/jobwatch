@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -10527,6 +10527,7 @@
    "https://careers.qualcomm.com/careers/job/446722247054",
    "https://careers.qualcomm.com/careers/job/446722247294",
    "https://careers.qualcomm.com/careers/job/446722249810",
+   "https://careers.qualcomm.com/careers/job/446722249932",
    "https://careers.qualcomm.com/careers/job/446722250161",
    "https://careers.qualcomm.com/careers/job/446722250323",
    "https://careers.qualcomm.com/careers/job/446722250582",
@@ -22515,6 +22516,7 @@
    "https://careers.qualcomm.com/careers/job/446722247054": "FY27 Intern - ADAS, AD Solution, Software Engineering \u2013 12 months, Timisoara, Romania",
    "https://careers.qualcomm.com/careers/job/446722247294": "FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge",
    "https://careers.qualcomm.com/careers/job/446722249810": "System Performance Engineer, Staff",
+   "https://careers.qualcomm.com/careers/job/446722249932": "Physical Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722250161": "DSP Applications Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722250323": "ASIC Design Verification Engineer (Santa Clara, CA)",
    "https://careers.qualcomm.com/careers/job/446722250582": "GPU Research Engineer",
