@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
