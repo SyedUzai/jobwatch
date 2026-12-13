@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -21543,6 +21543,7 @@
    "https://careers.qualcomm.com/careers/job/446717739306": "RF Test Engineer",
    "https://careers.qualcomm.com/careers/job/446717744088": "Linux Platform Boot Software Application Engineer, Sr.",
    "https://careers.qualcomm.com/careers/job/446717763516": "CPU Architect and Design - MMU & Security - Hod HaSharon",
+   "https://careers.qualcomm.com/careers/job/446717775906": "GPU Post-Silicon Debug & Validation Engineer (Senior/Lead)",
    "https://careers.qualcomm.com/careers/job/446717807401": "GPU Design Verification Engineer",
    "https://careers.qualcomm.com/careers/job/446717842887": "GPU Design Verification Engineer - Qualcomm, Cambridge, United Kingdom",
    "https://careers.qualcomm.com/careers/job/446717852482": "Senior Full\u2011Stack Developer",
@@ -22000,9 +22001,9 @@
    "https://careers.qualcomm.com/careers/job/446721033893": "Senior Director, Engineering",
    "https://careers.qualcomm.com/careers/job/446721034757": "GenAI Engineer (Up to Staff level)",
    "https://careers.qualcomm.com/careers/job/446721034759": "Staff Android Software Engineer (On-Device AI Prototyping)",
-   "https://careers.qualcomm.com/careers/job/446721035541": "Oryon CPU Post-Silicon Harware Validation & Debug Engineer (Senior/Lead/Staff)",
+   "https://careers.qualcomm.com/careers/job/446721035541": "Oryon CPU Post-Silicon Hardware Validation & Debug Engineer (Senior/Lead/Staff)",
    "https://careers.qualcomm.com/careers/job/446721035544": "CPU Core Validation Engineer (Staff/Senior Staff) - CPU Pipeline and uarch experts",
-   "https://careers.qualcomm.com/careers/job/446721035547": "CPU Tools, Platform & QA - Staff / Senior Staff Engineer",
+   "https://careers.qualcomm.com/careers/job/446721035547": "CPU Power Modeling & Characterization Engineer (Lead/Staff/Senior Staff)",
    "https://careers.qualcomm.com/careers/job/446721035926": "XR System Test Engineer",
    "https://careers.qualcomm.com/careers/job/446721035936": "XR Software Senior Engineer",
    "https://careers.qualcomm.com/careers/job/446721035939": "XR Software Senior Engineer",
