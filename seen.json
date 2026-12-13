@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -12076,7 +12076,8 @@
    "8472088",
    "8472099",
    "8472128",
-   "8472166"
+   "8472166",
+   "8474462"
   ],
   "d-Matrix": [
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675",
@@ -23997,7 +23998,8 @@
    "8472088": "Systems Test Engineer",
    "8472099": "Software Engineer",
    "8472128": "Software Engineer",
-   "8472166": "Software Engineer 4"
+   "8472166": "Software Engineer 4",
+   "8474462": "Staff Technical Lead Manager,Driver Refinement and Validation"
   },
   "d-Matrix": {
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675": "Director, Software Quality Engineering",
