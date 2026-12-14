@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -7160,6 +7159,7 @@
    "893393297070",
    "893393316333",
    "893393316889",
+   "893393336796",
    "893393380552",
    "893393380830",
    "893393381575",
@@ -7436,6 +7436,7 @@
    "893396498365",
    "893396499127",
    "893396513197",
+   "893396516902",
    "893396516907",
    "893396517838",
    "893396517878",
@@ -19197,6 +19198,7 @@
    "893393297070": "Senior Software Engineer, Deep Learning Inference - TensorRT",
    "893393316333": "Senior Formal Verification Engineer - LPU",
    "893393316889": "Senior ASIC Design Verification Engineer - LPU",
+   "893393336796": "Senior HPC AI Cluster Engineer",
    "893393380552": "Senior Performance Architect - Heterogeneous Workload Optimization",
    "893393380830": "Senior Digital Design Verification Engineer - Hardware",
    "893393381575": "ASIC Physical Design and Timing Engineer - New College Grad 2026",
@@ -19472,6 +19474,7 @@
    "893396498365": "RTL Power Optimization Engineer \u2013 New College Grad 2026",
    "893396499127": "Senior Compiler Engineer \u2013 Rust GPU",
    "893396513197": "Senior Networking IC Test Engineering Program Manager",
+   "893396516902": "Senior Software Engineer, DOCA SDK",
    "893396516907": "Senior Chip Design Engineer",
    "893396517838": "Senior System Software Engineer -  Halos",
    "893396517878": "Senior System Software Engineer -  Halos Core and Robotics Platform",
