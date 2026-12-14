@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2236,7 +2236,10 @@
    "https://jobs.apple.com/en-us/details/200699360-0157/senior-manager-readiness-and-executive-relations-sds?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699360-3956/senior-manager-readiness-and-executive-relations-sds?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699363-2484/ca-business-expert?team=APPST",
+   "https://jobs.apple.com/en-us/details/200699381-0836/engineering-manager-swift-ai-frameworks?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699382-2112/community-specialist-channel-retail?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699384-2494/swift-build-tools-engineer-pa-t?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699385-0157/production-design-manager-digital-commerce-management?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699387-0836/hardware-engineering-program-manager-hw-epm?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699388-0836/embedded-firmware-engineer-image-signal-processor-isp?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699388-3543/embedded-firmware-engineer-image-signal-processor-isp?team=HRDWR",
@@ -2260,7 +2263,8 @@
    "https://jobs.apple.com/en-us/details/200699588-0157/cad-software-engineer-silicon-design-infrastructure?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699588-0836/cad-software-engineer-silicon-design-infrastructure?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG",
-   "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG"
+   "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200699637-6832/community-specialist-channel-retail?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -2634,6 +2638,7 @@
    "/job/Malaysia-Penang-B-1--2/Supply-Chain-Analyst_R027554-1",
    "/job/Malaysia-Penang-B-1--2/Supply-Chain-Analyst_R027555-1",
    "/job/Malaysia-Penang-B-1--2/Supply-Chain-Analyst_R027783",
+   "/job/Ottawa-March-Road/R-D-Engineer-Mechanical_R027316",
    "/job/Ottawa-March-Road/Software-Engineer_R028179",
    "/job/Ottawa-March-Road/Staff-AI-Systems-Thermal-Engineer_R027822",
    "/job/POL-Warsaw-Adgar-Plaza/Client-Services-Consultant---MSD-Software-Compliance_R028033",
@@ -3235,6 +3240,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/102415198450524870-senior-software-engineer-network-platform-security",
    "https://www.google.com/about/careers/applications/jobs/results/102477964028846790-technical-program-manager-iii-site-reliability-engineering-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/102499310016307910-software-engineer-iii-aiml-genai-google-workspace",
+   "https://www.google.com/about/careers/applications/jobs/results/102859030707217094-software-engineering-manager-business-ai-agent",
    "https://www.google.com/about/careers/applications/jobs/results/102986058659963590-senior-staff-cpu-microarchitecture-lead",
    "https://www.google.com/about/careers/applications/jobs/results/103040913982268102-senior-technical-program-manager-ii-ai-transformation-core-systems",
    "https://www.google.com/about/careers/applications/jobs/results/103043843149963974-senior-software-engineer-aiml-genai-google-workspace",
@@ -7250,6 +7256,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131142",
    "https://apply.careers.microsoft.com/careers/job/1970393557131146",
    "https://apply.careers.microsoft.com/careers/job/1970393557131247",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131257",
    "https://apply.careers.microsoft.com/careers/job/1970393557131342",
    "https://apply.careers.microsoft.com/careers/job/1970393557131377",
    "https://apply.careers.microsoft.com/careers/job/1970393557131439",
@@ -9443,6 +9450,7 @@
    "c7bcdaec-9714-44b0-8ba8-adc824594b54",
    "c7c5ef17-af83-483c-a825-f461f9f63b17",
    "c7f26e3d-7345-44a6-8e5a-3599679bfe9e",
+   "c7fb8105-f760-40a6-84dc-0a49f9ed93da",
    "c8270289-d73d-4ad6-8cae-2b537f8d9062",
    "c857b732-3556-4b65-8ae9-f64b92091729",
    "c8b47444-79af-4d42-bcda-8fc8b3d4bec9",
@@ -10483,6 +10491,7 @@
    "https://careers.qualcomm.com/careers/job/446721358671",
    "https://careers.qualcomm.com/careers/job/446721361928",
    "https://careers.qualcomm.com/careers/job/446721362464",
+   "https://careers.qualcomm.com/careers/job/446721365051",
    "https://careers.qualcomm.com/careers/job/446721366354",
    "https://careers.qualcomm.com/careers/job/446721369977",
    "https://careers.qualcomm.com/careers/job/446721372798",
@@ -11207,6 +11216,7 @@
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40705?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/40870?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/40936?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41003?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41101?lang=en-us&previousLocale=en-US",
@@ -11225,6 +11235,7 @@
    "https://careers.rivian.com/careers-home/jobs/41605?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/42157?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -11396,6 +11407,7 @@
    "https://us-careers-rivian.icims.com/jobs/40474/login",
    "https://us-careers-rivian.icims.com/jobs/40540/login",
    "https://us-careers-rivian.icims.com/jobs/40771/login",
+   "https://us-careers-rivian.icims.com/jobs/40870/login",
    "https://us-careers-rivian.icims.com/jobs/40936/login",
    "https://us-careers-rivian.icims.com/jobs/41003/login",
    "https://us-careers-rivian.icims.com/jobs/41101/login",
@@ -11413,7 +11425,8 @@
    "https://us-careers-rivian.icims.com/jobs/41532/login",
    "https://us-careers-rivian.icims.com/jobs/41605/login",
    "https://us-careers-rivian.icims.com/jobs/41695/login",
-   "https://us-careers-rivian.icims.com/jobs/41827/login"
+   "https://us-careers-rivian.icims.com/jobs/41827/login",
+   "https://us-careers-rivian.icims.com/jobs/42157/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -14829,7 +14842,10 @@
    "https://jobs.apple.com/en-us/details/200699360-0157/senior-manager-readiness-and-executive-relations-sds?team=SLDEV": "Senior Manager, Readiness and Executive Relations - SDS",
    "https://jobs.apple.com/en-us/details/200699360-3956/senior-manager-readiness-and-executive-relations-sds?team=SLDEV": "Senior Manager, Readiness and Executive Relations - SDS",
    "https://jobs.apple.com/en-us/details/200699363-2484/ca-business-expert?team=APPST": "CA-Business Expert",
+   "https://jobs.apple.com/en-us/details/200699381-0836/engineering-manager-swift-ai-frameworks?team=SFTWR": "Engineering Manager, Swift AI Frameworks",
    "https://jobs.apple.com/en-us/details/200699382-2112/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
+   "https://jobs.apple.com/en-us/details/200699384-2494/swift-build-tools-engineer-pa-t?team=SFTWR": "Swift Build Tools Engineer - PA&T",
+   "https://jobs.apple.com/en-us/details/200699385-0157/production-design-manager-digital-commerce-management?team=SLDEV": "Production Design Manager, Digital Commerce Management",
    "https://jobs.apple.com/en-us/details/200699387-0836/hardware-engineering-program-manager-hw-epm?team=HRDWR": "Hardware Engineering Program Manager (HW EPM)",
    "https://jobs.apple.com/en-us/details/200699388-0836/embedded-firmware-engineer-image-signal-processor-isp?team=HRDWR": "Embedded Firmware Engineer - Image Signal Processor (ISP)",
    "https://jobs.apple.com/en-us/details/200699388-3543/embedded-firmware-engineer-image-signal-processor-isp?team=HRDWR": "Embedded Firmware Engineer - Image Signal Processor (ISP)",
@@ -14853,7 +14869,8 @@
    "https://jobs.apple.com/en-us/details/200699588-0157/cad-software-engineer-silicon-design-infrastructure?team=HRDWR": "CAD Software Engineer, Silicon Design Infrastructure",
    "https://jobs.apple.com/en-us/details/200699588-0836/cad-software-engineer-silicon-design-infrastructure?team=HRDWR": "CAD Software Engineer, Silicon Design Infrastructure",
    "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG": "ACD, Design - Apple TV Sports Marketing",
-   "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG": "Art Director, Design - Apple TV Sports Marketing"
+   "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG": "Art Director, Design - Apple TV Sports Marketing",
+   "https://jobs.apple.com/en-us/details/200699637-6832/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -15216,6 +15233,7 @@
    "/job/Malaysia-Penang-B-1--2/Supply-Chain-Analyst_R027554-1": "Supply Chain Analyst",
    "/job/Malaysia-Penang-B-1--2/Supply-Chain-Analyst_R027555-1": "Supply Chain Analyst",
    "/job/Malaysia-Penang-B-1--2/Supply-Chain-Analyst_R027783": "Supply Chain Analyst",
+   "/job/Ottawa-March-Road/R-D-Engineer-Mechanical_R027316": "R&D Engineer Mechanical",
    "/job/Ottawa-March-Road/Software-Engineer_R028179": "Software Engineer",
    "/job/Ottawa-March-Road/Staff-AI-Systems-Thermal-Engineer_R027822": "Staff AI Systems Thermal Engineer",
    "/job/POL-Warsaw-Adgar-Plaza/Client-Services-Consultant---MSD-Software-Compliance_R028033": "Client Services Consultant \u2013 MSD Software Compliance",
@@ -15802,6 +15820,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/102415198450524870-senior-software-engineer-network-platform-security": "Senior Software Engineer, Network Platform Security",
    "https://www.google.com/about/careers/applications/jobs/results/102477964028846790-technical-program-manager-iii-site-reliability-engineering-google-cloud": "Technical Program Manager III, Site Reliability Engineering, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/102499310016307910-software-engineer-iii-aiml-genai-google-workspace": "Software Engineer III, AI/ML GenAI, Google Workspace",
+   "https://www.google.com/about/careers/applications/jobs/results/102859030707217094-software-engineering-manager-business-ai-agent": "Software Engineering Manager, Business AI Agent",
    "https://www.google.com/about/careers/applications/jobs/results/102986058659963590-senior-staff-cpu-microarchitecture-lead": "Senior Staff CPU Microarchitecture Lead",
    "https://www.google.com/about/careers/applications/jobs/results/103040913982268102-senior-technical-program-manager-ii-ai-transformation-core-systems": "Senior Technical Program Manager II, AI Transformation, Core Systems",
    "https://www.google.com/about/careers/applications/jobs/results/103043843149963974-senior-software-engineer-aiml-genai-google-workspace": "Senior Software Engineer, AI/ML GenAI, Google Workspace",
@@ -19624,6 +19643,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131142": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131146": "Software Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557131247": "Senior and Principal Software Engineer - Purchase Experiences",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131257": "Senior Accelerator SW Tools Development Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131342": "Software Engineer- II",
    "https://apply.careers.microsoft.com/careers/job/1970393557131377": "Channel Operations Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131439": "Software Engineer II",
@@ -21803,6 +21823,7 @@
    "c7bcdaec-9714-44b0-8ba8-adc824594b54": "Software Engineer, Implicit Signals",
    "c7c5ef17-af83-483c-a825-f461f9f63b17": "Research Program Manager ",
    "c7f26e3d-7345-44a6-8e5a-3599679bfe9e": "Support Operations Manager",
+   "c7fb8105-f760-40a6-84dc-0a49f9ed93da": "GTM Strategy & Operations, Technical Success",
    "c8270289-d73d-4ad6-8cae-2b537f8d9062": "AI Support Engineer - Singapore (Korean Speaking)",
    "c857b732-3556-4b65-8ae9-f64b92091729": "Engineering Manager, Preparedness",
    "c8b47444-79af-4d42-bcda-8fc8b3d4bec9": "GTM Strategy & Operations, Commercial",
@@ -22828,6 +22849,7 @@
    "https://careers.qualcomm.com/careers/job/446721358671": "Staff Engineer \u2013 Wi-Fi MAC Firmware & Datapath",
    "https://careers.qualcomm.com/careers/job/446721361928": "GPU Validation and Emulation Engineer - Qualcomm - Cambridge, UK",
    "https://careers.qualcomm.com/careers/job/446721362464": "CPU Server Physical Design Engineer, Santa Clara",
+   "https://careers.qualcomm.com/careers/job/446721365051": "Senior Product Manager, Networking CPU Platforms",
    "https://careers.qualcomm.com/careers/job/446721372798": "#Software Engineer",
    "https://careers.qualcomm.com/careers/job/446721372799": "Physical Design Engineer",
    "https://careers.qualcomm.com/careers/job/446721374961": "SoC Physical Design Engineer",
@@ -23527,6 +23549,7 @@
    "https://careers.rivian.com/careers-home/jobs/40540?lang=en-us&previousLocale=en-US": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
    "https://careers.rivian.com/careers-home/jobs/40705?lang=en-us&previousLocale=en-US": "Staff Dev Ops Engineer, Commercial Platform",
    "https://careers.rivian.com/careers-home/jobs/40771?lang=en-us&previousLocale=en-US": "Group Leader, Maintenance (Off Shift- Various Shops)",
+   "https://careers.rivian.com/careers-home/jobs/40870?lang=en-us&previousLocale=en-US": "Hardware Functional Safety Lead",
    "https://careers.rivian.com/careers-home/jobs/40936?lang=en-us&previousLocale=en-US": "Lead, Remodels & Special Projects, Commercial Facilities",
    "https://careers.rivian.com/careers-home/jobs/41003?lang=en-us&previousLocale=en-US": "Lead Global Supply Manager - Battery Cell & Pack",
    "https://careers.rivian.com/careers-home/jobs/41101?lang=en-us&previousLocale=en-US": "Service Engineer II, Vehicle Electrical Systems",
@@ -23545,6 +23568,7 @@
    "https://careers.rivian.com/careers-home/jobs/41605?lang=en-us&previousLocale=en-US": "Sr. AI Infrastructure/Platform Engineer",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US": "Sr. Manager, AMR Engineering",
    "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US": "Staff Technical Program Manager, Service Engineering",
+   "https://careers.rivian.com/careers-home/jobs/42157?lang=en-us&previousLocale=en-US": "CNC Machinist III",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -23707,6 +23731,7 @@
    "https://us-careers-rivian.icims.com/jobs/40474/login": "Senior Global Supply Manager - Drive Unit Components",
    "https://us-careers-rivian.icims.com/jobs/40540/login": "Staff Mechanical Engineer, Powertrain Mounting Systems & Structures",
    "https://us-careers-rivian.icims.com/jobs/40771/login": "Group Leader, Maintenance (Off Shift- Various Shops)",
+   "https://us-careers-rivian.icims.com/jobs/40870/login": "Hardware Functional Safety Lead",
    "https://us-careers-rivian.icims.com/jobs/40936/login": "Lead, Remodels & Special Projects, Commercial Facilities",
    "https://us-careers-rivian.icims.com/jobs/41003/login": "Lead Global Supply Manager - Battery Cell & Pack",
    "https://us-careers-rivian.icims.com/jobs/41101/login": "Service Engineer II, Vehicle Electrical Systems",
@@ -23724,7 +23749,8 @@
    "https://us-careers-rivian.icims.com/jobs/41532/login": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
    "https://us-careers-rivian.icims.com/jobs/41605/login": "Sr. AI Infrastructure/Platform Engineer",
    "https://us-careers-rivian.icims.com/jobs/41695/login": "Sr. Manager, AMR Engineering",
-   "https://us-careers-rivian.icims.com/jobs/41827/login": "Staff Technical Program Manager, Service Engineering"
+   "https://us-careers-rivian.icims.com/jobs/41827/login": "Staff Technical Program Manager, Service Engineering",
+   "https://us-careers-rivian.icims.com/jobs/42157/login": "CNC Machinist III"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
