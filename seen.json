@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1163,6 +1163,7 @@
    "10627458",
    "10628679",
    "10628697",
+   "10628897",
    "3168925",
    "3205794"
   ],
@@ -2257,6 +2258,7 @@
    "https://jobs.apple.com/en-us/details/200699487-3278/platform-marketing-manager?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699518-0321/technical-program-manager-product-operations?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699532-2114/revenue-operations-lead-apple-ads-emea?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699573-2709/ca-technical-specialist?team=APPST",
    "https://jobs.apple.com/en-us/details/200699578-0836/product-manager-siri-ai?team=MKTG",
    "https://jobs.apple.com/en-us/details/200699584-0157/finance-software-engineer?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699585-2459/senior-cloud-traffic-engineer-apple-pay?team=SFTWR",
@@ -13815,6 +13817,7 @@
    "10627458": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
    "10628679": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
    "10628697": "Software Development Engineer, AWS Neuron, Annapurna Labs",
+   "10628897": "Software Engineer, ML Network Stack - Annapurna Labs",
    "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware",
    "3205794": "Sr. ASIC Design Engineer, Cloud-Scale Machine Learning Acceleration team - Annapurna Labs"
   },
@@ -14891,6 +14894,7 @@
    "https://jobs.apple.com/en-us/details/200699487-3278/platform-marketing-manager?team=CORSV": "Platform Marketing Manager",
    "https://jobs.apple.com/en-us/details/200699518-0321/technical-program-manager-product-operations?team=OPMFG": "Technical Program Manager - Product Operations",
    "https://jobs.apple.com/en-us/details/200699532-2114/revenue-operations-lead-apple-ads-emea?team=SLDEV": "Revenue Operations Lead - Apple Ads, EMEA",
+   "https://jobs.apple.com/en-us/details/200699573-2709/ca-technical-specialist?team=APPST": "CA-Technical Specialist",
    "https://jobs.apple.com/en-us/details/200699578-0836/product-manager-siri-ai?team=MKTG": "Product Manager, Siri AI",
    "https://jobs.apple.com/en-us/details/200699584-0157/finance-software-engineer?team=CORSV": "Finance Software Engineer",
    "https://jobs.apple.com/en-us/details/200699585-2459/senior-cloud-traffic-engineer-apple-pay?team=SFTWR": "Senior Cloud Traffic Engineer, Apple Pay",
@@ -15223,7 +15227,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Sr-Memory-Layout-Design-Engineer_R028242": "Sr. Memory Layout Design Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -15497,7 +15501,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Wafer-Fab-Material-Handler_R025767": "Wafer Fab Material Handler",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027691": "DFT Lead Engineer",
