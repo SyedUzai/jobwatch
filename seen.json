@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -8614,6 +8614,7 @@
    "285e9354-964d-4fb0-b186-43c13fa5f47a",
    "2893060b-3795-4780-b538-48bb7d52254b",
    "28b365a3-e350-4d19-a273-3a692ea01f2f",
+   "28b4adae-e920-4de6-accf-78cb978558fa",
    "28c96920-a412-47c0-88f8-342790d779ff",
    "28cd6fe2-4096-426b-8b08-52a66458e2c6",
    "29074a51-9cb3-47c9-a8a7-f283cd14fa6c",
@@ -14890,7 +14891,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Sr-Memory-Layout-Design-Engineer_R028242": "Sr. Memory Layout Design Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -15161,7 +15162,7 @@
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Optoelectronics-Design-Engineer_R027939": "Optoelectronics Design Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Process-and-Integration-Engineer--Optoelectronics_R027966": "Process and Integration Engineer, Optoelectronics",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Wafer-Fab-Material-Handler_R025767": "Wafer Fab Material Handler",
-   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT  Engineer",
+   "/job/USA-TX-Austin---River-Place-B6/DFT--Engineer_R027690-4": "DFT Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R026803-1": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027685": "DFT Lead Engineer",
    "/job/USA-TX-Austin---River-Place-B6/DFT-Lead-Engineer_R027691": "DFT Lead Engineer",
@@ -20773,6 +20774,7 @@
    "285e9354-964d-4fb0-b186-43c13fa5f47a": "Compensation Strategy Lead, Total Rewards",
    "2893060b-3795-4780-b538-48bb7d52254b": "Technical Product Manager, GRC Systems",
    "28b365a3-e350-4d19-a273-3a692ea01f2f": "Senior Counsel, Employment (APAC)",
+   "28b4adae-e920-4de6-accf-78cb978558fa": "Applied AI Architect, Cyber Healthcare ",
    "28c96920-a412-47c0-88f8-342790d779ff": "Partner Director, McKinsey Alliance ",
    "28cd6fe2-4096-426b-8b08-52a66458e2c6": "Applied AI Architect",
    "2911d81b-c78a-4ba0-bab2-04bc78560c98": "Account Director, Large Enterprise",
