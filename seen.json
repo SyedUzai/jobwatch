@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2258,7 +2259,8 @@
    "https://jobs.apple.com/en-us/details/200699586-0836/cad-software-engineer-silicon-design-infrastructure?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699588-0157/cad-software-engineer-silicon-design-infrastructure?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699588-0836/cad-software-engineer-silicon-design-infrastructure?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG"
+   "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -5630,6 +5632,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556960283",
    "https://apply.careers.microsoft.com/careers/job/1970393556960420",
    "https://apply.careers.microsoft.com/careers/job/1970393556960545",
+   "https://apply.careers.microsoft.com/careers/job/1970393556961364",
    "https://apply.careers.microsoft.com/careers/job/1970393556961523",
    "https://apply.careers.microsoft.com/careers/job/1970393556961611",
    "https://apply.careers.microsoft.com/careers/job/1970393556961689",
@@ -7237,6 +7240,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130918",
    "https://apply.careers.microsoft.com/careers/job/1970393557130919",
    "https://apply.careers.microsoft.com/careers/job/1970393557130930",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130932",
    "https://apply.careers.microsoft.com/careers/job/1970393557130935",
    "https://apply.careers.microsoft.com/careers/job/1970393557130949",
    "https://apply.careers.microsoft.com/careers/job/1970393557130965",
@@ -8968,6 +8972,7 @@
    "56d541d3-02b5-44d8-b40b-4df72cdd0405",
    "570df8ac-dacb-4686-b59c-ef48eed0580c",
    "577e6673-0a4a-491b-9a0d-facbdd3bdf3c",
+   "579595e5-0b16-485e-b7c5-102fc7467def",
    "57bbaedc-30c1-4f1d-b194-e32a6adf874c",
    "57cfe1d3-27b6-4761-909c-fec7829e9227",
    "588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
@@ -11217,6 +11222,7 @@
    "https://careers.rivian.com/careers-home/jobs/41497?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/41605?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
@@ -11405,6 +11411,7 @@
    "https://us-careers-rivian.icims.com/jobs/41497/login",
    "https://us-careers-rivian.icims.com/jobs/41530/login",
    "https://us-careers-rivian.icims.com/jobs/41532/login",
+   "https://us-careers-rivian.icims.com/jobs/41605/login",
    "https://us-careers-rivian.icims.com/jobs/41695/login",
    "https://us-careers-rivian.icims.com/jobs/41827/login"
   ],
@@ -14845,7 +14852,8 @@
    "https://jobs.apple.com/en-us/details/200699586-0836/cad-software-engineer-silicon-design-infrastructure?team=HRDWR": "CAD Software Engineer, Silicon Design Infrastructure",
    "https://jobs.apple.com/en-us/details/200699588-0157/cad-software-engineer-silicon-design-infrastructure?team=HRDWR": "CAD Software Engineer, Silicon Design Infrastructure",
    "https://jobs.apple.com/en-us/details/200699588-0836/cad-software-engineer-silicon-design-infrastructure?team=HRDWR": "CAD Software Engineer, Silicon Design Infrastructure",
-   "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG": "ACD, Design - Apple TV Sports Marketing"
+   "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG": "ACD, Design - Apple TV Sports Marketing",
+   "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG": "Art Director, Design - Apple TV Sports Marketing"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -18036,6 +18044,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556959640": "Principal Product Manager- Responsible AI - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393556960420": "Principal Software Engineer - AI Frameworks",
    "https://apply.careers.microsoft.com/careers/job/1970393556960545": "Senior Manager, Go to Market Management, Datacenter",
+   "https://apply.careers.microsoft.com/careers/job/1970393556961364": "Principal Software Engineering Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393556961523": "Industry Advisory - Public Sector",
    "https://apply.careers.microsoft.com/careers/job/1970393556961611": "Senior HR Business Partner, AI Experiences",
    "https://apply.careers.microsoft.com/careers/job/1970393556961689": "Principal Software Engineer - AI Experiences, Copilot Engineering",
@@ -19605,6 +19614,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130918": "Principal Quantum Engineer - Analog and Mixed-Signal Circuit Design",
    "https://apply.careers.microsoft.com/careers/job/1970393557130919": "Principal Quantum Engineer - Radio Frequency and Analog CMOS Circuit Design",
    "https://apply.careers.microsoft.com/careers/job/1970393557130930": "Optical Interconnect Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130932": "Principal Software Engineering Manager - Azure Hardware & Systems",
    "https://apply.careers.microsoft.com/careers/job/1970393557130935": "Security Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557130949": "Lease Datacenter Quality Surveillance Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557130965": "Senior Technical Program Manager",
@@ -21325,6 +21335,7 @@
    "56d541d3-02b5-44d8-b40b-4df72cdd0405": "Software Engineer, AI for Chip Design",
    "570df8ac-dacb-4686-b59c-ef48eed0580c": "Account Director, Financial Services Industry - Japan",
    "577e6673-0a4a-491b-9a0d-facbdd3bdf3c": "Applied AI Engineer, Codex Core Agent",
+   "579595e5-0b16-485e-b7c5-102fc7467def": "Data Engineer, People Innovation Labs",
    "57bbaedc-30c1-4f1d-b194-e32a6adf874c": "Android Engineer, Growth",
    "57cfe1d3-27b6-4761-909c-fec7829e9227": "Applied AI Architect - Tokyo",
    "588ed38f-cdd8-49aa-9a1e-c4a44cf35285": "Strategic Finance, B2B Partnerships & Marketplace",
@@ -23531,6 +23542,7 @@
    "https://careers.rivian.com/careers-home/jobs/41497?lang=en-us&previousLocale=en-US": "Manager, Cloud Operations & Efficiency",
    "https://careers.rivian.com/careers-home/jobs/41530?lang=en-us&previousLocale=en-US": "Staff Manufacturing Engineer (Body & Closures)",
    "https://careers.rivian.com/careers-home/jobs/41532?lang=en-us&previousLocale=en-US": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
+   "https://careers.rivian.com/careers-home/jobs/41605?lang=en-us&previousLocale=en-US": "Sr. AI Infrastructure/Platform Engineer",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US": "Sr. Manager, AMR Engineering",
    "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US": "Staff Technical Program Manager, Service Engineering",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
@@ -23710,6 +23722,7 @@
    "https://us-careers-rivian.icims.com/jobs/41497/login": "Manager, Cloud Operations & Efficiency",
    "https://us-careers-rivian.icims.com/jobs/41530/login": "Staff Manufacturing Engineer (Body & Closures)",
    "https://us-careers-rivian.icims.com/jobs/41532/login": "Staff Design Release Engineer, Halfshafts & Spline Shafts",
+   "https://us-careers-rivian.icims.com/jobs/41605/login": "Sr. AI Infrastructure/Platform Engineer",
    "https://us-careers-rivian.icims.com/jobs/41695/login": "Sr. Manager, AMR Engineering",
    "https://us-careers-rivian.icims.com/jobs/41827/login": "Staff Technical Program Manager, Service Engineering"
   },
