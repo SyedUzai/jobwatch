@@ -1,5 +1,6 @@
 {
  "failures": {
+  "Marvell": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -3642,6 +3643,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/125739137536795334-privacy-engineer-iii-global-business-strategy-and-operations",
    "https://www.google.com/about/careers/applications/jobs/results/126013410927092422-federal-security-sales-specialist-public-sector",
    "https://www.google.com/about/careers/applications/jobs/results/126039544729346758-software-engineer-manager-ii-full-stack-artifact-registry",
+   "https://www.google.com/about/careers/applications/jobs/results/126196989640483526-associate-partner-solutions-engineer-english",
    "https://www.google.com/about/careers/applications/jobs/results/126200270995497670-data-ai-regional-execution-lead-global-partner-practices",
    "https://www.google.com/about/careers/applications/jobs/results/126457965812032198-soc-quality-and-reliability-test-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/126577145785787078-senior-platform-ai-software-engineer-graphics-gpu-and-display",
@@ -4050,6 +4052,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/80048648376722118-technical-program-manager-iii-ai-transformation-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/80148188538774214-forward-deployed-engineer-generative-ai-google-cloud-spanish-english",
    "https://www.google.com/about/careers/applications/jobs/results/80191498988987078-senior-electrical-manufacturing-engineer-advanced-operations-engineering-google-data-center",
+   "https://www.google.com/about/careers/applications/jobs/results/80221460680843974-strategic-partner-development-manager-ii-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/80231244616344262-media-solutions-search-expert-gtech-ads",
    "https://www.google.com/about/careers/applications/jobs/results/80296459399766726-staff-software-engineer-spanner-ainative-transformation",
    "https://www.google.com/about/careers/applications/jobs/results/80362112269853382-validation-manager",
@@ -7388,7 +7391,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557136317",
    "https://apply.careers.microsoft.com/careers/job/1970393557136332",
    "https://apply.careers.microsoft.com/careers/job/1970393557136491",
-   "https://apply.careers.microsoft.com/careers/job/1970393557136568"
+   "https://apply.careers.microsoft.com/careers/job/1970393557136568",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138498"
   ],
   "Nvidia": [
    "893375056870",
@@ -10131,6 +10135,7 @@
    "https://careers.qualcomm.com/careers/job/446719863448",
    "https://careers.qualcomm.com/careers/job/446719866629",
    "https://careers.qualcomm.com/careers/job/446719869770",
+   "https://careers.qualcomm.com/careers/job/446719874307",
    "https://careers.qualcomm.com/careers/job/446719881658",
    "https://careers.qualcomm.com/careers/job/446719885918",
    "https://careers.qualcomm.com/careers/job/446719899052",
@@ -11184,7 +11189,8 @@
    "https://careers.qualcomm.com/careers/job/446722686467",
    "https://careers.qualcomm.com/careers/job/446722688335",
    "https://careers.qualcomm.com/careers/job/446722688529",
-   "https://careers.qualcomm.com/careers/job/446722688797"
+   "https://careers.qualcomm.com/careers/job/446722688797",
+   "https://careers.qualcomm.com/careers/job/446722692832"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -16347,6 +16353,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/125739137536795334-privacy-engineer-iii-global-business-strategy-and-operations": "Privacy Engineer III, Global Business Strategy and Operations",
    "https://www.google.com/about/careers/applications/jobs/results/126013410927092422-federal-security-sales-specialist-public-sector": "Federal Security Sales Specialist, Public Sector",
    "https://www.google.com/about/careers/applications/jobs/results/126039544729346758-software-engineer-manager-ii-full-stack-artifact-registry": "Software Engineer Manager II, Full Stack, Artifact Registry",
+   "https://www.google.com/about/careers/applications/jobs/results/126196989640483526-associate-partner-solutions-engineer-english": "Associate Partner Solutions Engineer (English)",
    "https://www.google.com/about/careers/applications/jobs/results/126200270995497670-data-ai-regional-execution-lead-global-partner-practices": "Data + AI Regional Execution Lead, Global Partner Practices",
    "https://www.google.com/about/careers/applications/jobs/results/126457965812032198-soc-quality-and-reliability-test-engineer-google-cloud": "SOC Quality and Reliability Test Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/126577145785787078-senior-platform-ai-software-engineer-graphics-gpu-and-display": "Senior Platform AI Software Engineer, Graphics, GPU and Display",
@@ -16720,6 +16727,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/80048648376722118-technical-program-manager-iii-ai-transformation-google-cloud": "Technical Program Manager III, AI Transformation, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/80148188538774214-forward-deployed-engineer-generative-ai-google-cloud-spanish-english": "Forward Deployed Engineer, Generative AI, Google Cloud (Spanish, English)",
    "https://www.google.com/about/careers/applications/jobs/results/80191498988987078-senior-electrical-manufacturing-engineer-advanced-operations-engineering-google-data-center": "Senior Electrical Manufacturing Engineer, Advanced Operations Engineering Google Data Center",
+   "https://www.google.com/about/careers/applications/jobs/results/80221460680843974-strategic-partner-development-manager-ii-google-cloud": "Strategic Partner Development Manager II, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/80231244616344262-media-solutions-search-expert-gtech-ads": "Media Solutions Search Expert, gTech Ads",
    "https://www.google.com/about/careers/applications/jobs/results/80296459399766726-staff-software-engineer-spanner-ainative-transformation": "Staff Software Engineer, Spanner AI-Native Transformation",
    "https://www.google.com/about/careers/applications/jobs/results/80362112269853382-validation-manager": "Validation Manager",
@@ -19929,7 +19937,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557136317": "Director America's Lease, Risk Management",
    "https://apply.careers.microsoft.com/careers/job/1970393557136332": "Director Americas Lease, Planning/Scheduling Program",
    "https://apply.careers.microsoft.com/careers/job/1970393557136491": "Software Engineering IC4",
-   "https://apply.careers.microsoft.com/careers/job/1970393557136568": "Senior and/or Principal Incident Responder"
+   "https://apply.careers.microsoft.com/careers/job/1970393557136568": "Senior and/or Principal Incident Responder",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138498": "Software Engineer"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -22653,6 +22662,7 @@
    "https://careers.qualcomm.com/careers/job/446719863448": "Architecture Engineer, Senior Staff - Hod HaSharon",
    "https://careers.qualcomm.com/careers/job/446719866629": "Silicon & Data Automation Systems Software Engineer, Sr Staff",
    "https://careers.qualcomm.com/careers/job/446719869770": "Mobile Power Optimization Engineer",
+   "https://careers.qualcomm.com/careers/job/446719874307": "#Systems SoC Test Engineer",
    "https://careers.qualcomm.com/careers/job/446719881658": "Video Codec Digital Circuit Design Engineer",
    "https://careers.qualcomm.com/careers/job/446719885918": "Senior Software Application Test Engineer - IoT Camera System / Embedded Linux",
    "https://careers.qualcomm.com/careers/job/446719899052": "Senior Full Stack Software Engineer \u2013 CAD Infrastructure Team",
@@ -23680,7 +23690,8 @@
    "https://careers.qualcomm.com/careers/job/446722686467": "Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446722688335": "Mixed Signal Mask Layout Engineering Intern",
    "https://careers.qualcomm.com/careers/job/446722688529": "FY27 Intern - Qualcomm SoC Engineering Internship",
-   "https://careers.qualcomm.com/careers/job/446722688797": "Engineer, Senior Staff"
+   "https://careers.qualcomm.com/careers/job/446722688797": "Engineer, Senior Staff",
+   "https://careers.qualcomm.com/careers/job/446722692832": "Systems Engineer \u2014 SoC System Modeling"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
