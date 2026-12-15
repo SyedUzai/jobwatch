@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2217,6 +2217,7 @@
    "https://jobs.apple.com/en-us/details/200698961-6482/afs-b-e-business-development-program-management-japan?team=CORSV",
    "https://jobs.apple.com/en-us/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698989-3749/soc-physical-design-engineer-pnr?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698993-0321/manufacturing-quality-engineer-battery?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200698994-3543/wireless-mac-design-verification-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698994-3956/wireless-mac-design-verification-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698994-6205/wireless-mac-design-verification-engineer?team=HRDWR",
@@ -2965,6 +2966,7 @@
    "/job/USA-TX-Remote-Location/Senior-Manager--Corporate-Sales_R027972-1",
    "/job/USA-VA-Remote-Location/Federal-Civilian-Strategic-Account-Director_R027997",
    "/job/USA-VA-Remote-Location/Federal-ValueOps-Solution-Consultant---Principal-Solution-Engineer_R027895",
+   "/job/United-Kingdom-Remote-Location/Senior-Manager--Field-Kubernetes-Engineering--EMEA-_R028253",
    "/job/United-Kingdom-Remote-Location/Support-Account-Manager_R028130"
   ],
   "Cerebras": [
@@ -3394,6 +3396,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/107901430760645318-research-engineer-media-forensics-and-information-quality-deepmind",
    "https://www.google.com/about/careers/applications/jobs/results/107905273682633414-senior-supplier-quality-engineer-raxium",
    "https://www.google.com/about/careers/applications/jobs/results/107915942381396678-cpu-dft-engineer",
+   "https://www.google.com/about/careers/applications/jobs/results/108041303886832326-software-engineering-manager-governance-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/108124626252374726-software-engineer-bigquery-managed-lakehouse-catalog-migrations",
    "https://www.google.com/about/careers/applications/jobs/results/108135587008914118-digital-marketing-strategist-gtech-ads",
    "https://www.google.com/about/careers/applications/jobs/results/108144615030170310-data-customer-engineering-manager-google-cloud-english-spanish",
@@ -3409,6 +3412,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/108662931683451590-senior-research-scientist-prediction-models",
    "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai",
    "https://www.google.com/about/careers/applications/jobs/results/108758864072975046-technical-program-manager-iii-network-infrastructure-planning-google-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/108832952258831046-senior-software-engineer-aiml-genai",
    "https://www.google.com/about/careers/applications/jobs/results/108949809729020614-senior-software-engineer-android-formal-verification",
    "https://www.google.com/about/careers/applications/jobs/results/109221560899773126-staff-silicon-infrastructure-engineer-i",
    "https://www.google.com/about/careers/applications/jobs/results/109223381965906630-software-engineer-phd-google-compute-engine-node",
@@ -5417,6 +5421,7 @@
    "/job/Santa-Clara-CA/Vice-President--Custom-Silicon---Functional-Systems-Engineering_2605492",
    "/job/Santa-Clara-CA/Vice-President--Custom-Silicon-Hardware-Engineering_2605539-1",
    "/job/Santa-Clara-CA/Vice-President--Program-Management---Custom-Silicon_2605495",
+   "/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615",
    "/job/Singapore/AMS-Verification-Intern---Master-s-Degree_2604802",
    "/job/Singapore/Accounting-Operation-Controller_2605549",
    "/job/Singapore/Administrative-Executive_2605570",
@@ -15054,6 +15059,7 @@
    "https://jobs.apple.com/en-us/details/200698961-6482/afs-b-e-business-development-program-management-japan?team=CORSV": "AFS B&E Business Development & Program Management \u2013 Japan",
    "https://jobs.apple.com/en-us/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR": "Java Full Stack Developer - AiDP",
    "https://jobs.apple.com/en-us/details/200698989-3749/soc-physical-design-engineer-pnr?team=HRDWR": "SoC Physical Design Engineer, PnR",
+   "https://jobs.apple.com/en-us/details/200698993-0321/manufacturing-quality-engineer-battery?team=OPMFG": "Manufacturing Quality Engineer - Battery",
    "https://jobs.apple.com/en-us/details/200698994-3543/wireless-mac-design-verification-engineer?team=HRDWR": "Wireless MAC Design Verification Engineer",
    "https://jobs.apple.com/en-us/details/200698994-3956/wireless-mac-design-verification-engineer?team=HRDWR": "Wireless MAC Design Verification Engineer",
    "https://jobs.apple.com/en-us/details/200698994-6205/wireless-mac-design-verification-engineer?team=HRDWR": "Wireless MAC Design Verification Engineer",
@@ -15502,7 +15508,7 @@
    "/job/IND-Pune-Panchshil/DevOps-Engineer_R027911": "DevOps Engineer",
    "/job/IND-Pune-Panchshil/Software-Engineer_R027892": "Software Engineer",
    "/job/ISR-Nazareth-Har-Hakfitsa-St/PD-Engineer_R027912-5": "PD Engineer",
-   "/job/ISR-Tel-Aviv-University/DFT-Engineer_R026695-5": "DFT Engineer",
+   "/job/ISR-Tel-Aviv-University/DFT-Engineer_R026695-5": "IC Design Engineer",
    "/job/ISR-Tel-Aviv-University/R-D-Engineer-IC-Design_R028220-5": "R&D Engineer IC Design",
    "/job/ISR-Tel-Aviv-University/R-D-Software-Development_R027878-5": "R&D Software Development",
    "/job/ISR-Tel-Aviv-University/Verification-Engineer_R027910-4": "Verification Engineer",
@@ -15779,6 +15785,7 @@
    "/job/USA-TX-Remote-Location/Senior-Manager--Corporate-Sales_R027972-1": "Senior Manager- Corporate Sales",
    "/job/USA-VA-Remote-Location/Federal-Civilian-Strategic-Account-Director_R027997": "Federal Civilian Strategic Account Director",
    "/job/USA-VA-Remote-Location/Federal-ValueOps-Solution-Consultant---Principal-Solution-Engineer_R027895": "Federal ValueOps Solution Consultant / Principal Solution Engineer",
+   "/job/United-Kingdom-Remote-Location/Senior-Manager--Field-Kubernetes-Engineering--EMEA-_R028253": "Senior Manager, Field Kubernetes Engineering (EMEA)",
    "/job/United-Kingdom-Remote-Location/Support-Account-Manager_R028130": "Support Account Manager"
   },
   "Cerebras": {
@@ -16200,6 +16207,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/107901430760645318-research-engineer-media-forensics-and-information-quality-deepmind": "Research Engineer, Media Forensics and Information Quality, DeepMind",
    "https://www.google.com/about/careers/applications/jobs/results/107905273682633414-senior-supplier-quality-engineer-raxium": "Senior Supplier Quality Engineer, Raxium",
    "https://www.google.com/about/careers/applications/jobs/results/107915942381396678-cpu-dft-engineer": "CPU DFT Engineer",
+   "https://www.google.com/about/careers/applications/jobs/results/108041303886832326-software-engineering-manager-governance-engineering": "Software Engineering Manager, Governance Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/108124626252374726-software-engineer-bigquery-managed-lakehouse-catalog-migrations": "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations",
    "https://www.google.com/about/careers/applications/jobs/results/108135587008914118-digital-marketing-strategist-gtech-ads": "Digital Marketing Strategist, gTech Ads",
    "https://www.google.com/about/careers/applications/jobs/results/108144615030170310-data-customer-engineering-manager-google-cloud-english-spanish": "Data Customer Engineering Manager, Google Cloud (English, Spanish)",
@@ -16212,6 +16220,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/108662931683451590-senior-research-scientist-prediction-models": "Senior Research Scientist, Prediction Models",
    "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai": "Cloud Engineer, Data and AI",
    "https://www.google.com/about/careers/applications/jobs/results/108758864072975046-technical-program-manager-iii-network-infrastructure-planning-google-cloud": "Technical Program Manager III, Network Infrastructure Planning, Google Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/108832952258831046-senior-software-engineer-aiml-genai": "Senior Software Engineer, AI/ML GenAI",
    "https://www.google.com/about/careers/applications/jobs/results/108949809729020614-senior-software-engineer-android-formal-verification": "Senior Software Engineer, Android Formal Verification",
    "https://www.google.com/about/careers/applications/jobs/results/109221560899773126-staff-silicon-infrastructure-engineer-i": "Staff Silicon Infrastructure Engineer I",
    "https://www.google.com/about/careers/applications/jobs/results/109223381965906630-software-engineer-phd-google-compute-engine-node": "Software Engineer, PhD, Google Compute Engine Node",
@@ -18087,6 +18096,7 @@
    "/job/Santa-Clara-CA/Vice-President--Custom-Silicon---Functional-Systems-Engineering_2605492": "Vice President, Custom Silicon - Functional Systems Engineering",
    "/job/Santa-Clara-CA/Vice-President--Custom-Silicon-Hardware-Engineering_2605539-1": "Vice President, Custom Silicon Hardware Engineering",
    "/job/Santa-Clara-CA/Vice-President--Program-Management---Custom-Silicon_2605495": "Vice President, Program Management - Custom Silicon",
+   "/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615": "Technical Sales Intern - Account Management",
    "/job/Singapore/AMS-Verification-Intern---Master-s-Degree_2604802": "AMS Verification Intern - Master's Degree",
    "/job/Singapore/Accounting-Operation-Controller_2605549": "Accounting Operation Controller",
    "/job/Singapore/Administrative-Executive_2605570": "Administrative Executive",
