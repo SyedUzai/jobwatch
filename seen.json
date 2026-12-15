@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2314,6 +2313,7 @@
    "https://jobs.apple.com/en-us/details/200699671-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699710-3435/iphone-system-hw-electrical-engineer-shenzhen?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200699711-0836/senior-software-engineer-watchos-intelligence-watch-software?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG",
@@ -15165,6 +15165,7 @@
    "https://jobs.apple.com/en-us/details/200699671-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG": "Global Supply Manager (GSM) - Mechanical Enclosures",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV": "Senior Manager, Retail Technology Special Projects",
    "https://jobs.apple.com/en-us/details/200699710-3435/iphone-system-hw-electrical-engineer-shenzhen?team=HRDWR": "iPhone System HW Electrical Engineer-Shenzhen",
+   "https://jobs.apple.com/en-us/details/200699711-0836/senior-software-engineer-watchos-intelligence-watch-software?team=SFTWR": "Senior Software Engineer , watchOS Intelligence - Watch Software",
    "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR": "Case Management Platform Product Manager - Applied Machine Learning",
    "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV": "Talent Sourcer (Contract)",
    "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG": "ML System Software Engineer",
