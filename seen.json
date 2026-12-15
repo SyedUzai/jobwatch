@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2294,6 +2294,7 @@
    "https://jobs.apple.com/en-us/details/200699623-0836/administrative-assistant-hardware-technology?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699637-6832/community-specialist-channel-retail?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699657-3749/fea-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200699671-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV"
   ],
   "Arm": [
@@ -15009,6 +15010,7 @@
    "https://jobs.apple.com/en-us/details/200699623-0836/administrative-assistant-hardware-technology?team=CORSV": "Administrative Assistant, Hardware Technology",
    "https://jobs.apple.com/en-us/details/200699637-6832/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
    "https://jobs.apple.com/en-us/details/200699657-3749/fea-engineer?team=HRDWR": "FEA Engineer",
+   "https://jobs.apple.com/en-us/details/200699671-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG": "Global Supply Manager (GSM) - Mechanical Enclosures",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV": "Senior Manager, Retail Technology Special Projects"
   },
   "Arm": {
@@ -21238,7 +21240,7 @@
    "110d820b-fcbe-4f02-9203-5b6145132e60": "Sales Manager, Enterprise - Japan",
    "112e34f2-45da-4a08-adf4-cc29398938df": "Applied AI Engineer, Digital Natives",
    "11aaa7ee-21b6-431f-99b1-42c4b830949e": "Applied AI Architect, Digital Natives",
-   "11c51b12-3ba0-4a7a-a0d2-ed0661324dc3": "Capacity Systems Software Engineer",
+   "11c51b12-3ba0-4a7a-a0d2-ed0661324dc3": "Software Engineer, Capacity Analysis & Tooling",
    "12342ebb-dcd4-45e2-b875-fc5447fdb7d8": "Software Engineer, Cloud Infrastructure",
    "125db0ea-d5e1-4c49-bc1a-e6ffc8ea71ff": "Strategic Delivery Lead, Cyber",
    "12d722f9-79da-4d92-a34b-52619146f5da": "Legal Contract Manager, Public Sector",
