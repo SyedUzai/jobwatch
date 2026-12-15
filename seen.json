@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2291,6 +2291,7 @@
    "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG",
    "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG",
    "https://jobs.apple.com/en-us/details/200699620-0836/system-software-performance-engineer-home-platforms-software?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699623-0836/administrative-assistant-hardware-technology?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699637-6832/community-specialist-channel-retail?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699657-3749/fea-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV"
@@ -2860,6 +2861,9 @@
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R027254",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R027257",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R027956",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R028247",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R028248",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R028249",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-2_R028005",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Principal-Fab-Test-Engineer_R026736",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Semiconductor-Equipment-Maintenance-Technician--Diffusion--CVD--Night-Shift-_R028176",
@@ -2886,6 +2890,7 @@
    "/job/USA-PA-Pittsburgh-Holiday-Drive/Product-Owner--SYSVIEW-Performance-Management_R027973",
    "/job/USA-PA-Pittsburgh-Holiday-Drive/Senior-Software-Engineer---Mainframe-Modernization_R027352-1",
    "/job/USA-PA-Pittsburgh-Holiday-Drive/Senior-Software-Engineer_R027977",
+   "/job/USA-Pennsylvania---Remote-location/Solution-Architect_R028243",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/A-Shift-Material-Handler_R026399",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Automation-and-Test-Development-Engineer_R027874",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Dielectric-Etch-Engineer_R027981",
@@ -9659,6 +9664,7 @@
    "e8e7fd72-bc4e-4717-8a67-81e4798372c7",
    "e90a44a7-fc2e-49bf-aec4-d43b9e3d8e92",
    "e90ef6c6-f010-431b-85f4-398cc49459e2",
+   "e9551d67-d247-483f-8e5b-1d6002ce9f3a",
    "e9627fa6-ac76-4899-9a93-9251419e61a0",
    "e96c039a-0ecb-4aad-8e45-caa11524644c",
    "e99105f1-0a15-4f25-9538-60312568f835",
@@ -10940,6 +10946,7 @@
    "https://careers.qualcomm.com/careers/job/446722315862",
    "https://careers.qualcomm.com/careers/job/446722315879",
    "https://careers.qualcomm.com/careers/job/446722316780",
+   "https://careers.qualcomm.com/careers/job/446722317341",
    "https://careers.qualcomm.com/careers/job/446722318011",
    "https://careers.qualcomm.com/careers/job/446722320189",
    "https://careers.qualcomm.com/careers/job/446722320261",
@@ -11133,6 +11140,7 @@
    "https://careers.qualcomm.com/careers/job/446722682923",
    "https://careers.qualcomm.com/careers/job/446722683112",
    "https://careers.qualcomm.com/careers/job/446722688335",
+   "https://careers.qualcomm.com/careers/job/446722688529",
    "https://careers.qualcomm.com/careers/job/446722688797"
   ],
   "Rivian": [
@@ -14998,6 +15006,7 @@
    "https://jobs.apple.com/en-us/details/200699593-0670/acd-design-apple-tv-sports-marketing?team=MKTG": "ACD, Design - Apple TV Sports Marketing",
    "https://jobs.apple.com/en-us/details/200699593-0670/art-director-design-apple-tv-sports-marketing?team=MKTG": "Art Director, Design - Apple TV Sports Marketing",
    "https://jobs.apple.com/en-us/details/200699620-0836/system-software-performance-engineer-home-platforms-software?team=SFTWR": "System Software Performance Engineer, Home Platforms Software",
+   "https://jobs.apple.com/en-us/details/200699623-0836/administrative-assistant-hardware-technology?team=CORSV": "Administrative Assistant, Hardware Technology",
    "https://jobs.apple.com/en-us/details/200699637-6832/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
    "https://jobs.apple.com/en-us/details/200699657-3749/fea-engineer?team=HRDWR": "FEA Engineer",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV": "Senior Manager, Retail Technology Special Projects"
@@ -15547,6 +15556,9 @@
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R027254": "Manufacturing Operator 1",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R027257": "Manufacturing Operator 1",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R027956": "Manufacturing Operator 1",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R028247": "Manufacturing Operator 1",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R028248": "Manufacturing Operator 1",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-1_R028249": "Manufacturing Operator 1",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Manufacturing-Operator-2_R028005": "Manufacturing Operator 2",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Principal-Fab-Test-Engineer_R026736": "Staff Fab Test Engineer",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/Semiconductor-Equipment-Maintenance-Technician--Diffusion--CVD--Night-Shift-_R028176": "Semiconductor Equipment Maintenance Technician (Diffusion, CVD)(Night Shift)",
@@ -15572,6 +15584,7 @@
    "/job/USA-PA-Pittsburgh-Holiday-Drive/Product-Owner--SYSVIEW-Performance-Management_R027973": "Product Owner, SYSVIEW Performance Management",
    "/job/USA-PA-Pittsburgh-Holiday-Drive/Senior-Software-Engineer---Mainframe-Modernization_R027352-1": "Senior Software Engineer \u2013 Mainframe Modernization",
    "/job/USA-PA-Pittsburgh-Holiday-Drive/Senior-Software-Engineer_R027977": "Senior Software Engineer",
+   "/job/USA-Pennsylvania---Remote-location/Solution-Architect_R028243": "Solution Architect",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/A-Shift-Material-Handler_R026399": "A-Shift Material Handler",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Dielectric-Etch-Engineer_R027981": "Dielectric Etch Engineer",
    "/job/USA-Pennsylvania-Breinigsville-9999-Hamilton-Blvd/Fab-Process-Engineer_R027868": "Fab Process Engineer",
@@ -22132,6 +22145,7 @@
    "e8e7fd72-bc4e-4717-8a67-81e4798372c7": "SoC Engineer",
    "e90a44a7-fc2e-49bf-aec4-d43b9e3d8e92": "Data Scientist, Core Experimentation ",
    "e90ef6c6-f010-431b-85f4-398cc49459e2": "Global Safety Investigations Specialist",
+   "e9551d67-d247-483f-8e5b-1d6002ce9f3a": "Data Engineer, Capacity Analysis & Tooling",
    "e9627fa6-ac76-4899-9a93-9251419e61a0": "Software Engineer, Kernel Performance & AI Tooling",
    "e96c039a-0ecb-4aad-8e45-caa11524644c": "Total Rewards Business Partner, APAC",
    "e99105f1-0a15-4f25-9538-60312568f835": "Software Engineer, Privacy Engineering (Lawful Access)",
@@ -23383,6 +23397,7 @@
    "https://careers.qualcomm.com/careers/job/446722315862": "Engineer, Reliability",
    "https://careers.qualcomm.com/careers/job/446722315879": "Senior Engineer, Automotive Reliability",
    "https://careers.qualcomm.com/careers/job/446722316780": "Senior RF Mixed-Signal ATE Test Engineer",
+   "https://careers.qualcomm.com/careers/job/446722317341": "Multimedia Architect",
    "https://careers.qualcomm.com/careers/job/446722318011": "Package Design Engineer \u2013 Principal Engineer",
    "https://careers.qualcomm.com/careers/job/446722320189": "Machine Learning Framework, Compiler & Performance Engineer",
    "https://careers.qualcomm.com/careers/job/446722320261": "Senior Staff OR Staff Hardware Design & PCB Layout Engineer",
@@ -23576,6 +23591,7 @@
    "https://careers.qualcomm.com/careers/job/446722682923": "SW Customer Engineer - Staff",
    "https://careers.qualcomm.com/careers/job/446722683112": "Sr. Staff Engineer, SoC Architect - AI Accelerators (Multiple Locations)",
    "https://careers.qualcomm.com/careers/job/446722688335": "Mixed Signal Mask Layout Engineering Intern",
+   "https://careers.qualcomm.com/careers/job/446722688529": "FY27 Intern - Qualcomm SoC Engineering Internship",
    "https://careers.qualcomm.com/careers/job/446722688797": "Engineer, Senior Staff"
   },
   "Rivian": {
