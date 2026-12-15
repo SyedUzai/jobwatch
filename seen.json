@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1731,6 +1731,7 @@
    "https://jobs.apple.com/en-us/details/200696554-6401/apple-channel-store-advisor-wilrijk?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200696582-3715/software-engineer-data-services-is-t-ai-data-platforms?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200696589-0321/security-operations-secops-engineer?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200696603-3278/senior-software-engineering-manager-multilingual-ai?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200696608-0321/test-manager?team=CORSV",
    "https://jobs.apple.com/en-us/details/200696630-3957/account-manager-apple-news-ad-sales-uk-au?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200696645-1466/sales-business-development-manager-affordability-indonesia?team=SLDEV",
@@ -3651,6 +3652,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/124829042556707526-software-engineer-iii-mobile-android",
    "https://www.google.com/about/careers/applications/jobs/results/124863253044961990-staff-site-reliability-engineer-aqi-data-sre",
    "https://www.google.com/about/careers/applications/jobs/results/124876802593039046-web-solutions-engineering-manager",
+   "https://www.google.com/about/careers/applications/jobs/results/124929802489471686-cyber-security-and-applied-ai-engineering-analyst-chrome-platform-security",
    "https://www.google.com/about/careers/applications/jobs/results/124960405205197510-rtl-design-engineer-silicon-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/124990370118279878-staff-software-engineer-workspace-search",
    "https://www.google.com/about/careers/applications/jobs/results/125007163440407238-staff-software-engineer-search-ads-ads-quality-infrastructure-devai",
@@ -3869,6 +3871,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/139817104030212806-product-engineer-lead-silicon-product-and-test-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/139846782254228166-forward-deployed-engineer-iii-generative-ai-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/139947272677794502-tech-lead-manager-merchant-shopping-aiml-insights-and-growth",
+   "https://www.google.com/about/careers/applications/jobs/results/140006305929536198-staff-software-engineer-google-distributed-cloud-compute",
    "https://www.google.com/about/careers/applications/jobs/results/140015416628912838-data-cloud-sales-specialist-google-cloud-japanese",
    "https://www.google.com/about/careers/applications/jobs/results/140056500138582726-staff-cpu-architecture-and-performance-architect",
    "https://www.google.com/about/careers/applications/jobs/results/140167109505098438-data-analytics-sales-specialist-google-cloud",
@@ -3896,6 +3899,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai",
    "https://www.google.com/about/careers/applications/jobs/results/141503007542911686-product-marketing-manager-youtube-ads-global",
    "https://www.google.com/about/careers/applications/jobs/results/141520797297451718-global-product-solutions-lead-youtube-performance-demand-gen",
+   "https://www.google.com/about/careers/applications/jobs/results/141554418301444806-software-engineer-iii-site-reliability-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/141610588957483718-product-engineer-apac-manufacturing-operations",
    "https://www.google.com/about/careers/applications/jobs/results/141676721790165702-senior-director-global-carrier-and-partner-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/141689835399062214-software-engineering-manager-cloud-diagnostics",
@@ -7402,6 +7406,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130932",
    "https://apply.careers.microsoft.com/careers/job/1970393557130935",
    "https://apply.careers.microsoft.com/careers/job/1970393557130949",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130950",
    "https://apply.careers.microsoft.com/careers/job/1970393557130965",
    "https://apply.careers.microsoft.com/careers/job/1970393557131017",
    "https://apply.careers.microsoft.com/careers/job/1970393557131057",
@@ -11255,7 +11260,8 @@
    "https://careers.qualcomm.com/careers/job/446722688335",
    "https://careers.qualcomm.com/careers/job/446722688529",
    "https://careers.qualcomm.com/careers/job/446722688797",
-   "https://careers.qualcomm.com/careers/job/446722692832"
+   "https://careers.qualcomm.com/careers/job/446722692832",
+   "https://careers.qualcomm.com/careers/job/446722693923"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -14562,6 +14568,7 @@
    "https://jobs.apple.com/en-us/details/200696554-6401/apple-channel-store-advisor-wilrijk?team=SLDEV": "Apple Channel Store Advisor, Wilrijk",
    "https://jobs.apple.com/en-us/details/200696582-3715/software-engineer-data-services-is-t-ai-data-platforms?team=SFTWR": "Software Engineer, Data Services, IS&T Ai & Data Platforms",
    "https://jobs.apple.com/en-us/details/200696589-0321/security-operations-secops-engineer?team=SFTWR": "Security Operations (SecOps) Engineer",
+   "https://jobs.apple.com/en-us/details/200696603-3278/senior-software-engineering-manager-multilingual-ai?team=SFTWR": "Senior Software Engineering Manager, Multilingual AI",
    "https://jobs.apple.com/en-us/details/200696608-0321/test-manager?team=CORSV": "Test Manager",
    "https://jobs.apple.com/en-us/details/200696630-3957/account-manager-apple-news-ad-sales-uk-au?team=SLDEV": "Account Manager, Apple News Ad Sales, UK & AU",
    "https://jobs.apple.com/en-us/details/200696645-1466/sales-business-development-manager-affordability-indonesia?team=SLDEV": "Sales - Business Development Manager, Affordability (Indonesia)",
@@ -16428,6 +16435,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/124829042556707526-software-engineer-iii-mobile-android": "Software Engineer III, Mobile, Android",
    "https://www.google.com/about/careers/applications/jobs/results/124863253044961990-staff-site-reliability-engineer-aqi-data-sre": "Staff Site Reliability Engineer, AQI Data SRE",
    "https://www.google.com/about/careers/applications/jobs/results/124876802593039046-web-solutions-engineering-manager": "Web Solutions Engineering Manager",
+   "https://www.google.com/about/careers/applications/jobs/results/124929802489471686-cyber-security-and-applied-ai-engineering-analyst-chrome-platform-security": "Cyber Security and Applied AI Engineering Analyst, Chrome Platform Security",
    "https://www.google.com/about/careers/applications/jobs/results/124960405205197510-rtl-design-engineer-silicon-engineering": "RTL Design Engineer, Silicon Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/124990370118279878-staff-software-engineer-workspace-search": "Staff Software Engineer, Workspace Search",
    "https://www.google.com/about/careers/applications/jobs/results/125007163440407238-staff-software-engineer-search-ads-ads-quality-infrastructure-devai": "Staff Software Engineer, Search Ads, Ads Quality Infrastructure DevAI",
@@ -16629,6 +16637,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/139809206659097286-lcs-industry-manager-financial-services-and-government": "LCS Industry Manager, Financial Services and Government",
    "https://www.google.com/about/careers/applications/jobs/results/139817104030212806-product-engineer-lead-silicon-product-and-test-engineering": "Product Engineer Lead, Silicon Product and Test Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/139846782254228166-forward-deployed-engineer-iii-generative-ai-google-cloud": "Forward Deployed Engineer III, Generative AI, Google Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/140006305929536198-staff-software-engineer-google-distributed-cloud-compute": "Staff Software Engineer, Google Distributed Cloud, Compute",
    "https://www.google.com/about/careers/applications/jobs/results/140015416628912838-data-cloud-sales-specialist-google-cloud-japanese": "Data Cloud Sales Specialist, Google Cloud (Japanese)",
    "https://www.google.com/about/careers/applications/jobs/results/140056500138582726-staff-cpu-architecture-and-performance-architect": "Staff CPU Architecture and Performance Architect",
    "https://www.google.com/about/careers/applications/jobs/results/140167109505098438-data-analytics-sales-specialist-google-cloud": "Data Analytics Sales Specialist, Google Cloud",
@@ -16653,6 +16662,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/141493043218784966-research-scientist-materials-and-tls-quantum-ai": "Research Scientist, Materials and TLS, Quantum AI",
    "https://www.google.com/about/careers/applications/jobs/results/141503007542911686-product-marketing-manager-youtube-ads-global": "Product Marketing Manager, YouTube Ads, Global",
    "https://www.google.com/about/careers/applications/jobs/results/141520797297451718-global-product-solutions-lead-youtube-performance-demand-gen": "Global Product Solutions Lead, YouTube+ Performance, Demand Gen",
+   "https://www.google.com/about/careers/applications/jobs/results/141554418301444806-software-engineer-iii-site-reliability-engineering": "Software Engineer III, Site Reliability Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/141610588957483718-product-engineer-apac-manufacturing-operations": "Product Engineer, APAC Manufacturing Operations",
    "https://www.google.com/about/careers/applications/jobs/results/141676721790165702-senior-director-global-carrier-and-partner-engineering": "Senior Director, Global Carrier and Partner Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/141689835399062214-software-engineering-manager-cloud-diagnostics": "Software Engineering Manager, Cloud Diagnostics",
@@ -20014,6 +20024,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557130932": "Principal Software Engineering Manager - Azure Hardware & Systems",
    "https://apply.careers.microsoft.com/careers/job/1970393557130935": "Security Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557130949": "Lease Datacenter Quality Surveillance Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557130950": "Software Engineer 2",
    "https://apply.careers.microsoft.com/careers/job/1970393557130965": "Senior Technical Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131017": "Solution Area Specialists - AI BS",
    "https://apply.careers.microsoft.com/careers/job/1970393557131057": "Digital AI Business Process Solution Engineer",
@@ -23822,7 +23833,8 @@
    "https://careers.qualcomm.com/careers/job/446722688335": "Mixed Signal Mask Layout Engineering Intern",
    "https://careers.qualcomm.com/careers/job/446722688529": "FY27 Intern - Qualcomm SoC Engineering Internship",
    "https://careers.qualcomm.com/careers/job/446722688797": "Engineer, Senior Staff",
-   "https://careers.qualcomm.com/careers/job/446722692832": "Systems Engineer \u2014 SoC System Modeling"
+   "https://careers.qualcomm.com/careers/job/446722692832": "Systems Engineer \u2014 SoC System Modeling",
+   "https://careers.qualcomm.com/careers/job/446722693923": "Staff Engineer - Linux Audio Developer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
