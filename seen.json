@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3269,6 +3269,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/101001878258492102-software-engineer-xr-platform-automation-infra",
    "https://www.google.com/about/careers/applications/jobs/results/101006611312452294-product-manager-i-youtube-premium-member-experience",
    "https://www.google.com/about/careers/applications/jobs/results/101074236646269638-senior-soc-formal-verification-engineer-google-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/101125375748121286-business-planning-and-pricing-principal-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/101128923391107782-senior-software-engineer-mobile-android",
    "https://www.google.com/about/careers/applications/jobs/results/101318194009907910-senior-cpu-rtl-engineer-silicon",
    "https://www.google.com/about/careers/applications/jobs/results/101358120025891526-senior-ux-engineer-design-systems",
@@ -4237,6 +4238,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/91106261797348038-senior-soc-hardware-engineer-quality-and-reliability-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/91129961426887366-manager-network-implementation-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/91153115595580102-commerce-specialist-large-customer-sales-southeast-asia",
+   "https://www.google.com/about/careers/applications/jobs/results/91172596493492934-staff-software-engineer-datapath",
    "https://www.google.com/about/careers/applications/jobs/results/91206930462057158-senior-software-engineer-cloud-gpu",
    "https://www.google.com/about/careers/applications/jobs/results/91291618627199686-tech-lead-manager-watch-software",
    "https://www.google.com/about/careers/applications/jobs/results/91312835765641926-forward-deployed-engineer-generative-ai-google-cloud",
@@ -4490,6 +4492,7 @@
    "/job/India-Bangalore/Pre-Silicon-Verification---Emulation-Engineer_JR0289719",
    "/job/India-Bangalore/Pre-Silicon-Verification---Emulation-Engineer_JR0289720",
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483",
+   "/job/India-Bangalore/SOC-Design-Engineer---RTL-Logic_JR0288402",
    "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952",
    "/job/India-Bangalore/Senior-Physical-Design-Engineer_JR0289738",
    "/job/India-Bangalore/Senior-Platform-Hardware-Design-Engineer_JR0288291",
@@ -7413,6 +7416,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557136332",
    "https://apply.careers.microsoft.com/careers/job/1970393557136491",
    "https://apply.careers.microsoft.com/careers/job/1970393557136568",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138108",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498"
   ],
   "Nvidia": [
@@ -16034,6 +16038,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/101001878258492102-software-engineer-xr-platform-automation-infra": "Software Engineer, XR Platform Automation Infra",
    "https://www.google.com/about/careers/applications/jobs/results/101006611312452294-product-manager-i-youtube-premium-member-experience": "Product Manager I, YouTube Premium Member Experience",
    "https://www.google.com/about/careers/applications/jobs/results/101074236646269638-senior-soc-formal-verification-engineer-google-cloud": "Senior SoC Formal Verification Engineer, Google Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/101125375748121286-business-planning-and-pricing-principal-google-cloud": "Business Planning and Pricing Principal, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/101128923391107782-senior-software-engineer-mobile-android": "Senior Software Engineer, Mobile, Android",
    "https://www.google.com/about/careers/applications/jobs/results/101318194009907910-senior-cpu-rtl-engineer-silicon": "Senior CPU RTL Engineer, Silicon",
    "https://www.google.com/about/careers/applications/jobs/results/101358120025891526-senior-ux-engineer-design-systems": "Senior UX Engineer, Design Systems",
@@ -16921,6 +16926,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/91106261797348038-senior-soc-hardware-engineer-quality-and-reliability-google-cloud": "Senior SOC Hardware Engineer, Quality and Reliability, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/91129961426887366-manager-network-implementation-engineering": "Manager, Network Implementation Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/91153115595580102-commerce-specialist-large-customer-sales-southeast-asia": "Commerce Specialist, Large Customer Sales, Southeast Asia",
+   "https://www.google.com/about/careers/applications/jobs/results/91172596493492934-staff-software-engineer-datapath": "Staff Software Engineer, Datapath",
    "https://www.google.com/about/careers/applications/jobs/results/91206930462057158-senior-software-engineer-cloud-gpu": "Senior Software Engineer, Cloud GPU",
    "https://www.google.com/about/careers/applications/jobs/results/91291618627199686-tech-lead-manager-watch-software": "Tech Lead Manager, Watch Software",
    "https://www.google.com/about/careers/applications/jobs/results/91312835765641926-forward-deployed-engineer-generative-ai-google-cloud": "Forward Deployed Engineer, Generative AI, Google Cloud",
@@ -17155,6 +17161,7 @@
    "/job/India-Bangalore/Pre-Silicon-Verification---Emulation-Engineer_JR0289719": "Pre-Silicon Verification / Emulation Engineer",
    "/job/India-Bangalore/Pre-Silicon-Verification---Emulation-Engineer_JR0289720": "Pre-Silicon Verification / Emulation Engineer",
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483": "Product Quality and Reliability Engineer",
+   "/job/India-Bangalore/SOC-Design-Engineer---RTL-Logic_JR0288402": "SOC Design Engineer \u2013 RTL/Logic",
    "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952": "SOC Functional Validation Engineer",
    "/job/India-Bangalore/Senior-Physical-Design-Engineer_JR0289738": "Senior Physical Design Engineer",
    "/job/India-Bangalore/Senior-Platform-Hardware-Design-Engineer_JR0288291": "Senior Platform Hardware Design Engineer",
@@ -19984,6 +19991,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557136332": "Director Americas Lease, Planning/Scheduling Program",
    "https://apply.careers.microsoft.com/careers/job/1970393557136491": "Software Engineering IC4",
    "https://apply.careers.microsoft.com/careers/job/1970393557136568": "Senior and/or Principal Incident Responder",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138108": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498": "Software Engineer"
   },
   "Nvidia": {
