@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2262,6 +2262,7 @@
    "https://jobs.apple.com/en-us/details/200699268-1936/business-manager-app-store-india?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699288-0157/project-manager-americas-business-process-reengineering?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699303-3956/audio-new-product-introduction-operations-program-manager-npi-opm?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699320-3401/computational-display-engineer?team=MLAI",
    "https://jobs.apple.com/en-us/details/200699327-0836/back-end-engineer-mso?team=SFTWR",
@@ -3425,6 +3426,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/108135587008914118-digital-marketing-strategist-gtech-ads",
    "https://www.google.com/about/careers/applications/jobs/results/108144615030170310-data-customer-engineering-manager-google-cloud-english-spanish",
    "https://www.google.com/about/careers/applications/jobs/results/108216604050760390-data-cloud-sales-specialist-manager-iii-hcls-google-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/108299702004261574-software-engineer-iii-aiml-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/108321908058923718-soc-limits-management-lead",
    "https://www.google.com/about/careers/applications/jobs/results/108351460655145670-ml-senior-software-engineering-manager-payments",
    "https://www.google.com/about/careers/applications/jobs/results/108447023677481670-hardware-systems-integration-engineer-pixel-phone",
@@ -3849,6 +3851,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/136076691100312262-senior-staff-software-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/136089218446172870-senior-data-engineer-merchant-shopping",
    "https://www.google.com/about/careers/applications/jobs/results/136261764462322374-senior-software-engineer-aiml-google-labs",
+   "https://www.google.com/about/careers/applications/jobs/results/136299865117205190-software-engineering-manager-ii-site-reliability-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/136306987246723782-software-engineering-associate-greach-program-for-people-with-disabilities-japanese",
    "https://www.google.com/about/careers/applications/jobs/results/136388216889451206-tpu-validation-manager",
    "https://www.google.com/about/careers/applications/jobs/results/136480156033131206-customer-solutions-engineer-compute-google-cloud",
@@ -3984,6 +3987,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/143366934228804294-staff-software-developer-google-chat-clientside-encryption",
    "https://www.google.com/about/careers/applications/jobs/results/143423296010887878-security-software-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/143569333488886470-software-engineer-iii-filestore-google-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/143662194976793286-senior-software-engineer-infrastructure-google-cloud-data-management",
    "https://www.google.com/about/careers/applications/jobs/results/143713541310816966-music-label-business-development-and-partnerships-manager-youtube-japanese-english",
    "https://www.google.com/about/careers/applications/jobs/results/143919373323510470-software-engineer-iii-site-reliability-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/143938129714127558-silicon-engineer-power-analysis-deepmind",
@@ -5113,6 +5117,7 @@
    "/job/US-Oregon-Hillsboro/Senior-F5-Application-Delivery-Network-Engineer_JR0288829",
    "/job/US-Oregon-Hillsboro/Senior-GPU-Performance-Software-Engineer_JR0286580",
    "/job/US-Oregon-Hillsboro/Senior-Middleware-Software-Development-Engineer_JR0286296",
+   "/job/US-Oregon-Hillsboro/Senior-Module-Development-Engineer_JR0286675",
    "/job/US-Oregon-Hillsboro/Senior-Module-Development-Technical-Leader---LTD-Dry-Etch_JR0288793",
    "/job/US-Oregon-Hillsboro/Senior-Module-Technologist--Co-Packaged-Optics_JR0289910",
    "/job/US-Oregon-Hillsboro/Senior-Principal-Engineer--Device-Design_JR0290073",
@@ -11348,7 +11353,9 @@
    "https://careers.qualcomm.com/careers/job/446722688797",
    "https://careers.qualcomm.com/careers/job/446722692832",
    "https://careers.qualcomm.com/careers/job/446722693923",
-   "https://careers.qualcomm.com/careers/job/446722697960"
+   "https://careers.qualcomm.com/careers/job/446722697960",
+   "https://careers.qualcomm.com/careers/job/446722706002",
+   "https://careers.qualcomm.com/careers/job/446722713486"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -15186,6 +15193,7 @@
    "https://jobs.apple.com/en-us/details/200699268-1936/business-manager-app-store-india?team=SFTWR": "Business Manager, App Store India",
    "https://jobs.apple.com/en-us/details/200699288-0157/project-manager-americas-business-process-reengineering?team=OPMFG": "Project Manager- Americas Business Process Reengineering",
    "https://jobs.apple.com/en-us/details/200699300-0157/software-engineer-security-server-applications-enterprise-technology-services?team=SFTWR": "Software Engineer Security Server Applications, Enterprise Technology Services",
+   "https://jobs.apple.com/en-us/details/200699303-3956/audio-new-product-introduction-operations-program-manager-npi-opm?team=OPMFG": "Audio New Product Introduction Operations Program Manager (NPI-OPM)",
    "https://jobs.apple.com/en-us/details/200699315-0836/devices-hw-tools-and-ai-engineer?team=HRDWR": "Devices HW Tools and AI Engineer",
    "https://jobs.apple.com/en-us/details/200699320-3401/computational-display-engineer?team=MLAI": "Computational Display Engineer",
    "https://jobs.apple.com/en-us/details/200699327-0836/back-end-engineer-mso?team=SFTWR": "Back End Engineer (MSO)",
@@ -16317,6 +16325,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/108124626252374726-software-engineer-bigquery-managed-lakehouse-catalog-migrations": "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations",
    "https://www.google.com/about/careers/applications/jobs/results/108135587008914118-digital-marketing-strategist-gtech-ads": "Digital Marketing Strategist, gTech Ads",
    "https://www.google.com/about/careers/applications/jobs/results/108144615030170310-data-customer-engineering-manager-google-cloud-english-spanish": "Data Customer Engineering Manager, Google Cloud (English, Spanish)",
+   "https://www.google.com/about/careers/applications/jobs/results/108299702004261574-software-engineer-iii-aiml-google-cloud": "Software Engineer III, AI/ML, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/108321908058923718-soc-limits-management-lead": "SoC Limits Management Lead",
    "https://www.google.com/about/careers/applications/jobs/results/108351460655145670-ml-senior-software-engineering-manager-payments": "ML Senior Software Engineering Manager, Payments",
    "https://www.google.com/about/careers/applications/jobs/results/108447023677481670-hardware-systems-integration-engineer-pixel-phone": "Hardware Systems Integration Engineer, Pixel Phone",
@@ -16707,6 +16716,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/136076691100312262-senior-staff-software-engineer": "Senior Staff Software Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/136089218446172870-senior-data-engineer-merchant-shopping": "Senior Data Engineer, Merchant Shopping",
    "https://www.google.com/about/careers/applications/jobs/results/136261764462322374-senior-software-engineer-aiml-google-labs": "Senior Software Engineer, AI/ML, Google Labs",
+   "https://www.google.com/about/careers/applications/jobs/results/136299865117205190-software-engineering-manager-ii-site-reliability-engineering": "Software Engineering Manager II, Site Reliability Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/136306987246723782-software-engineering-associate-greach-program-for-people-with-disabilities-japanese": "Software Engineering Associate, gReach Program for People with Disabilities \u969c\u304c\u3044\u8005\u96c7\u7528 (Japanese)",
    "https://www.google.com/about/careers/applications/jobs/results/136388216889451206-tpu-validation-manager": "TPU Validation Manager",
    "https://www.google.com/about/careers/applications/jobs/results/136480156033131206-customer-solutions-engineer-compute-google-cloud": "Customer Solutions Engineer, Compute, Google Cloud",
@@ -16832,6 +16842,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/143366934228804294-staff-software-developer-google-chat-clientside-encryption": "Staff Software Developer, Google Chat Client-Side Encryption",
    "https://www.google.com/about/careers/applications/jobs/results/143423296010887878-security-software-engineer-google-cloud": "Security Software Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/143569333488886470-software-engineer-iii-filestore-google-cloud": "Software Engineer III, Filestore, Google Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/143662194976793286-senior-software-engineer-infrastructure-google-cloud-data-management": "Senior Software Engineer, Infrastructure, Google Cloud Data Management",
    "https://www.google.com/about/careers/applications/jobs/results/143713541310816966-music-label-business-development-and-partnerships-manager-youtube-japanese-english": "Music Label Business Development and Partnerships Manager, YouTube (Japanese, English)",
    "https://www.google.com/about/careers/applications/jobs/results/143919373323510470-software-engineer-iii-site-reliability-engineering": "Software Engineer III, Site Reliability Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/143938129714127558-silicon-engineer-power-analysis-deepmind": "Silicon Engineer, Power Analysis, DeepMind",
@@ -17887,6 +17898,7 @@
    "/job/US-Oregon-Hillsboro/Senior-F5-Application-Delivery-Network-Engineer_JR0288829": "Senior F5 Application Delivery Network Engineer",
    "/job/US-Oregon-Hillsboro/Senior-GPU-Performance-Software-Engineer_JR0286580": "Senior GPU Performance Software Engineer",
    "/job/US-Oregon-Hillsboro/Senior-Middleware-Software-Development-Engineer_JR0286296": "Senior Middleware Software Development Engineer",
+   "/job/US-Oregon-Hillsboro/Senior-Module-Development-Engineer_JR0286675": "Senior Module Development Engineer",
    "/job/US-Oregon-Hillsboro/Senior-Module-Technologist--Co-Packaged-Optics_JR0289910": "Senior Module Technologist, Co-Packaged Optics",
    "/job/US-Oregon-Hillsboro/Senior-Principal-Engineer--Device-Design_JR0290073": "Senior Principal Engineer, Device Design",
    "/job/US-Oregon-Hillsboro/Senior-Product-Failure-Analysis-Engineer_JR0289423": "Senior Product Failure Analysis Engineer",
@@ -24008,7 +24020,9 @@
    "https://careers.qualcomm.com/careers/job/446722688797": "Engineer, Senior Staff",
    "https://careers.qualcomm.com/careers/job/446722692832": "Systems Engineer \u2014 SoC System Modeling",
    "https://careers.qualcomm.com/careers/job/446722693923": "Staff Engineer - Linux Audio Developer",
-   "https://careers.qualcomm.com/careers/job/446722697960": "Staff / Senior Staff Engineer, Server CPU Software Test Engineer - Cork, Ireland"
+   "https://careers.qualcomm.com/careers/job/446722697960": "Staff / Senior Staff Engineer, Server CPU Software Test Engineer - Cork, Ireland",
+   "https://careers.qualcomm.com/careers/job/446722706002": "BTVI Engineer - Cambridge, UK",
+   "https://careers.qualcomm.com/careers/job/446722713486": "Speech & Audio Research Engineer, Senior"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
