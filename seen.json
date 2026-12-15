@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2324,7 +2324,8 @@
    "https://jobs.apple.com/en-us/details/200699732-3278/channel-producer-sea?team=MKTG",
    "https://jobs.apple.com/en-us/details/200699733-3278/channel-lead-sea?team=MKTG",
    "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV"
+   "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699788-1874/apple-channel-store-advisor-lisbon?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -3382,6 +3383,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/106571399648158406-software-engineer-lll-android-velocity-and-quality-ai-agents",
    "https://www.google.com/about/careers/applications/jobs/results/106584365080683206-senior-software-engineering-manager-aiml-google-cloud-ai",
    "https://www.google.com/about/careers/applications/jobs/results/106622040533803718-site-operations-lead-cable-landing-station",
+   "https://www.google.com/about/careers/applications/jobs/results/106670212886995654-senior-research-engineer-ml-lead-health-frontiers",
    "https://www.google.com/about/careers/applications/jobs/results/106710590948287174-software-engineer-iii-infrastructure-google-cloud-security",
    "https://www.google.com/about/careers/applications/jobs/results/106758406819193542-senior-staff-cpu-design-verification-lead",
    "https://www.google.com/about/careers/applications/jobs/results/106771249476051654-staff-software-engineer-aiml-genai-google-cloud-ai",
@@ -3443,6 +3445,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/110204507115135686-senior-ux-engineer-cloud-learning-services",
    "https://www.google.com/about/careers/applications/jobs/results/110213308576867014-electrical-facilities-engineer-data-center-operations",
    "https://www.google.com/about/careers/applications/jobs/results/110246689062691526-network-implementation-engineer-manager",
+   "https://www.google.com/about/careers/applications/jobs/results/110285407119123142-senior-global-category-manager-data-center-equipment",
    "https://www.google.com/about/careers/applications/jobs/results/110370822207480518-data-cloud-sales-specialist-iii-google-cloud-spanish-english",
    "https://www.google.com/about/careers/applications/jobs/results/110378161232847558-technical-solutions-engineer-google-cloud-billing",
    "https://www.google.com/about/careers/applications/jobs/results/110405442865111750-people-consultant-manager-google-cloud-data-centers",
@@ -3632,6 +3635,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/121713962638025414-software-engineer-iii-aiml-genai-google-cloud-ai",
    "https://www.google.com/about/careers/applications/jobs/results/121738947804963526-staff-software-engineer-continuous-fleet-transformation-and-optimization",
    "https://www.google.com/about/careers/applications/jobs/results/121801399850672838-ai-sales-specialist-manager-public-sector-google-cloud-english-portuguese",
+   "https://www.google.com/about/careers/applications/jobs/results/121940230373548742-senior-staff-software-engineer-mlquality-search",
    "https://www.google.com/about/careers/applications/jobs/results/122205676532310726-asic-cad-ip-engineer-cloud-tpu",
    "https://www.google.com/about/careers/applications/jobs/results/122272064915546822-senior-dft-design-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/122308503418086086-data-center-facilities-technician-mechanical",
@@ -3669,6 +3673,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/124509436860342982-subregional-cost-manager",
    "https://www.google.com/about/careers/applications/jobs/results/124595550954627782-senior-software-engineer-google-cloud-ai-blackbelt-applied-ai-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/124598213834351302-software-engineer-generative-media-ai-apparel-ml",
+   "https://www.google.com/about/careers/applications/jobs/results/124693407489499846-engineering-manager-people-ops-solutions",
    "https://www.google.com/about/careers/applications/jobs/results/124753167664456390-silicon-aiml-lead-hardware-architect-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/124829042556707526-software-engineer-iii-mobile-android",
    "https://www.google.com/about/careers/applications/jobs/results/124863253044961990-staff-site-reliability-engineer-aqi-data-sre",
@@ -3771,6 +3776,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage",
    "https://www.google.com/about/careers/applications/jobs/results/131643695366578886-research-scientist-generative-media-and-multimodal-llm",
    "https://www.google.com/about/careers/applications/jobs/results/131700509193970374-hardware-electrical-engineer-pixel-watch",
+   "https://www.google.com/about/careers/applications/jobs/results/131783058465399494-senior-cpu-rtl-design-engineer-subsystem",
    "https://www.google.com/about/careers/applications/jobs/results/131902957846176454-verification-engineering-devai-research",
    "https://www.google.com/about/careers/applications/jobs/results/132015330296767174-practice-customer-engineer-data-management-google-cloud-startup-north-canada",
    "https://www.google.com/about/careers/applications/jobs/results/132209382287909574-app-solution-expert-gtech-ad-solutions-german-english",
@@ -3943,6 +3949,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/142582934119817926-engineering-analyst-egregious-harms",
    "https://www.google.com/about/careers/applications/jobs/results/142604903951278790-software-engineer-iii-site-reliability-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/142636280834859718-data-center-operations-manager-cscs-deployments",
+   "https://www.google.com/about/careers/applications/jobs/results/142699009905959622-senior-software-engineer-security-and-privacy-agentic-red-team-and-offensive-systems",
    "https://www.google.com/about/careers/applications/jobs/results/142731402549306054-senior-software-engineer-full-stack",
    "https://www.google.com/about/careers/applications/jobs/results/142769155311837894-senior-product-manager-discover-recommendations",
    "https://www.google.com/about/careers/applications/jobs/results/142809064147952326-staff-software-engineer-site-reliability-engineering-colossus",
@@ -4328,6 +4335,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/93277651233317574-software-developer-cloud-workflows",
    "https://www.google.com/about/careers/applications/jobs/results/93417524359504582-research-engineer-polaris-deepmind",
    "https://www.google.com/about/careers/applications/jobs/results/93417679548752582-software-engineer-iii-infrastructure-google-cloud-ai",
+   "https://www.google.com/about/careers/applications/jobs/results/93484869446705862-forward-deployed-engineer-genai-google-cloud-korean-english",
    "https://www.google.com/about/careers/applications/jobs/results/93594219314062022-senior-staff-software-engineer-google-image-search-personalization-search-intelligence",
    "https://www.google.com/about/careers/applications/jobs/results/93605855454208710-creator-partnerships-lead",
    "https://www.google.com/about/careers/applications/jobs/results/93645106086585030-software-engineer-iii-lens-core-quality",
@@ -4412,6 +4420,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/98384774296412870-staff-software-engineering-lead-product-velocity-deepmind",
    "https://www.google.com/about/careers/applications/jobs/results/98414761758073542-senior-product-manager-bigquery-storage",
    "https://www.google.com/about/careers/applications/jobs/results/98544861686178502-senior-technical-threat-investigator-trust-and-safety-intel-investigations",
+   "https://www.google.com/about/careers/applications/jobs/results/98551419027497670-research-scientist-neutral-atoms-quantum-ai",
    "https://www.google.com/about/careers/applications/jobs/results/98598514417640134-data-center-hardware-specialist-google-cloud-fixedterm-contract",
    "https://www.google.com/about/careers/applications/jobs/results/98616487782032070-software-engineer-iii-infrastructure-google-cloud-platforms",
    "https://www.google.com/about/careers/applications/jobs/results/98787186962244294-manager-ai-and-infrastructure-strategic-initiatives-mandarin-english",
@@ -11299,7 +11308,8 @@
    "https://careers.qualcomm.com/careers/job/446722688529",
    "https://careers.qualcomm.com/careers/job/446722688797",
    "https://careers.qualcomm.com/careers/job/446722692832",
-   "https://careers.qualcomm.com/careers/job/446722693923"
+   "https://careers.qualcomm.com/careers/job/446722693923",
+   "https://careers.qualcomm.com/careers/job/446722697960"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -15199,7 +15209,8 @@
    "https://jobs.apple.com/en-us/details/200699732-3278/channel-producer-sea?team=MKTG": "Channel Producer, SEA",
    "https://jobs.apple.com/en-us/details/200699733-3278/channel-lead-sea?team=MKTG": "Channel Lead SEA",
    "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR": "Software Quality/Test Engineer, Emerging Technology (Early Careers)",
-   "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV": "Affordability Executive for META"
+   "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV": "Affordability Executive for META",
+   "https://jobs.apple.com/en-us/details/200699788-1874/apple-channel-store-advisor-lisbon?team=SLDEV": "Apple Channel Store Advisor, Lisbon"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -16229,6 +16240,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/106571399648158406-software-engineer-lll-android-velocity-and-quality-ai-agents": "Software Engineer lll, Android Velocity and Quality AI Agents",
    "https://www.google.com/about/careers/applications/jobs/results/106584365080683206-senior-software-engineering-manager-aiml-google-cloud-ai": "Senior Software Engineering Manager, AI/ML, Google Cloud AI",
    "https://www.google.com/about/careers/applications/jobs/results/106622040533803718-site-operations-lead-cable-landing-station": "Site Operations Lead, Cable Landing Station",
+   "https://www.google.com/about/careers/applications/jobs/results/106670212886995654-senior-research-engineer-ml-lead-health-frontiers": "Senior Research Engineer, ML Lead, Health Frontiers",
    "https://www.google.com/about/careers/applications/jobs/results/106710590948287174-software-engineer-iii-infrastructure-google-cloud-security": "Software Engineer III, Infrastructure, Google Cloud Security",
    "https://www.google.com/about/careers/applications/jobs/results/106758406819193542-senior-staff-cpu-design-verification-lead": "Senior Staff CPU Design Verification Lead",
    "https://www.google.com/about/careers/applications/jobs/results/106771249476051654-staff-software-engineer-aiml-genai-google-cloud-ai": "Staff Software Engineer, AI/ML GenAI, Google Cloud AI",
@@ -16281,6 +16293,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/110204507115135686-senior-ux-engineer-cloud-learning-services": "Senior UX Engineer, Cloud Learning Services",
    "https://www.google.com/about/careers/applications/jobs/results/110213308576867014-electrical-facilities-engineer-data-center-operations": "Electrical Facilities Engineer, Data Center Operations",
    "https://www.google.com/about/careers/applications/jobs/results/110246689062691526-network-implementation-engineer-manager": "Network Implementation Engineer Manager",
+   "https://www.google.com/about/careers/applications/jobs/results/110285407119123142-senior-global-category-manager-data-center-equipment": "Senior Global Category Manager, Data Center Equipment",
    "https://www.google.com/about/careers/applications/jobs/results/110370822207480518-data-cloud-sales-specialist-iii-google-cloud-spanish-english": "Data Cloud Sales Specialist III, Google Cloud (Spanish, English)",
    "https://www.google.com/about/careers/applications/jobs/results/110378161232847558-technical-solutions-engineer-google-cloud-billing": "Technical Solutions Engineer, Google Cloud, Billing",
    "https://www.google.com/about/careers/applications/jobs/results/110405442865111750-people-consultant-manager-google-cloud-data-centers": "People Consultant Manager, Google Cloud Data Centers",
@@ -16455,6 +16468,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/121649749924160198-senior-edgeai-soc-formal-verification-engineer-google-cloud": "Senior Edge-AI SoC Formal Verification Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/121713962638025414-software-engineer-iii-aiml-genai-google-cloud-ai": "Software Engineer III, AI/ML GenAI, Google Cloud AI",
    "https://www.google.com/about/careers/applications/jobs/results/121801399850672838-ai-sales-specialist-manager-public-sector-google-cloud-english-portuguese": "AI Sales Specialist Manager, Public Sector, Google Cloud (English, Portuguese)",
+   "https://www.google.com/about/careers/applications/jobs/results/121940230373548742-senior-staff-software-engineer-mlquality-search": "Senior Staff Software Engineer, ML/Quality Search",
    "https://www.google.com/about/careers/applications/jobs/results/122205676532310726-asic-cad-ip-engineer-cloud-tpu": "ASIC CAD IP Engineer, Cloud TPU",
    "https://www.google.com/about/careers/applications/jobs/results/122272064915546822-senior-dft-design-engineer-google-cloud": "Senior DFT Design Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/122308503418086086-data-center-facilities-technician-mechanical": "Data Center Facilities Technician, Mechanical",
@@ -16490,6 +16504,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/124509436860342982-subregional-cost-manager": "Sub-Regional Cost Manager",
    "https://www.google.com/about/careers/applications/jobs/results/124595550954627782-senior-software-engineer-google-cloud-ai-blackbelt-applied-ai-engineering": "Senior Software Engineer, Google Cloud AI Blackbelt, Applied AI Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/124598213834351302-software-engineer-generative-media-ai-apparel-ml": "Software Engineer, Generative Media AI, Apparel ML",
+   "https://www.google.com/about/careers/applications/jobs/results/124693407489499846-engineering-manager-people-ops-solutions": "Engineering Manager, People Ops Solutions",
    "https://www.google.com/about/careers/applications/jobs/results/124753167664456390-silicon-aiml-lead-hardware-architect-google-cloud": "Silicon AI/ML lead Hardware Architect, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/124829042556707526-software-engineer-iii-mobile-android": "Software Engineer III, Mobile, Android",
    "https://www.google.com/about/careers/applications/jobs/results/124863253044961990-staff-site-reliability-engineer-aqi-data-sre": "Staff Site Reliability Engineer, AQI Data SRE",
@@ -16586,6 +16601,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage": "Senior Product Manager, Google Cloud Storage",
    "https://www.google.com/about/careers/applications/jobs/results/131643695366578886-research-scientist-generative-media-and-multimodal-llm": "Research Scientist, Generative Media and Multimodal LLM",
    "https://www.google.com/about/careers/applications/jobs/results/131700509193970374-hardware-electrical-engineer-pixel-watch": "Hardware Electrical Engineer, Pixel Watch",
+   "https://www.google.com/about/careers/applications/jobs/results/131783058465399494-senior-cpu-rtl-design-engineer-subsystem": "Senior CPU RTL Design Engineer, Subsystem",
    "https://www.google.com/about/careers/applications/jobs/results/131902957846176454-verification-engineering-devai-research": "Verification Engineering, DevAI Research",
    "https://www.google.com/about/careers/applications/jobs/results/132015330296767174-practice-customer-engineer-data-management-google-cloud-startup-north-canada": "Practice Customer Engineer, Data Management, Google Cloud, Startup, North, Canada",
    "https://www.google.com/about/careers/applications/jobs/results/132209382287909574-app-solution-expert-gtech-ad-solutions-german-english": "App Solution Expert, gTech Ad Solutions (German, English)",
@@ -16742,6 +16758,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/142582934119817926-engineering-analyst-egregious-harms": "Engineering Analyst, Egregious Harms",
    "https://www.google.com/about/careers/applications/jobs/results/142604903951278790-software-engineer-iii-site-reliability-engineering": "Software Engineer III, Site Reliability Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/142636280834859718-data-center-operations-manager-cscs-deployments": "Data Center Operations Manager, CSCS Deployments",
+   "https://www.google.com/about/careers/applications/jobs/results/142699009905959622-senior-software-engineer-security-and-privacy-agentic-red-team-and-offensive-systems": "Senior Software Engineer, Security and Privacy, Agentic Red Team and Offensive Systems",
    "https://www.google.com/about/careers/applications/jobs/results/142731402549306054-senior-software-engineer-full-stack": "Senior Software Engineer, Full Stack",
    "https://www.google.com/about/careers/applications/jobs/results/142769155311837894-senior-product-manager-discover-recommendations": "Senior Product Manager, Discover Recommendations",
    "https://www.google.com/about/careers/applications/jobs/results/142809064147952326-staff-software-engineer-site-reliability-engineering-colossus": "Staff Software Engineer, Site Reliability Engineering, Colossus",
@@ -17094,6 +17111,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/93277651233317574-software-developer-cloud-workflows": "Software Developer, Cloud Workflows",
    "https://www.google.com/about/careers/applications/jobs/results/93417524359504582-research-engineer-polaris-deepmind": "Research Engineer, Polaris, DeepMind",
    "https://www.google.com/about/careers/applications/jobs/results/93417679548752582-software-engineer-iii-infrastructure-google-cloud-ai": "Software Engineer III, Infrastructure, Google Cloud AI",
+   "https://www.google.com/about/careers/applications/jobs/results/93484869446705862-forward-deployed-engineer-genai-google-cloud-korean-english": "Forward Deployed Engineer, GenAI, Google Cloud (Korean, English)",
    "https://www.google.com/about/careers/applications/jobs/results/93594219314062022-senior-staff-software-engineer-google-image-search-personalization-search-intelligence": "Senior Staff Software Engineer, Google Image Search Personalization, Search Intelligence",
    "https://www.google.com/about/careers/applications/jobs/results/93605855454208710-creator-partnerships-lead": "Creator Partnerships Lead",
    "https://www.google.com/about/careers/applications/jobs/results/93645106086585030-software-engineer-iii-lens-core-quality": "Software Engineer III, Lens Core Quality",
@@ -17173,6 +17191,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/98384774296412870-staff-software-engineering-lead-product-velocity-deepmind": "Staff Software Engineering Lead, Product Velocity, DeepMind",
    "https://www.google.com/about/careers/applications/jobs/results/98414761758073542-senior-product-manager-bigquery-storage": "Senior Product Manager, BigQuery Storage",
    "https://www.google.com/about/careers/applications/jobs/results/98544861686178502-senior-technical-threat-investigator-trust-and-safety-intel-investigations": "Senior Technical Threat Investigator, Trust and Safety Intel Investigations",
+   "https://www.google.com/about/careers/applications/jobs/results/98551419027497670-research-scientist-neutral-atoms-quantum-ai": "Research Scientist, Neutral Atoms, Quantum AI",
    "https://www.google.com/about/careers/applications/jobs/results/98616487782032070-software-engineer-iii-infrastructure-google-cloud-platforms": "Software Engineer III, Infrastructure, Google Cloud Platforms",
    "https://www.google.com/about/careers/applications/jobs/results/98787186962244294-manager-ai-and-infrastructure-strategic-initiatives-mandarin-english": "Manager, AI and Infrastructure Strategic Initiatives (Mandarin, English)",
    "https://www.google.com/about/careers/applications/jobs/results/98822371334333126-senior-postsilicon-validation-engineer-networking": "Senior Post-Silicon Validation Engineer, Networking",
@@ -23910,7 +23929,8 @@
    "https://careers.qualcomm.com/careers/job/446722688529": "FY27 Intern - Qualcomm SoC Engineering Internship",
    "https://careers.qualcomm.com/careers/job/446722688797": "Engineer, Senior Staff",
    "https://careers.qualcomm.com/careers/job/446722692832": "Systems Engineer \u2014 SoC System Modeling",
-   "https://careers.qualcomm.com/careers/job/446722693923": "Staff Engineer - Linux Audio Developer"
+   "https://careers.qualcomm.com/careers/job/446722693923": "Staff Engineer - Linux Audio Developer",
+   "https://careers.qualcomm.com/careers/job/446722697960": "Staff / Senior Staff Engineer, Server CPU Software Test Engineer - Cork, Ireland"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
