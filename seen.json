@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2236,6 +2236,7 @@
    "https://jobs.apple.com/en-us/details/200699213-0157/software-development-engineer-in-test-retail-marcom-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699215-3337/senior-software-engineer-apple-data-platform?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699232-0670/apple-ads-business-program-manager-sales-tools?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699235-3715/global-sourcing-and-supply-manager?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699237-3715/finance-transformation-office-change-management-lead-apple-finance?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699238-7062/operations-program-manager-korea?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV",
@@ -2303,7 +2304,9 @@
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699710-3435/iphone-system-hw-electrical-engineer-shenzhen?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV"
+   "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG",
+   "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -10669,6 +10672,7 @@
    "https://careers.qualcomm.com/careers/job/446721582625",
    "https://careers.qualcomm.com/careers/job/446721594561",
    "https://careers.qualcomm.com/careers/job/446721598453",
+   "https://careers.qualcomm.com/careers/job/446721599870",
    "https://careers.qualcomm.com/careers/job/446721599917",
    "https://careers.qualcomm.com/careers/job/446721603807",
    "https://careers.qualcomm.com/careers/job/446721605745",
@@ -14972,6 +14976,7 @@
    "https://jobs.apple.com/en-us/details/200699213-0157/software-development-engineer-in-test-retail-marcom-engineering?team=SFTWR": "Software Development Engineer in Test - Retail & Marcom Engineering",
    "https://jobs.apple.com/en-us/details/200699215-3337/senior-software-engineer-apple-data-platform?team=SFTWR": "Senior Software Engineer, Apple Data Platform",
    "https://jobs.apple.com/en-us/details/200699232-0670/apple-ads-business-program-manager-sales-tools?team=SFTWR": "Apple Ads \u2013 Business Program Manager, Sales Tools",
+   "https://jobs.apple.com/en-us/details/200699235-3715/global-sourcing-and-supply-manager?team=OPMFG": "Global Sourcing and Supply Manager",
    "https://jobs.apple.com/en-us/details/200699237-3715/finance-transformation-office-change-management-lead-apple-finance?team=CORSV": "Finance Transformation Office Change Management Lead - Apple Finance",
    "https://jobs.apple.com/en-us/details/200699238-7062/operations-program-manager-korea?team=OPMFG": "Operations Program Manager - Korea",
    "https://jobs.apple.com/en-us/details/200699248-3715/technical-integration-specialist?team=SLDEV": "Technical Integration Specialist",
@@ -15039,7 +15044,9 @@
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV": "Senior Manager, Retail Technology Special Projects",
    "https://jobs.apple.com/en-us/details/200699710-3435/iphone-system-hw-electrical-engineer-shenzhen?team=HRDWR": "iPhone System HW Electrical Engineer-Shenzhen",
    "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR": "Case Management Platform Product Manager - Applied Machine Learning",
-   "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV": "Talent Sourcer (Contract)"
+   "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV": "Talent Sourcer (Contract)",
+   "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG": "ML System Software Engineer",
+   "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG": "Data Engineer - Global Sourcing & Supply Management (GSSM) Solutions"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -23149,6 +23156,7 @@
    "https://careers.qualcomm.com/careers/job/446721582625": "DDR Subsystem - Sr HW Program Manager",
    "https://careers.qualcomm.com/careers/job/446721594561": "Support Engineer, Associate",
    "https://careers.qualcomm.com/careers/job/446721598453": "Senior Software CAD Engineer - Cork, IRL",
+   "https://careers.qualcomm.com/careers/job/446721599870": "DDR STA/Timing Engineer (Staff/Senior Staff)",
    "https://careers.qualcomm.com/careers/job/446721599917": "Lead Engineer - Pre/Post Si validation",
    "https://careers.qualcomm.com/careers/job/446721603807": "EVA Design Verification Engineer, Senior - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446721605745": "Staff Engineer, Data Centre Software Test Engineer (Server)",
