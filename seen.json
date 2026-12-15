@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2293,6 +2292,7 @@
    "https://jobs.apple.com/en-us/details/200699498-1052/ai-engineer-platform-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699518-0321/technical-program-manager-product-operations?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699532-2114/revenue-operations-lead-apple-ads-emea?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699544-1319/telco-account-executive-for-kuwait-qatar-oman-and-bahrain?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699573-2709/ca-technical-specialist?team=APPST",
    "https://jobs.apple.com/en-us/details/200699578-0836/product-manager-siri-ai?team=MKTG",
    "https://jobs.apple.com/en-us/details/200699584-0157/finance-software-engineer?team=CORSV",
@@ -2315,7 +2315,10 @@
    "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG",
-   "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200699732-3278/channel-producer-sea?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200699733-3278/channel-lead-sea?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -3496,6 +3499,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/113837577001149126-senior-formal-verification-engineer-cpu",
    "https://www.google.com/about/careers/applications/jobs/results/113854624800088774-staff-software-engineer-site-reliability-engineering-caching-sre",
    "https://www.google.com/about/careers/applications/jobs/results/114080182523830982-senior-forward-deployed-engineer-google-labs",
+   "https://www.google.com/about/careers/applications/jobs/results/114101628369281734-group-product-manager-shopping-on-gemini",
    "https://www.google.com/about/careers/applications/jobs/results/114101628369281734-senior-product-manager-shopping-on-gemini",
    "https://www.google.com/about/careers/applications/jobs/results/114273060915159750-policy-enforcement-manager-youtube-trust-and-safety",
    "https://www.google.com/about/careers/applications/jobs/results/114292560066683590-staff-software-engineer-private-cloud-infrastructure",
@@ -4309,6 +4313,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/94295386415342278-software-engineer-iii-infrastructure-core",
    "https://www.google.com/about/careers/applications/jobs/results/94368181010735814-software-engineer-iii-bigquery-bigsearch",
    "https://www.google.com/about/careers/applications/jobs/results/94420816908690118-machine-learning-hardware-architect-google-cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/94500213674123974-silicon-engineering-intern-2027",
    "https://www.google.com/about/careers/applications/jobs/results/94506229849563846-principal-analyst-genai-trust-and-safety",
    "https://www.google.com/about/careers/applications/jobs/results/94529792040149702-gotomarket-security-lead-google-cloud-japanese",
@@ -7246,6 +7251,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557110973",
    "https://apply.careers.microsoft.com/careers/job/1970393557111083",
    "https://apply.careers.microsoft.com/careers/job/1970393557111122",
+   "https://apply.careers.microsoft.com/careers/job/1970393557111378",
    "https://apply.careers.microsoft.com/careers/job/1970393557111410",
    "https://apply.careers.microsoft.com/careers/job/1970393557111424",
    "https://apply.careers.microsoft.com/careers/job/1970393557111517",
@@ -15117,6 +15123,7 @@
    "https://jobs.apple.com/en-us/details/200699498-1052/ai-engineer-platform-engineering?team=SFTWR": "AI Engineer (Platform Engineering)",
    "https://jobs.apple.com/en-us/details/200699518-0321/technical-program-manager-product-operations?team=OPMFG": "Technical Program Manager - Product Operations",
    "https://jobs.apple.com/en-us/details/200699532-2114/revenue-operations-lead-apple-ads-emea?team=SLDEV": "Revenue Operations Lead - Apple Ads, EMEA",
+   "https://jobs.apple.com/en-us/details/200699544-1319/telco-account-executive-for-kuwait-qatar-oman-and-bahrain?team=SLDEV": "Telco Account Executive for Kuwait, Qatar, Oman and Bahrain",
    "https://jobs.apple.com/en-us/details/200699573-2709/ca-technical-specialist?team=APPST": "CA-Technical Specialist",
    "https://jobs.apple.com/en-us/details/200699578-0836/product-manager-siri-ai?team=MKTG": "Product Manager, Siri AI",
    "https://jobs.apple.com/en-us/details/200699584-0157/finance-software-engineer?team=CORSV": "Finance Software Engineer",
@@ -15139,7 +15146,10 @@
    "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV": "Talent Sourcer (Contract)",
    "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG": "ML System Software Engineer",
    "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG": "Data Engineer - Global Sourcing & Supply Management (GSSM) Solutions",
-   "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR": "Software Quality/Test Engineer, Emerging Technology (Early Careers)"
+   "https://jobs.apple.com/en-us/details/200699732-3278/channel-producer-sea?team=MKTG": "Channel Producer, SEA",
+   "https://jobs.apple.com/en-us/details/200699733-3278/channel-lead-sea?team=MKTG": "Channel Lead SEA",
+   "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR": "Software Quality/Test Engineer, Emerging Technology (Early Careers)",
+   "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV": "Affordability Executive for META"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -16279,6 +16289,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/113837577001149126-senior-formal-verification-engineer-cpu": "Senior Formal Verification Engineer, CPU",
    "https://www.google.com/about/careers/applications/jobs/results/113854624800088774-staff-software-engineer-site-reliability-engineering-caching-sre": "Staff Software Engineer, Site Reliability Engineering, Caching SRE",
    "https://www.google.com/about/careers/applications/jobs/results/114080182523830982-senior-forward-deployed-engineer-google-labs": "Senior Forward Deployed Engineer, Google Labs",
+   "https://www.google.com/about/careers/applications/jobs/results/114101628369281734-group-product-manager-shopping-on-gemini": "Group Product Manager, Shopping on Gemini",
    "https://www.google.com/about/careers/applications/jobs/results/114273060915159750-policy-enforcement-manager-youtube-trust-and-safety": "Policy Enforcement Manager, YouTube Trust and Safety",
    "https://www.google.com/about/careers/applications/jobs/results/114292560066683590-staff-software-engineer-private-cloud-infrastructure": "Staff Software Engineer, Private Cloud Infrastructure",
    "https://www.google.com/about/careers/applications/jobs/results/114343902105739974-staff-research-engineer-expressive-motion-and-believability-deepmind": "Staff Research Engineer, Expressive Motion and Believability, DeepMind",
@@ -17024,6 +17035,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/94295386415342278-software-engineer-iii-infrastructure-core": "Software Engineer III, Infrastructure, Core",
    "https://www.google.com/about/careers/applications/jobs/results/94368181010735814-software-engineer-iii-bigquery-bigsearch": "Software Engineer III, BigQuery BigSearch",
    "https://www.google.com/about/careers/applications/jobs/results/94420816908690118-machine-learning-hardware-architect-google-cloud": "Machine Learning Hardware Architect, Google Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/94433747981476550-cloud-web-application-engineer": "Cloud Web Application Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/94500213674123974-silicon-engineering-intern-2027": "Silicon Engineering Intern, 2027",
    "https://www.google.com/about/careers/applications/jobs/results/94506229849563846-principal-analyst-genai-trust-and-safety": "Principal Analyst, GenAI Trust and Safety",
    "https://www.google.com/about/careers/applications/jobs/results/94529792040149702-gotomarket-security-lead-google-cloud-japanese": "Go-To-Market Security Lead, Google Cloud (Japanese)",
@@ -19851,6 +19863,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557110973": "Cloud Solution Architect",
    "https://apply.careers.microsoft.com/careers/job/1970393557111083": "Deal Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557111122": "Cloud Solution Architect Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557111378": "Data Scientist, Forward Deployed Engineering",
    "https://apply.careers.microsoft.com/careers/job/1970393557111410": "Public Sector Sales Lead",
    "https://apply.careers.microsoft.com/careers/job/1970393557111424": "Digital Security Specialist (Dutch Speaking)",
    "https://apply.careers.microsoft.com/careers/job/1970393557111517": "Architecte de solutions infonuagiques - Innovation App/Cloud Solution Architect - CSA App Innovation",
