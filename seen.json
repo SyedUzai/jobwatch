@@ -1,6 +1,5 @@
 {
  "failures": {
-  "Marvell": 1,
   "SambaNova": 6,
   "Samsung": 6,
   "Tesla": 6,
@@ -569,6 +568,7 @@
    "https://careers.amd.com/careers-home/jobs/109425?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109458?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109491?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/109665?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109673?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109675?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109889?lang=en-us",
@@ -887,6 +887,7 @@
    "https://global-external-amd.icims.com/jobs/108930/login",
    "https://global-external-amd.icims.com/jobs/109128/login",
    "https://global-external-amd.icims.com/jobs/109491/login",
+   "https://global-external-amd.icims.com/jobs/109665/login",
    "https://global-external-amd.icims.com/jobs/109673/login",
    "https://global-external-amd.icims.com/jobs/109675/login",
    "https://global-external-amd.icims.com/jobs/110118/login",
@@ -2307,7 +2308,8 @@
    "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV",
    "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG",
-   "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG"
+   "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG",
+   "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -3519,6 +3521,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/116546120816960198-software-engineer-ii-youtube",
    "https://www.google.com/about/careers/applications/jobs/results/117028986810180294-software-engineering-manager-google-messages-data-analytics",
    "https://www.google.com/about/careers/applications/jobs/results/117136421122122438-strategic-partner-manager-youtube",
+   "https://www.google.com/about/careers/applications/jobs/results/117189790385742534-senior-software-engineer-full-stack-google-search",
    "https://www.google.com/about/careers/applications/jobs/results/117195270764012230-manufacturing-operations-lead",
    "https://www.google.com/about/careers/applications/jobs/results/117277596697141958-senior-software-engineer-llm-context-quality",
    "https://www.google.com/about/careers/applications/jobs/results/117584712628609734-staff-cad-engineer-silicon-design-google-cloud",
@@ -3716,6 +3719,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/131457491354428102-learning-experience-architect-trust-and-safety-solutions-learning-and-enablement",
    "https://www.google.com/about/careers/applications/jobs/results/131469972529390278-ai-sales-specialist-manager-iii-healthcare-and-life-sciences-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/131579138786894534-technical-operations-manager-third-party-data-center-facilities",
+   "https://www.google.com/about/careers/applications/jobs/results/131634624395649734-customer-engineering-manager-sled-central-google-public-sector",
    "https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage",
    "https://www.google.com/about/careers/applications/jobs/results/131643695366578886-research-scientist-generative-media-and-multimodal-llm",
    "https://www.google.com/about/careers/applications/jobs/results/131700509193970374-hardware-electrical-engineer-pixel-watch",
@@ -9727,6 +9731,7 @@
    "ed9255f0-981f-49e9-8b01-9fd203141929",
    "eda0d516-94bd-4257-9679-aded0d709fba",
    "eda4a2d1-682f-418e-8055-222eaf7c9abd",
+   "ede45956-201e-4f46-b149-9952753cae25",
    "edfaa3d2-3434-4e51-af74-3945d63ad871",
    "ee047eec-ae79-474b-9f1b-764242bc3c63",
    "ee68d519-f91d-452e-b0fd-65b325299a72",
@@ -13364,6 +13369,7 @@
    "https://careers.amd.com/careers-home/jobs/109425?lang=en-us": "Advanced PPA Methodology Development Engineer",
    "https://careers.amd.com/careers-home/jobs/109458?lang=en-us": "AI/ML SW/HW CO-Design Lead",
    "https://careers.amd.com/careers-home/jobs/109491?lang=en-us": "Senior System/Test Validation Engineer",
+   "https://careers.amd.com/careers-home/jobs/109665?lang=en-us": "IP Vertification Lead (Memory PHYs DDRPHY, HBMPHY , GDDRPHY)",
    "https://careers.amd.com/careers-home/jobs/109673?lang=en-us": "DFT-Verification Engineer",
    "https://careers.amd.com/careers-home/jobs/109675?lang=en-us": "DFT Architect - Lead",
    "https://careers.amd.com/careers-home/jobs/109889?lang=en-us": "Signal Integrity Engineer \u2013 High-Speed Interfaces",
@@ -13676,6 +13682,7 @@
    "https://global-external-amd.icims.com/jobs/108930/login": "Senior Staff SOC DFx Verification Engineer",
    "https://global-external-amd.icims.com/jobs/109128/login": "Analog Layout Engineer",
    "https://global-external-amd.icims.com/jobs/109491/login": "Senior System/Test Validation Engineer",
+   "https://global-external-amd.icims.com/jobs/109665/login": "IP Vertification Lead (Memory PHYs DDRPHY, HBMPHY , GDDRPHY)",
    "https://global-external-amd.icims.com/jobs/109673/login": "DFT-Verification Engineer",
    "https://global-external-amd.icims.com/jobs/109675/login": "DFT Architect - Lead",
    "https://global-external-amd.icims.com/jobs/110118/login": "Sys/Test Validation Engineer",
@@ -15072,7 +15079,8 @@
    "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR": "Case Management Platform Product Manager - Applied Machine Learning",
    "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV": "Talent Sourcer (Contract)",
    "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG": "ML System Software Engineer",
-   "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG": "Data Engineer - Global Sourcing & Supply Management (GSSM) Solutions"
+   "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG": "Data Engineer - Global Sourcing & Supply Management (GSSM) Solutions",
+   "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR": "Software Quality/Test Engineer, Emerging Technology (Early Careers)"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -16241,6 +16249,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/116546120816960198-software-engineer-ii-youtube": "Software Engineer II, YouTube",
    "https://www.google.com/about/careers/applications/jobs/results/117028986810180294-software-engineering-manager-google-messages-data-analytics": "Software Engineering Manager, Google Messages, Data Analytics",
    "https://www.google.com/about/careers/applications/jobs/results/117136421122122438-strategic-partner-manager-youtube": "Strategic Partner Manager, YouTube",
+   "https://www.google.com/about/careers/applications/jobs/results/117189790385742534-senior-software-engineer-full-stack-google-search": "Senior Software Engineer, Full Stack, Google Search",
    "https://www.google.com/about/careers/applications/jobs/results/117195270764012230-manufacturing-operations-lead": "Manufacturing Operations Lead",
    "https://www.google.com/about/careers/applications/jobs/results/117277596697141958-senior-software-engineer-llm-context-quality": "Senior Software Engineer, LLM Context Quality",
    "https://www.google.com/about/careers/applications/jobs/results/117584712628609734-staff-cad-engineer-silicon-design-google-cloud": "Staff CAD Engineer, Silicon Design, Google Cloud",
@@ -16421,6 +16430,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/131457491354428102-learning-experience-architect-trust-and-safety-solutions-learning-and-enablement": "Learning Experience Architect, Trust and Safety Solutions Learning and Enablement",
    "https://www.google.com/about/careers/applications/jobs/results/131469972529390278-ai-sales-specialist-manager-iii-healthcare-and-life-sciences-google-cloud": "AI Sales Specialist Manager III, Healthcare and Life Sciences, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/131579138786894534-technical-operations-manager-third-party-data-center-facilities": "Technical Operations Manager, Third Party Data Center Facilities",
+   "https://www.google.com/about/careers/applications/jobs/results/131634624395649734-customer-engineering-manager-sled-central-google-public-sector": "Customer Engineering Manager, SLED, Central, Google Public Sector",
    "https://www.google.com/about/careers/applications/jobs/results/131637270095504070-senior-product-manager-google-cloud-storage": "Senior Product Manager, Google Cloud Storage",
    "https://www.google.com/about/careers/applications/jobs/results/131643695366578886-research-scientist-generative-media-and-multimodal-llm": "Research Scientist, Generative Media and Multimodal LLM",
    "https://www.google.com/about/careers/applications/jobs/results/131700509193970374-hardware-electrical-engineer-pixel-watch": "Hardware Electrical Engineer, Pixel Watch",
@@ -22258,6 +22268,7 @@
    "ed9255f0-981f-49e9-8b01-9fd203141929": "Product Cost Management Lead - AI Infrastructure",
    "eda0d516-94bd-4257-9679-aded0d709fba": "Engineering Manager, Core Experimentation",
    "eda4a2d1-682f-418e-8055-222eaf7c9abd": "Mechanical Engineer, Hardware Systems",
+   "ede45956-201e-4f46-b149-9952753cae25": "Manager, Applied AI Architects",
    "edfaa3d2-3434-4e51-af74-3945d63ad871": "Partner Applied AI Engineer, Oracle and Cloud ISV",
    "ee047eec-ae79-474b-9f1b-764242bc3c63": "Technical Program Manager, Strategic Initiatives",
    "ee68d519-f91d-452e-b0fd-65b325299a72": "Executive Recruiting Coordinator",
