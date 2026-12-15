@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -9095,6 +9095,7 @@
    "60573bf4-13ad-4933-aba7-729f428e9f69",
    "607078a7-0b16-4615-8d5b-55c89853d3ff",
    "60f8bcbc-3ca5-42f4-a73b-e864a6340a16",
+   "61614ae8-33be-49f5-8608-6ddd017472ac",
    "616ef2ce-3790-432d-9a6d-32abb2f52ff9",
    "6202038a-323b-43ce-ae10-534acba4145c",
    "62032f94-87e8-45b8-968c-db9b8893e907",
@@ -9429,6 +9430,7 @@
    "b28b990c-54e4-4be4-a33a-d5518dc3e117",
    "b31c12f3-ec29-4fbe-a22e-6c683303764c",
    "b398e1c6-0c32-4464-bb34-6ccda901b688",
+   "b3b0d1b8-80f3-41af-89f5-f5dbac039411",
    "b3c1b5a9-a8fe-49df-849b-d4a06a47562c",
    "b3e5fcf7-50ad-4765-ac03-ac71e8b20cb8",
    "b3fcdad3-abcb-4612-8fd9-a69e17210f0f",
@@ -21569,6 +21571,7 @@
    "60573bf4-13ad-4933-aba7-729f428e9f69": "Control Systems Software Engineer, Robotics",
    "607078a7-0b16-4615-8d5b-55c89853d3ff": "Business Development Lead, Compute Strategy & Partnerships",
    "60f8bcbc-3ca5-42f4-a73b-e864a6340a16": "Full Stack Software Engineer, DotCom",
+   "61614ae8-33be-49f5-8608-6ddd017472ac": "Head of HR Business Partners, Go-to-Market",
    "616ef2ce-3790-432d-9a6d-32abb2f52ff9": "Platform Operations Program Manager",
    "6202038a-323b-43ce-ae10-534acba4145c": "Android Engineer, Applied Foundations ",
    "62032f94-87e8-45b8-968c-db9b8893e907": "Integrated Marketing Manager",
@@ -21901,6 +21904,7 @@
    "b28b990c-54e4-4be4-a33a-d5518dc3e117": "Manager, Applied AI Engineering (Codex)",
    "b31c12f3-ec29-4fbe-a22e-6c683303764c": "Applied AI Architect, Large Enterprise",
    "b398e1c6-0c32-4464-bb34-6ccda901b688": "Backend Software Engineer, Applied Foundations",
+   "b3b0d1b8-80f3-41af-89f5-f5dbac039411": "Software Engineer, API SDK",
    "b3c1b5a9-a8fe-49df-849b-d4a06a47562c": "Technical Success - EMEA",
    "b3e5fcf7-50ad-4765-ac03-ac71e8b20cb8": "Senior Support Engineer - Singapore",
    "b3fcdad3-abcb-4612-8fd9-a69e17210f0f": "Staff Software Engineer, Payments & Billing, Consumer Monetization",
@@ -25287,6 +25291,7 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
+  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
