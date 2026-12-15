@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -268,6 +269,7 @@
    "https://careers-amd.icims.com/jobs/110349/login",
    "https://careers-amd.icims.com/jobs/110448/login",
    "https://careers-amd.icims.com/jobs/110549/login",
+   "https://careers-amd.icims.com/jobs/111279/login",
    "https://careers-amd.icims.com/jobs/111280/login",
    "https://careers-amd.icims.com/jobs/111282/login",
    "https://careers-amd.icims.com/jobs/111906/login",
@@ -578,6 +580,7 @@
    "https://careers.amd.com/careers-home/jobs/110845?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/110846?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/110847?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/111279?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/111280?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/111282?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/111306?lang=en-us",
@@ -5303,6 +5306,7 @@
    "/job/Santa-Clara-CA/Sr-Staff-Professional--Supply-Planner_2604743",
    "/job/Santa-Clara-CA/Sr-Staff-Test-Engineer_2604749",
    "/job/Santa-Clara-CA/Sr-Staff-Test-Engineering-Manager_2602771",
+   "/job/Santa-Clara-CA/Staff-Engineer---Optics-Reliability_2605736",
    "/job/Santa-Clara-CA/Staff-Engineer--Optical-transceiver-validation_2605532",
    "/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1",
    "/job/Santa-Clara-CA/Systems-Performance-Engineer--AI-Solutions-Lab_2604958",
@@ -11290,7 +11294,9 @@
    "https://careers.rivian.com/careers-home/jobs/41605?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/42058?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/42157?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/42192?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -11481,7 +11487,9 @@
    "https://us-careers-rivian.icims.com/jobs/41605/login",
    "https://us-careers-rivian.icims.com/jobs/41695/login",
    "https://us-careers-rivian.icims.com/jobs/41827/login",
-   "https://us-careers-rivian.icims.com/jobs/42157/login"
+   "https://us-careers-rivian.icims.com/jobs/42058/login",
+   "https://us-careers-rivian.icims.com/jobs/42157/login",
+   "https://us-careers-rivian.icims.com/jobs/42192/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -12966,6 +12974,7 @@
    "https://careers-amd.icims.com/jobs/110349/login": "GPU Performance Architect",
    "https://careers-amd.icims.com/jobs/110448/login": "DDR PHY AMS Engineer",
    "https://careers-amd.icims.com/jobs/110549/login": "ROCm Compiler Optimization Engineer",
+   "https://careers-amd.icims.com/jobs/111279/login": "Programmable Interface Digital Design Engineer",
    "https://careers-amd.icims.com/jobs/111280/login": "Principal Software Engineer - GPU Performance Optimization and Reliability",
    "https://careers-amd.icims.com/jobs/111282/login": "Senior Software Engineer - GPU Performance Optimization and Reliability",
    "https://careers-amd.icims.com/jobs/111906/login": "Triton Compiler and Kernel Software Engineer",
@@ -13271,6 +13280,7 @@
    "https://careers.amd.com/careers-home/jobs/110845?lang=en-us": "Senior Engineer \u2013 Static Timing Analysis (STA) & Full Chip Timing",
    "https://careers.amd.com/careers-home/jobs/110846?lang=en-us": "Senior Physical Design Engineer (PNR / RTL-to-GDSII)",
    "https://careers.amd.com/careers-home/jobs/110847?lang=en-us": "Senior Physical Verification Engineer (DRC/LVS & Full-Chip Signoff)",
+   "https://careers.amd.com/careers-home/jobs/111279?lang=en-us": "Programmable Interface Digital Design Engineer",
    "https://careers.amd.com/careers-home/jobs/111280?lang=en-us": "Principal Software Engineer - GPU Performance Optimization and Reliability",
    "https://careers.amd.com/careers-home/jobs/111282?lang=en-us": "Senior Software Engineer - GPU Performance Optimization and Reliability",
    "https://careers.amd.com/careers-home/jobs/111306?lang=en-us": "Silicon Design Engineer",
@@ -17799,6 +17809,7 @@
    "/job/Santa-Clara-CA/Sr-Staff-Professional--Supply-Planner_2604743": "Senior Staff Supply Chain Analyst",
    "/job/Santa-Clara-CA/Sr-Staff-Test-Engineer_2604749": "Senior Staff Engineer, ATE Test Development Engineer",
    "/job/Santa-Clara-CA/Sr-Staff-Test-Engineering-Manager_2602771": "Senior Staff Test Engineering Manager (Advantest V93K)",
+   "/job/Santa-Clara-CA/Staff-Engineer---Optics-Reliability_2605736": "Staff Engineer - Optics Reliability",
    "/job/Santa-Clara-CA/Staff-Engineer--Optical-transceiver-validation_2605532": "Staff Engineer, Optical transceiver validation",
    "/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1": "Synthesis and STA Intern, BS - Summer 2027",
    "/job/Santa-Clara-CA/Systems-Performance-Engineer--AI-Solutions-Lab_2604958": "Systems Performance Principal Engineer, AI Solutions Lab",
@@ -23680,7 +23691,9 @@
    "https://careers.rivian.com/careers-home/jobs/41605?lang=en-us&previousLocale=en-US": "Sr. AI Infrastructure/Platform Engineer",
    "https://careers.rivian.com/careers-home/jobs/41695?lang=en-us&previousLocale=en-US": "Sr. Manager, AMR Engineering",
    "https://careers.rivian.com/careers-home/jobs/41827?lang=en-us&previousLocale=en-US": "Staff Technical Program Manager, Service Engineering",
+   "https://careers.rivian.com/careers-home/jobs/42058?lang=en-us&previousLocale=en-US": "Sr. Embedded Software Engineer, Charging & Energy",
    "https://careers.rivian.com/careers-home/jobs/42157?lang=en-us&previousLocale=en-US": "CNC Machinist III",
+   "https://careers.rivian.com/careers-home/jobs/42192?lang=en-us&previousLocale=en-US": "Sr. Manufacturing Engineer - Drive Unit (Stator)",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -23862,7 +23875,9 @@
    "https://us-careers-rivian.icims.com/jobs/41605/login": "Sr. AI Infrastructure/Platform Engineer",
    "https://us-careers-rivian.icims.com/jobs/41695/login": "Sr. Manager, AMR Engineering",
    "https://us-careers-rivian.icims.com/jobs/41827/login": "Staff Technical Program Manager, Service Engineering",
-   "https://us-careers-rivian.icims.com/jobs/42157/login": "CNC Machinist III"
+   "https://us-careers-rivian.icims.com/jobs/42058/login": "Sr. Embedded Software Engineer, Charging & Energy",
+   "https://us-careers-rivian.icims.com/jobs/42157/login": "CNC Machinist III",
+   "https://us-careers-rivian.icims.com/jobs/42192/login": "Sr. Manufacturing Engineer - Drive Unit (Stator)"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
