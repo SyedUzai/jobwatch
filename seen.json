@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -686,6 +686,7 @@
    "https://careers.amd.com/careers-home/jobs/96395?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/96901?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/96921?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/96956?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/97101?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/97182?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/97184?lang=en-us",
@@ -934,6 +935,7 @@
    "https://global-external-amd.icims.com/jobs/96088/login",
    "https://global-external-amd.icims.com/jobs/96089/login",
    "https://global-external-amd.icims.com/jobs/96090/login",
+   "https://global-external-amd.icims.com/jobs/96956/login",
    "https://global-external-amd.icims.com/jobs/97182/login",
    "https://global-external-amd.icims.com/jobs/97184/login",
    "https://global-external-amd.icims.com/jobs/97185/login",
@@ -2300,7 +2302,8 @@
    "https://jobs.apple.com/en-us/details/200699671-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699710-3435/iphone-system-hw-electrical-engineer-shenzhen?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -13447,6 +13450,7 @@
    "https://careers.amd.com/careers-home/jobs/96389?lang=en-us": "Fellow Firmware Engineering",
    "https://careers.amd.com/careers-home/jobs/96395?lang=en-us": "Sr. Technical Program Manager - AI Systems/Platform",
    "https://careers.amd.com/careers-home/jobs/96901?lang=en-us": "Physical Design Engineer",
+   "https://careers.amd.com/careers-home/jobs/96956?lang=en-us": "DFT Lead Verification Engineer",
    "https://careers.amd.com/careers-home/jobs/97101?lang=en-us": "Senior Manager Technical Product Management",
    "https://careers.amd.com/careers-home/jobs/97182?lang=en-us": "Silicon Design Engineer",
    "https://careers.amd.com/careers-home/jobs/97184?lang=en-us": "ASIC Physical design Engineer",
@@ -13690,6 +13694,7 @@
    "https://global-external-amd.icims.com/jobs/96088/login": "Lead HPC & AI Performance Engineer - Center of Excellence",
    "https://global-external-amd.icims.com/jobs/96089/login": "Lead HPC & AI Performance Engineer - Center of Excellence",
    "https://global-external-amd.icims.com/jobs/96090/login": "Application Software Optimization Engineer, HPC/AI Outreach & Enablement",
+   "https://global-external-amd.icims.com/jobs/96956/login": "DFT Lead Verification Engineer",
    "https://global-external-amd.icims.com/jobs/97182/login": "Silicon Design Engineer",
    "https://global-external-amd.icims.com/jobs/97184/login": "ASIC Physical design Engineer",
    "https://global-external-amd.icims.com/jobs/97185/login": "Lead System Power & Performance Engineer",
@@ -15033,7 +15038,8 @@
    "https://jobs.apple.com/en-us/details/200699671-0836/global-supply-manager-gsm-mechanical-enclosures?team=OPMFG": "Global Supply Manager (GSM) - Mechanical Enclosures",
    "https://jobs.apple.com/en-us/details/200699688-0836/senior-manager-retail-technology-special-projects?team=SLDEV": "Senior Manager, Retail Technology Special Projects",
    "https://jobs.apple.com/en-us/details/200699710-3435/iphone-system-hw-electrical-engineer-shenzhen?team=HRDWR": "iPhone System HW Electrical Engineer-Shenzhen",
-   "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR": "Case Management Platform Product Manager - Applied Machine Learning"
+   "https://jobs.apple.com/en-us/details/200699712-3715/case-management-platform-product-manager-applied-machine-learning?team=SFTWR": "Case Management Platform Product Manager - Applied Machine Learning",
+   "https://jobs.apple.com/en-us/details/200699719-0321/talent-sourcer-contract?team=CORSV": "Talent Sourcer (Contract)"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
