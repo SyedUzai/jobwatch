@@ -1,6 +1,5 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
   "Tesla": 6,
   "xAI": 6
@@ -2510,6 +2509,8 @@
    "https://jobs.apple.com/en-us/details/200700175-0836/product-manager-apple-store-online?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200700404-1242/aiml-resident-audio-algorithms?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200700422-0836/senior-growth-marketing-manager-apple-ads?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200700422-2459/senior-growth-marketing-manager-apple-ads?team=MKTG",
    "https://jobs.apple.com/en-us/details/200700430-0836/aiml-resident-siri-speech?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700440-3956/aiml-resident-cellular-software-aiml?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700479-0157/senior-ai-shopping-strategist-conversational-experiences?team=SLDEV",
@@ -2518,7 +2519,8 @@
    "https://jobs.apple.com/en-us/details/200700490-4170/aiml-resident-apple-foundation-model-afm?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV",
-   "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200700543-3956/prototyping-and-fabrication-specialist?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -5398,6 +5400,8 @@
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Equipment-Engineer---Dielectrics_JR0289262",
+   "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-Integration-Development-Engineer---Defect-Metrology---Shift-5_JR0289648",
+   "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-Integration-Development-Engineer---Defect-Metrology---Shift-7_JR0289649-1",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-TD-Frame-CellSet-Engineer_JR0289470",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Product-Yield-Development-Engineer_JR0288698",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Customer-Quality-Engineer---Early-Engagement_JR0289866",
@@ -5819,6 +5823,8 @@
    "/job/Santa-Clara-CA/Senior-Staff-Optical-Validation-Engineer_2604876",
    "/job/Santa-Clara-CA/Senior-Staff-Physical-Design-Implementation-Engineer_2605397",
    "/job/Santa-Clara-CA/Senior-Staff-Software-Engineer---High-Speed-SerDes_2605636",
+   "/job/Santa-Clara-CA/Senior-Staff-Supply-Chain-Program-Manager--Connectivity--AEC-_2605702",
+   "/job/Santa-Clara-CA/Senior-Staff-Supply-Chain-Program-Manager--Connectivity-Silicon_2605703",
    "/job/Santa-Clara-CA/Silicon-Validation-Intern--BS---Summer-2027_2603850-1",
    "/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
    "/job/Santa-Clara-CA/Sr-Director-of-Pricing_2605356",
@@ -7934,6 +7940,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131495",
    "https://apply.careers.microsoft.com/careers/job/1970393557131553",
    "https://apply.careers.microsoft.com/careers/job/1970393557131642",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131701",
    "https://apply.careers.microsoft.com/careers/job/1970393557131726",
    "https://apply.careers.microsoft.com/careers/job/1970393557131832",
    "https://apply.careers.microsoft.com/careers/job/1970393557131934",
@@ -16183,6 +16190,8 @@
    "https://jobs.apple.com/en-us/details/200700175-0836/product-manager-apple-store-online?team=SLDEV": "Product Manager, Apple Store Online",
    "https://jobs.apple.com/en-us/details/200700404-1242/aiml-resident-audio-algorithms?team=MLAI": "AIML Resident - Audio Algorithms",
    "https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research?team=MLAI": "AIML Resident - Machine Learning Research",
+   "https://jobs.apple.com/en-us/details/200700422-0836/senior-growth-marketing-manager-apple-ads?team=MKTG": "Senior Growth Marketing Manager, Apple Ads",
+   "https://jobs.apple.com/en-us/details/200700422-2459/senior-growth-marketing-manager-apple-ads?team=MKTG": "Senior Growth Marketing Manager, Apple Ads",
    "https://jobs.apple.com/en-us/details/200700430-0836/aiml-resident-siri-speech?team=MLAI": "AIML Resident - Siri Speech",
    "https://jobs.apple.com/en-us/details/200700440-3956/aiml-resident-cellular-software-aiml?team=MLAI": "AIML Resident - Cellular Software AIML",
    "https://jobs.apple.com/en-us/details/200700479-0157/senior-ai-shopping-strategist-conversational-experiences?team=SLDEV": "Senior AI Shopping Strategist, Conversational Experiences",
@@ -16191,7 +16200,8 @@
    "https://jobs.apple.com/en-us/details/200700490-4170/aiml-resident-apple-foundation-model-afm?team=MLAI": "AIML Resident - Apple Foundation Model (AFM)",
    "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV": "Solutions Manager, Apple Store Online Operations",
    "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV": "Executive Assistant",
-   "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR": "Software Development Engineer in Test, Full Stack, Creativity Apps"
+   "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR": "Software Development Engineer in Test, Full Stack, Creativity Apps",
+   "https://jobs.apple.com/en-us/details/200700543-3956/prototyping-and-fabrication-specialist?team=HRDWR": "Prototyping and Fabrication Specialist"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -18922,6 +18932,8 @@
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572": "Intel Foundry LTD Product Yield Development Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617": "Module Development Engineer (Ph.D.) - Intel Foundry",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Equipment-Engineer---Dielectrics_JR0289262": "Intel Foundry Module Equipment Engineer - Dielectrics",
+   "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-Integration-Development-Engineer---Defect-Metrology---Shift-5_JR0289648": "Intel Foundry Process Integration Development Engineer - Defect Metrology - Shift 5",
+   "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-Integration-Development-Engineer---Defect-Metrology---Shift-7_JR0289649-1": "Intel Foundry Process Integration Development Engineer - Defect Metrology - Shift 7",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Process-TD-Frame-CellSet-Engineer_JR0289470": "Intel Foundry Process TD Frame CellSet Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Customer-Quality-Engineer---Early-Engagement_JR0289866": "Intel Foundry Senior Customer Quality Engineer - Early Engagement",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Senior-Epitaxy-Process-Development-Engineer_JR0289472-1": "Intel Foundry Senior Epitaxy Process Development Engineer",
@@ -19325,6 +19337,8 @@
    "/job/Santa-Clara-CA/Senior-Staff-Field-Application-Engineer--FAE----Networking-Connectivity_2605342": "Senior Staff Field Application Engineer (FAE) - Networking/Connectivity",
    "/job/Santa-Clara-CA/Senior-Staff-Optical-Validation-Engineer_2604876": "Senior Staff Optical Engineer (Optical Transceiver, NPO/CPO, Optical Interconnect)",
    "/job/Santa-Clara-CA/Senior-Staff-Software-Engineer---High-Speed-SerDes_2605636": "Senior Staff Software Engineer - High Speed SerDes",
+   "/job/Santa-Clara-CA/Senior-Staff-Supply-Chain-Program-Manager--Connectivity--AEC-_2605702": "Senior Staff Supply Chain Program Manager, Connectivity (AEC)",
+   "/job/Santa-Clara-CA/Senior-Staff-Supply-Chain-Program-Manager--Connectivity-Silicon_2605703": "Senior Staff Supply Chain Program Manager, Connectivity Silicon",
    "/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933": "Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)",
    "/job/Santa-Clara-CA/Sr-Director-of-Pricing_2605356": "Sr. Director of Pricing",
    "/job/Santa-Clara-CA/Sr-IT-SOX-Compliance-Manager_2601897-1": "IT SOX/Compliance Program Lead",
@@ -21387,6 +21401,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131495": "Principal Product Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131553": "Data Center Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131642": "Senior Cloud Solution Architect - Azure",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131701": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131726": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131832": "Digital Account Executive - Italian Speaking",
    "https://apply.careers.microsoft.com/careers/job/1970393557131934": "Principal Forward Deployed Engineer",
