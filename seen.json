@@ -1,8 +1,6 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2514,7 +2512,8 @@
    "https://jobs.apple.com/en-us/details/200700486-4170/aiml-resident-personal-intelligence-experiences?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700490-4170/aiml-resident-apple-foundation-model-afm?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV"
+   "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -3374,6 +3373,7 @@
    "127f9760-3069-4152-b882-4e76b8f4ff1d",
    "15fa07f2-b1e9-43dd-8e9f-47854633c626",
    "18759ff9-7435-4d44-8c50-844fda60803a",
+   "19afcc70-8526-4a74-9051-a37fd24acc68",
    "1a92048c-60e0-445b-a84e-8f008f1cf47b",
    "1c03c13b-6f2e-44e7-b5bd-b7628412f8b9",
    "1fbfe9e5-5b2b-4683-b343-5447430d158c",
@@ -6921,6 +6921,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557051010",
    "https://apply.careers.microsoft.com/careers/job/1970393557051017",
    "https://apply.careers.microsoft.com/careers/job/1970393557051042",
+   "https://apply.careers.microsoft.com/careers/job/1970393557051068",
    "https://apply.careers.microsoft.com/careers/job/1970393557051130",
    "https://apply.careers.microsoft.com/careers/job/1970393557051139",
    "https://apply.careers.microsoft.com/careers/job/1970393557051168",
@@ -7920,6 +7921,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131473",
    "https://apply.careers.microsoft.com/careers/job/1970393557131486",
    "https://apply.careers.microsoft.com/careers/job/1970393557131488",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131495",
    "https://apply.careers.microsoft.com/careers/job/1970393557131553",
    "https://apply.careers.microsoft.com/careers/job/1970393557131642",
    "https://apply.careers.microsoft.com/careers/job/1970393557131726",
@@ -7973,6 +7975,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138243",
    "https://apply.careers.microsoft.com/careers/job/1970393557138244",
    "https://apply.careers.microsoft.com/careers/job/1970393557138274",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138276",
    "https://apply.careers.microsoft.com/careers/job/1970393557138286",
    "https://apply.careers.microsoft.com/careers/job/1970393557138293",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471",
@@ -10566,6 +10569,7 @@
    "https://careers.qualcomm.com/careers/job/446716616814",
    "https://careers.qualcomm.com/careers/job/446716678737",
    "https://careers.qualcomm.com/careers/job/446716697192",
+   "https://careers.qualcomm.com/careers/job/446716727558",
    "https://careers.qualcomm.com/careers/job/446716736191",
    "https://careers.qualcomm.com/careers/job/446716768508",
    "https://careers.qualcomm.com/careers/job/446716870297",
@@ -11984,7 +11988,9 @@
    "https://careers.qualcomm.com/careers/job/446722730256",
    "https://careers.qualcomm.com/careers/job/446722743680",
    "https://careers.qualcomm.com/careers/job/446722750711",
-   "https://careers.qualcomm.com/careers/job/446722753469"
+   "https://careers.qualcomm.com/careers/job/446722753469",
+   "https://careers.qualcomm.com/careers/job/446722755976",
+   "https://careers.qualcomm.com/careers/job/446722756012"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -12643,6 +12649,7 @@
    "/job/3245-146th-Place-SE-Bellevue-WA-USA/Professional----Sales-Administration_R122006-1",
    "/job/3245-146th-Place-SE-Bellevue-WA-USA/UX-Analyst_R120548",
    "/job/3655-N-1st-St-San-Jose-CA-USA/Staff-Engineer--GPU-Graphic-Core-Performance-Verification_R122689",
+   "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Design-Verification-Engineer--Coherent-Interconnect_R123081-1",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Director--GPU-Compilers_R121521",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Physical-Design-Feasibility-Engineer_R122626",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Director--System-IP_R122768",
@@ -16166,7 +16173,8 @@
    "https://jobs.apple.com/en-us/details/200700486-4170/aiml-resident-personal-intelligence-experiences?team=MLAI": "AIML Resident - Personal Intelligence & Experiences",
    "https://jobs.apple.com/en-us/details/200700490-4170/aiml-resident-apple-foundation-model-afm?team=MLAI": "AIML Resident - Apple Foundation Model (AFM)",
    "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV": "Solutions Manager, Apple Store Online Operations",
-   "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV": "Executive Assistant"
+   "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV": "Executive Assistant",
+   "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR": "Software Development Engineer in Test, Full Stack, Creativity Apps"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -17003,6 +17011,7 @@
    "127f9760-3069-4152-b882-4e76b8f4ff1d": "Physical Design Engineer - Block Level, Subsystem Implementation",
    "15fa07f2-b1e9-43dd-8e9f-47854633c626": "Site Reliability Engineer - Fleet Command & Control",
    "18759ff9-7435-4d44-8c50-844fda60803a": "Test Architect, Factory Acceleration",
+   "19afcc70-8526-4a74-9051-a37fd24acc68": "Head of Tax",
    "1a92048c-60e0-445b-a84e-8f008f1cf47b": "Infrastructure Engineering & Projects Intern",
    "1c03c13b-6f2e-44e7-b5bd-b7628412f8b9": "Infrastructure Software Engineer",
    "1fbfe9e5-5b2b-4683-b343-5447430d158c": "PCB Rework Technician (Contract)",
@@ -20371,6 +20380,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557051010": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557051017": "Pursuit Lead",
    "https://apply.careers.microsoft.com/careers/job/1970393557051042": "Digital Solution Specialists",
+   "https://apply.careers.microsoft.com/careers/job/1970393557051068": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557051130": "Business Planner, Azure Container Services and Developer Innovation",
    "https://apply.careers.microsoft.com/careers/job/1970393557051139": "Principal Software Engineer - AI Experiences, Advertising",
    "https://apply.careers.microsoft.com/careers/job/1970393557051168": "Principal Software Engineer",
@@ -21352,6 +21362,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131473": "Firmware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131486": "Principal Product Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131488": "Principal AI Security Architect - CTJ - POLY",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131495": "Principal Product Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131553": "Data Center Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557131642": "Senior Cloud Solution Architect - Azure",
    "https://apply.careers.microsoft.com/careers/job/1970393557131726": "Senior Software Engineer",
@@ -21405,6 +21416,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138243": "Sr Cloud Solution Architect - Analytics",
    "https://apply.careers.microsoft.com/careers/job/1970393557138244": "Cloud Solution Architect - Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557138274": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138276": "Principal Product Manager - Agentic Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557138286": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138293": "Principal Software Engineer, AI Gateway (Safety, Security & Privacy)",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471": "Senior Physical Design Verification Engineer",
@@ -23980,6 +23992,7 @@
    "https://careers.qualcomm.com/careers/job/446716616814": "Hardware Application engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446716678737": "Senior Engineer - 5G Systems Engineer",
    "https://careers.qualcomm.com/careers/job/446716697192": "Full Stack Engineer",
+   "https://careers.qualcomm.com/careers/job/446716727558": "Firmware Development Principal Engineer",
    "https://careers.qualcomm.com/careers/job/446716736191": "Senior Engineer- Release and APSS Integration",
    "https://careers.qualcomm.com/careers/job/446716768508": "GPON - Staff Test Engineer",
    "https://careers.qualcomm.com/careers/job/446716870297": "Principal SW Engineer - LLM Serving (Cloud AI)",
@@ -25373,7 +25386,9 @@
    "https://careers.qualcomm.com/careers/job/446722730256": "Senior Program Analyst, Custom Silicon (CSG)",
    "https://careers.qualcomm.com/careers/job/446722743680": "Senior Graphics Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722750711": "Systems Engineer - Chipset Power, Director",
-   "https://careers.qualcomm.com/careers/job/446722753469": "Senior Embedded Software Engineer"
+   "https://careers.qualcomm.com/careers/job/446722753469": "Senior Embedded Software Engineer",
+   "https://careers.qualcomm.com/careers/job/446722755976": "Principal Firmware Engineer",
+   "https://careers.qualcomm.com/careers/job/446722756012": "Support Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
@@ -25996,6 +26011,7 @@
    "/job/3245-146th-Place-SE-Bellevue-WA-USA/Professional----Sales-Administration_R122006-1": "Supply Chain Management, Sr. Analyst",
    "/job/3245-146th-Place-SE-Bellevue-WA-USA/UX-Analyst_R120548": "UX Analyst",
    "/job/3655-N-1st-St-San-Jose-CA-USA/Staff-Engineer--GPU-Graphic-Core-Performance-Verification_R122689": "Staff Engineer, GPU Graphic Core Performance Verification",
+   "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Design-Verification-Engineer--Coherent-Interconnect_R123081-1": "Design Verification Engineer, Coherent Interconnect",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Director--GPU-Compilers_R121521": "Director, GPU Compilers",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Physical-Design-Feasibility-Engineer_R122626": "Physical Design Feasibility Engineer",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Director--System-IP_R122768": "Senior Director, System IP",
@@ -27184,7 +27200,6 @@
  },
  "version": 2,
  "warned": {
-  "Apple": true,
   "SambaNova": true,
   "Tesla": true,
   "xAI": true
