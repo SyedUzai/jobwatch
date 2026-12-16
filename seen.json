@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Apple": 3,
+  "Apple": 4,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -7127,6 +7126,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557070664",
    "https://apply.careers.microsoft.com/careers/job/1970393557070666",
    "https://apply.careers.microsoft.com/careers/job/1970393557070694",
+   "https://apply.careers.microsoft.com/careers/job/1970393557070697",
    "https://apply.careers.microsoft.com/careers/job/1970393557070719",
    "https://apply.careers.microsoft.com/careers/job/1970393557070743",
    "https://apply.careers.microsoft.com/careers/job/1970393557070759",
@@ -7935,6 +7935,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138928",
    "https://apply.careers.microsoft.com/careers/job/1970393557138956",
    "https://apply.careers.microsoft.com/careers/job/1970393557139014",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139018",
    "https://apply.careers.microsoft.com/careers/job/1970393557139025",
    "https://apply.careers.microsoft.com/careers/job/1970393557139031",
    "https://apply.careers.microsoft.com/careers/job/1970393557139114",
@@ -9160,6 +9161,8 @@
    "893399354226",
    "893399355024",
    "893399355683",
+   "893399355732",
+   "893399356023",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -12993,7 +12996,8 @@
    "5324902007",
    "5326577007",
    "5327994007",
-   "5328011007"
+   "5328011007",
+   "5329018007"
   ],
   "Waymo": [
    "6499165",
@@ -20498,6 +20502,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557070664": "Principal Software Engineer- Substrate SPARTANs",
    "https://apply.careers.microsoft.com/careers/job/1970393557070666": "Digital Sol Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557070694": "Principal Silicon Architect",
+   "https://apply.careers.microsoft.com/careers/job/1970393557070697": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557070719": "Principal Technical Program Manager - Azure Storage Platforms",
    "https://apply.careers.microsoft.com/careers/job/1970393557070743": "Solution Area Specialists",
    "https://apply.careers.microsoft.com/careers/job/1970393557070759": "Physical Security Engineer",
@@ -21292,6 +21297,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138928": "Principal Software Engineer(Edge)",
    "https://apply.careers.microsoft.com/careers/job/1970393557138956": "Senior Firmware Development Engineer (Modeling)",
    "https://apply.careers.microsoft.com/careers/job/1970393557139014": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139018": "Silicon Engineer II",
    "https://apply.careers.microsoft.com/careers/job/1970393557139025": "Principal Forward Deployed Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557139031": "Software Engineer 2 - Engineering Systems",
    "https://apply.careers.microsoft.com/careers/job/1970393557139114": "Principal Software Engineer",
@@ -22513,6 +22519,8 @@
    "893399354226": "Principal Software Engineer, Data Pipeline and Data Warehouse - Automotive",
    "893399355024": "Research Scientist, Robotics Research -  PhD New College Grad 2027",
    "893399355683": "Principal Software Security Engineer, DSX AI Factory",
+   "893399355732": "Research Scientist, LLM and Foundation Model - PhD New College Grad 2027",
+   "893399356023": "Senior Software Engineer, Agent Infrastructure",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -26259,7 +26267,8 @@
    "5324902007": "RTL Engineer, Die-to-Die Link Layer",
    "5326577007": "Sr. Engineer, Mechanical ",
    "5327994007": "Senior Recruiter, Early Talent",
-   "5328011007": "Staff Technical Program Manager, Cloud Platform"
+   "5328011007": "Staff Technical Program Manager, Cloud Platform",
+   "5329018007": "Staff Infrastructure Engineer, IT - Contractor"
   },
   "Waymo": {
    "6499165": "Machine Learning Engineer, Simulation Realism",
@@ -27036,7 +27045,6 @@
  "warned": {
   "Apple": true,
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
