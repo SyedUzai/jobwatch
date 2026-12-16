@@ -1,7 +1,8 @@
 {
  "failures": {
+  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5143,6 +5144,7 @@
    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Engineer_JR0289953",
    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Equipment-Technician_JR0289957",
    "/job/US-New-Mexico-Albuquerque/XMLNAME-2026-Fall-Recruiting-New-Mexico-Graduate-Intern_JR0286496",
+   "/job/US-Ohio-New-Albany/Construction-Contracts-Manager_JR0290019",
    "/job/US-Oregon-Hillsboro/AI-Algorithm-Development-Engineer_JR0288550-1",
    "/job/US-Oregon-Hillsboro/AI-Applied-Research-Scientist_JR0289877",
    "/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136",
@@ -7373,6 +7375,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557095987",
    "https://apply.careers.microsoft.com/careers/job/1970393557096050",
    "https://apply.careers.microsoft.com/careers/job/1970393557096389",
+   "https://apply.careers.microsoft.com/careers/job/1970393557096641",
    "https://apply.careers.microsoft.com/careers/job/1970393557096759",
    "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "https://apply.careers.microsoft.com/careers/job/1970393557097581",
@@ -7698,7 +7701,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138498",
    "https://apply.careers.microsoft.com/careers/job/1970393557138505",
    "https://apply.careers.microsoft.com/careers/job/1970393557138833",
-   "https://apply.careers.microsoft.com/careers/job/1970393557138956"
+   "https://apply.careers.microsoft.com/careers/job/1970393557138956",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139025"
   ],
   "Nvidia": [
    "893375056870",
@@ -11117,6 +11121,7 @@
    "https://careers.qualcomm.com/careers/job/446721766484",
    "https://careers.qualcomm.com/careers/job/446721769598",
    "https://careers.qualcomm.com/careers/job/446721775071",
+   "https://careers.qualcomm.com/careers/job/446721775087",
    "https://careers.qualcomm.com/careers/job/446721778201",
    "https://careers.qualcomm.com/careers/job/446721802536",
    "https://careers.qualcomm.com/careers/job/446721802563",
@@ -15941,7 +15946,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Sr-Memory-Layout-Design-Engineer_R028242": "Sr. Memory Layout Design Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -18188,6 +18193,7 @@
    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Engineer_JR0289953": "Wafer Sort Module Engineer",
    "/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Equipment-Technician_JR0289957": "Wafer Sort Module Equipment Technician",
    "/job/US-New-Mexico-Albuquerque/XMLNAME-2026-Fall-Recruiting-New-Mexico-Graduate-Intern_JR0286496": "2026 Fall Recruiting New Mexico Graduate Intern",
+   "/job/US-Ohio-New-Albany/Construction-Contracts-Manager_JR0290019": "Construction Contracts Manager",
    "/job/US-Oregon-Hillsboro/AI-Algorithm-Development-Engineer_JR0288550-1": "AI Algorithm Development Engineer",
    "/job/US-Oregon-Hillsboro/AI-Applied-Research-Scientist_JR0289877": "AI Applied Research Scientist",
    "/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136": "AI Data Science / Software Engineering PhD Intern New 2027",
@@ -20347,6 +20353,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557095987": "Change Architect",
    "https://apply.careers.microsoft.com/careers/job/1970393557096050": "Business Program Management",
    "https://apply.careers.microsoft.com/careers/job/1970393557096389": "Software Engineer II - CTJ - Poly",
+   "https://apply.careers.microsoft.com/careers/job/1970393557096641": "Principal Software Engineer- Copilot, Agents, and Platforms",
    "https://apply.careers.microsoft.com/careers/job/1970393557096759": "Technical Enablement & Automation Program Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557097217": "Research Intern - Machine Learning for Biology and Healthcare",
    "https://apply.careers.microsoft.com/careers/job/1970393557097581": "Principal Software Engineer",
@@ -20672,7 +20679,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138498": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138505": "Cloud Solution Architecture IC4",
    "https://apply.careers.microsoft.com/careers/job/1970393557138833": "Principal Software Engineer",
-   "https://apply.careers.microsoft.com/careers/job/1970393557138956": "Senior Firmware Development Engineer (Modeling)"
+   "https://apply.careers.microsoft.com/careers/job/1970393557138956": "Senior Firmware Development Engineer (Modeling)",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139025": "Principal Forward Deployed Engineer"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -24056,6 +24064,7 @@
    "https://careers.qualcomm.com/careers/job/446721766484": "Power Design Engineer, up to Staff",
    "https://careers.qualcomm.com/careers/job/446721769598": "Senior Facility Engineer (Electrical )",
    "https://careers.qualcomm.com/careers/job/446721775071": "R&D \u2013 Mobile Agentic Systems SW Engineer",
+   "https://careers.qualcomm.com/careers/job/446721775087": "R&D \u2013 Mobile AI SW Engineer",
    "https://careers.qualcomm.com/careers/job/446721778201": "Implementation Engineer, Sr",
    "https://careers.qualcomm.com/careers/job/446721802536": "Sr. Staff Hardware Design Engineer, Rack Scale - Team Lead (AI Data Center)",
    "https://careers.qualcomm.com/careers/job/446721802563": "Sr. Staff Hardware Design Engineer, AI Accelerators",
