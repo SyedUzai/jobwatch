@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1227,6 +1227,8 @@
    "https://jobs.apple.com/en-us/details/114438004/ca-specialist?team=APPST",
    "https://jobs.apple.com/en-us/details/114438017/ch-specialist-m-f-d/locationPicker",
    "https://jobs.apple.com/en-us/details/114438017/ch-specialist-m-f-d?team=APPST",
+   "https://jobs.apple.com/en-us/details/114438029/cn-store-leader/locationPicker",
+   "https://jobs.apple.com/en-us/details/114438029/cn-store-leader?team=APPST",
    "https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d/locationPicker",
    "https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d?team=APPST",
    "https://jobs.apple.com/en-us/details/114438043/de-specialist-seasonal-full-time-and-part-time/locationPicker",
@@ -1429,6 +1431,7 @@
    "https://jobs.apple.com/en-us/details/200675210-0505/sram-circuit-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200675210-3543/sram-circuit-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200675210-3760/sram-circuit-design-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200675289-0836/software-engineer-automations-and-shortcuts-proactive?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200675591-0836/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200676520-0836/mac-systems-power-delivery-architect?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200677662-3401/sensing-imaging-fpga-engineer?team=HRDWR",
@@ -2383,6 +2386,7 @@
    "https://jobs.apple.com/en-us/details/200699766-0836/plastic-tooling-engineer?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699788-1874/apple-channel-store-advisor-lisbon?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200699815-3715/livestream-functional-lead-retail-customer-care?team=CUST",
    "https://jobs.apple.com/en-us/details/200699832-3543/rf-requirements-and-standards-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699832-3956/rf-requirements-and-standards-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699839-3543/rf-requirements-and-standards-engineer?team=HRDWR",
@@ -2398,7 +2402,8 @@
    "https://jobs.apple.com/en-us/details/200699879-3543/analog-mixed-signal-ate-test-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699881-3337/performance-qualification-engineer-pcc-release-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699887-3337/senior-software-engineer-llm-test-architect-private-cloud-compute?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -7620,6 +7625,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131136",
    "https://apply.careers.microsoft.com/careers/job/1970393557131142",
    "https://apply.careers.microsoft.com/careers/job/1970393557131146",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131230",
    "https://apply.careers.microsoft.com/careers/job/1970393557131247",
    "https://apply.careers.microsoft.com/careers/job/1970393557131257",
    "https://apply.careers.microsoft.com/careers/job/1970393557131342",
@@ -10284,6 +10290,7 @@
    "https://careers.qualcomm.com/careers/job/446718428747",
    "https://careers.qualcomm.com/careers/job/446718428759",
    "https://careers.qualcomm.com/careers/job/446718440750",
+   "https://careers.qualcomm.com/careers/job/446718445336",
    "https://careers.qualcomm.com/careers/job/446718450961",
    "https://careers.qualcomm.com/careers/job/446718450965",
    "https://careers.qualcomm.com/careers/job/446718459030",
@@ -10391,6 +10398,7 @@
    "https://careers.qualcomm.com/careers/job/446719435810",
    "https://careers.qualcomm.com/careers/job/446719436460",
    "https://careers.qualcomm.com/careers/job/446719438851",
+   "https://careers.qualcomm.com/careers/job/446719439435",
    "https://careers.qualcomm.com/careers/job/446719445387",
    "https://careers.qualcomm.com/careers/job/446719451102",
    "https://careers.qualcomm.com/careers/job/446719451179",
@@ -11184,6 +11192,7 @@
    "https://careers.qualcomm.com/careers/job/446722038056",
    "https://careers.qualcomm.com/careers/job/446722038614",
    "https://careers.qualcomm.com/careers/job/446722039937",
+   "https://careers.qualcomm.com/careers/job/446722040772",
    "https://careers.qualcomm.com/careers/job/446722040795",
    "https://careers.qualcomm.com/careers/job/446722041052",
    "https://careers.qualcomm.com/careers/job/446722041360",
@@ -11531,7 +11540,9 @@
    "https://careers.qualcomm.com/careers/job/446722712848",
    "https://careers.qualcomm.com/careers/job/446722713486",
    "https://careers.qualcomm.com/careers/job/446722715027",
-   "https://careers.qualcomm.com/careers/job/446722727626"
+   "https://careers.qualcomm.com/careers/job/446722725745",
+   "https://careers.qualcomm.com/careers/job/446722727626",
+   "https://careers.qualcomm.com/careers/job/446722728001"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -14402,6 +14413,8 @@
    "https://jobs.apple.com/en-us/details/114438004/ca-specialist?team=APPST": "CA - Specialist",
    "https://jobs.apple.com/en-us/details/114438017/ch-specialist-m-f-d/locationPicker": "Where we're hiring",
    "https://jobs.apple.com/en-us/details/114438017/ch-specialist-m-f-d?team=APPST": "CH-Specialist (m/f/d)",
+   "https://jobs.apple.com/en-us/details/114438029/cn-store-leader/locationPicker": "Where we're hiring",
+   "https://jobs.apple.com/en-us/details/114438029/cn-store-leader?team=APPST": "CN-Store Leader",
    "https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d/locationPicker": "Where we're hiring",
    "https://jobs.apple.com/en-us/details/114438033/de-business-expert-m-f-d?team=APPST": "DE-Business Expert (m/f/d)",
    "https://jobs.apple.com/en-us/details/114438043/de-specialist-seasonal-full-time-and-part-time/locationPicker": "Where we're hiring",
@@ -14603,6 +14616,7 @@
    "https://jobs.apple.com/en-us/details/200675210-0505/sram-circuit-design-engineer?team=HRDWR": "SRAM Circuit Design Engineer",
    "https://jobs.apple.com/en-us/details/200675210-3543/sram-circuit-design-engineer?team=HRDWR": "SRAM Circuit Design Engineer",
    "https://jobs.apple.com/en-us/details/200675210-3760/sram-circuit-design-engineer?team=HRDWR": "SRAM Circuit Design Engineer",
+   "https://jobs.apple.com/en-us/details/200675289-0836/software-engineer-automations-and-shortcuts-proactive?team=SFTWR": "Software Engineer, Automations and Shortcuts, Proactive",
    "https://jobs.apple.com/en-us/details/200675591-0836/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems?team=SFTWR": "iOS Developer Tools Engineer \u2013 Car Experience, Wireless Technologies & Ecosystems",
    "https://jobs.apple.com/en-us/details/200676520-0836/mac-systems-power-delivery-architect?team=HRDWR": "Mac Systems Power Delivery Architect",
    "https://jobs.apple.com/en-us/details/200677662-3401/sensing-imaging-fpga-engineer?team=HRDWR": "Sensing & Imaging FPGA Engineer",
@@ -15540,6 +15554,7 @@
    "https://jobs.apple.com/en-us/details/200699766-0836/plastic-tooling-engineer?team=OPMFG": "Plastic Tooling Engineer",
    "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV": "Affordability Executive for META",
    "https://jobs.apple.com/en-us/details/200699788-1874/apple-channel-store-advisor-lisbon?team=SLDEV": "Apple Channel Store Advisor, Lisbon",
+   "https://jobs.apple.com/en-us/details/200699815-3715/livestream-functional-lead-retail-customer-care?team=CUST": "Livestream Functional Lead - Retail Customer Care",
    "https://jobs.apple.com/en-us/details/200699832-3543/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
    "https://jobs.apple.com/en-us/details/200699832-3956/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
    "https://jobs.apple.com/en-us/details/200699839-3543/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
@@ -15555,7 +15570,8 @@
    "https://jobs.apple.com/en-us/details/200699879-3543/analog-mixed-signal-ate-test-engineer?team=HRDWR": "Analog/Mixed-Signal ATE Test Engineer",
    "https://jobs.apple.com/en-us/details/200699881-3337/performance-qualification-engineer-pcc-release-engineering?team=SFTWR": "Performance Qualification Engineer, PCC Release Engineering",
    "https://jobs.apple.com/en-us/details/200699887-3337/senior-software-engineer-llm-test-architect-private-cloud-compute?team=SFTWR": "Senior Software Engineer, LLM Test Architect \u2014 Private Cloud Compute",
-   "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR": "Software Engineer, cloudOS Services"
+   "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR": "Software Engineer, cloudOS Services",
+   "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR": "Health Engineering Program Manager"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -20558,6 +20574,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557131136": "Enterprise Architect- Cloud & AI",
    "https://apply.careers.microsoft.com/careers/job/1970393557131142": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131146": "Software Engineer II",
+   "https://apply.careers.microsoft.com/careers/job/1970393557131230": "Senior Principal Security Architect, Firmware",
    "https://apply.careers.microsoft.com/careers/job/1970393557131247": "Senior and Principal Software Engineer - Purchase Experiences",
    "https://apply.careers.microsoft.com/careers/job/1970393557131257": "Senior Accelerator SW Tools Development Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557131342": "Software Engineer- II",
@@ -23089,6 +23106,7 @@
    "https://careers.qualcomm.com/careers/job/446716194291": "Staff Software Engineer, AI Software Core",
    "https://careers.qualcomm.com/careers/job/446716195744": "AI Solution Software Engineer",
    "https://careers.qualcomm.com/careers/job/446716204241": "AI TLM Performance Modeling",
+   "https://careers.qualcomm.com/careers/job/446716206998": "Advanced Node Process and Yield Diagnostics Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446716241943": "AI and DSP Applications Software Engineer",
    "https://careers.qualcomm.com/careers/job/446716245843": "Sr. ADAS Software Engineer",
    "https://careers.qualcomm.com/careers/job/446716311003": "Cloud Hardware Design Engineer, up to Staff (Neihu)",
@@ -23203,6 +23221,7 @@
    "https://careers.qualcomm.com/careers/job/446718428747": "Lead CPU Firmware Verification and Validation Engineer/ Manager",
    "https://careers.qualcomm.com/careers/job/446718428759": "Director, Sourcing (EDA/3PIP/Emulation)",
    "https://careers.qualcomm.com/careers/job/446718440750": "Sr Staff Engineer- Android",
+   "https://careers.qualcomm.com/careers/job/446718445336": "Yield Diagnostics Engineer, up to staff",
    "https://careers.qualcomm.com/careers/job/446718450961": "Kubernetes Platform Engineer (IT Engineer Staff)",
    "https://careers.qualcomm.com/careers/job/446718450965": "Hardware Board Design Engineer",
    "https://careers.qualcomm.com/careers/job/446718459030": "Enterprise Planning Systems Lead / Developer, Staff",
@@ -23310,6 +23329,7 @@
    "https://careers.qualcomm.com/careers/job/446719435810": "Linux Kernel / PCIe Software Engineer, Staff - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446719436460": "Staff Mixed-Signal Digital Design Engineer\u202f- Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446719438851": "Platform Engineer - IoT Camera System / Embedded Linux",
+   "https://careers.qualcomm.com/careers/job/446719439435": "3DIC Yield Analytics & Diagnostics Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446719445387": "ASICS Design Engineer, Senior Staff to Principal Level",
    "https://careers.qualcomm.com/careers/job/446719451102": "Security Infrastructure Software Engineer - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446719451179": "Physical Design Engineer, Senior Staff - Hod Hasharon",
@@ -23854,6 +23874,7 @@
    "https://careers.qualcomm.com/careers/job/446721405555": "CPU Software Architecture Senior Engineer",
    "https://careers.qualcomm.com/careers/job/446721407522": "Staff Engineer, Thermal",
    "https://careers.qualcomm.com/careers/job/446721407681": "Senior Staff Engineer, Machine Learning Engineering ( Agentic AI SW )",
+   "https://careers.qualcomm.com/careers/job/446721409160": "Principal Advanced Node Technology Yield & Diagnostics Engineer",
    "https://careers.qualcomm.com/careers/job/446721409163": "Sr. Marketing Specialist - Community & Social Trends",
    "https://careers.qualcomm.com/careers/job/446721409165": "Marketing Specialist, Associate - Integrated Marketing (Snapdragon & Qualcomm)",
    "https://careers.qualcomm.com/careers/job/446721415865": "Video Design Verification - Sr Engineer",
@@ -24084,6 +24105,7 @@
    "https://careers.qualcomm.com/careers/job/446722038056": "Senior Director, Product Management - IoT Processors - Camera and Industrial",
    "https://careers.qualcomm.com/careers/job/446722038614": "FY27 Intern - Firmware Engineering Internship - Canada (16 months)",
    "https://careers.qualcomm.com/careers/job/446722039937": "Embedded Software Engineer, Senior",
+   "https://careers.qualcomm.com/careers/job/446722040772": "Advanced Node Technology Yield & Diagnostics Engineer \u2013 Senior Staff",
    "https://careers.qualcomm.com/careers/job/446722040795": "Senior Software Engineer, Android Platform / AOSP",
    "https://careers.qualcomm.com/careers/job/446722041052": "# Software Integration Engineer, AI Accelerators",
    "https://careers.qualcomm.com/careers/job/446722041360": "Sr. Physical Design Engineer",
@@ -24424,7 +24446,9 @@
    "https://careers.qualcomm.com/careers/job/446722712848": "FY27 Intern - RF & Digital HW Intern - Kfar Netter",
    "https://careers.qualcomm.com/careers/job/446722713486": "Speech & Audio Research Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722715027": "Product Security Engineer, Staff",
-   "https://careers.qualcomm.com/careers/job/446722727626": "DDRSS Systems Engineer"
+   "https://careers.qualcomm.com/careers/job/446722725745": "Board Engineer, Sr Staff",
+   "https://careers.qualcomm.com/careers/job/446722727626": "DDRSS Systems Engineer",
+   "https://careers.qualcomm.com/careers/job/446722728001": "DFT Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
