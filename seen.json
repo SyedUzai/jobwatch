@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1540,6 +1540,7 @@
    "https://jobs.apple.com/en-us/details/200692732-0157/software-development-engineer-test-retail-marcom-engineering?team=MLAI",
    "https://jobs.apple.com/en-us/details/200693146-6339/apple-channel-store-advisor-bremen?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200693178-0836/sr-optical-safety-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200693209-0836/manager-advanced-manufacturing-iphone?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200693245-0836/home-energy-software-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200693251-0836/dfm-pcba-engineer?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200693255-0157/dfm-pcba-engineer?team=OPMFG",
@@ -2390,6 +2391,7 @@
    "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699788-1874/apple-channel-store-advisor-lisbon?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200699815-3715/livestream-functional-lead-retail-customer-care?team=CUST",
+   "https://jobs.apple.com/en-us/details/200699831-0836/product-design-engineer-iphone?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699832-3543/rf-requirements-and-standards-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699832-3956/rf-requirements-and-standards-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699836-0836/product-design-engineer-iphone?team=HRDWR",
@@ -3097,6 +3099,7 @@
    "https://jobs.ashbyhq.com/cerebras/1c63f451-b4d1-44e4-a31a-8c0cd3045222",
    "https://jobs.ashbyhq.com/cerebras/1c8cdbc4-bd74-46df-9645-bb910eaa7a37",
    "https://jobs.ashbyhq.com/cerebras/1fd0045d-8469-4dc6-ab13-d4fd0bf26f8b",
+   "https://jobs.ashbyhq.com/cerebras/20b66465-eeb6-402c-9ea1-8b5dadf6587f",
    "https://jobs.ashbyhq.com/cerebras/21d6c775-3883-4983-beb1-d5cc7362fea0",
    "https://jobs.ashbyhq.com/cerebras/224566db-c2c9-4b81-9534-a9917ea1aaa6",
    "https://jobs.ashbyhq.com/cerebras/270407eb-1452-4a36-8f8c-7d64263eaa0a",
@@ -11550,6 +11553,7 @@
    "https://careers.qualcomm.com/careers/job/446722713486",
    "https://careers.qualcomm.com/careers/job/446722715027",
    "https://careers.qualcomm.com/careers/job/446722725745",
+   "https://careers.qualcomm.com/careers/job/446722725829",
    "https://careers.qualcomm.com/careers/job/446722727626",
    "https://careers.qualcomm.com/careers/job/446722728001"
   ],
@@ -14731,6 +14735,7 @@
    "https://jobs.apple.com/en-us/details/200692732-0157/software-development-engineer-test-retail-marcom-engineering?team=MLAI": "Software Development Engineer (Test), Retail & Marcom Engineering",
    "https://jobs.apple.com/en-us/details/200693146-6339/apple-channel-store-advisor-bremen?team=SLDEV": "Apple Channel Store Advisor, Bremen",
    "https://jobs.apple.com/en-us/details/200693178-0836/sr-optical-safety-engineer?team=HRDWR": "Sr. Optical Safety Engineer",
+   "https://jobs.apple.com/en-us/details/200693209-0836/manager-advanced-manufacturing-iphone?team=OPMFG": "Manager, Advanced Manufacturing - iPhone",
    "https://jobs.apple.com/en-us/details/200693245-0836/home-energy-software-engineer?team=SFTWR": "Home Energy Software Engineer",
    "https://jobs.apple.com/en-us/details/200693251-0836/dfm-pcba-engineer?team=OPMFG": "DFM PCBA Engineer",
    "https://jobs.apple.com/en-us/details/200693255-0157/dfm-pcba-engineer?team=OPMFG": "DFM PCBA Engineer",
@@ -15567,6 +15572,7 @@
    "https://jobs.apple.com/en-us/details/200699779-1319/affordability-executive-for-meta?team=SLDEV": "Affordability Executive for META",
    "https://jobs.apple.com/en-us/details/200699788-1874/apple-channel-store-advisor-lisbon?team=SLDEV": "Apple Channel Store Advisor, Lisbon",
    "https://jobs.apple.com/en-us/details/200699815-3715/livestream-functional-lead-retail-customer-care?team=CUST": "Livestream Functional Lead - Retail Customer Care",
+   "https://jobs.apple.com/en-us/details/200699831-0836/product-design-engineer-iphone?team=HRDWR": "Product Design Engineer - iPhone",
    "https://jobs.apple.com/en-us/details/200699832-3543/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
    "https://jobs.apple.com/en-us/details/200699832-3956/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
    "https://jobs.apple.com/en-us/details/200699836-0836/product-design-engineer-iphone?team=HRDWR": "Product Design Engineer - iPhone",
@@ -16251,6 +16257,7 @@
    "https://jobs.ashbyhq.com/cerebras/1c63f451-b4d1-44e4-a31a-8c0cd3045222": "Manager kernel software",
    "https://jobs.ashbyhq.com/cerebras/1c8cdbc4-bd74-46df-9645-bb910eaa7a37": "Software Engineer, GPU Inference",
    "https://jobs.ashbyhq.com/cerebras/1fd0045d-8469-4dc6-ab13-d4fd0bf26f8b": "Kernel Engineer",
+   "https://jobs.ashbyhq.com/cerebras/20b66465-eeb6-402c-9ea1-8b5dadf6587f": "Failure Analysis & Characterization Technician",
    "https://jobs.ashbyhq.com/cerebras/21d6c775-3883-4983-beb1-d5cc7362fea0": "Engineering Manager, Inference Router",
    "https://jobs.ashbyhq.com/cerebras/224566db-c2c9-4b81-9534-a9917ea1aaa6": "Cloud Quality Engineer",
    "https://jobs.ashbyhq.com/cerebras/270407eb-1452-4a36-8f8c-7d64263eaa0a": "Staff Kernel Optimzation Engineer",
@@ -24465,6 +24472,7 @@
    "https://careers.qualcomm.com/careers/job/446722713486": "Speech & Audio Research Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722715027": "Product Security Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446722725745": "Board Engineer, Sr Staff",
+   "https://careers.qualcomm.com/careers/job/446722725829": "Mechanical Engineer, Staff \u2013 Data Center",
    "https://careers.qualcomm.com/careers/job/446722727626": "DDRSS Systems Engineer",
    "https://careers.qualcomm.com/careers/job/446722728001": "DFT Engineer"
   },
