@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -585,6 +585,7 @@
    "https://careers.amd.com/careers-home/jobs/109425?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109458?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109491?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/109591?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109665?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109673?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/109675?lang=en-us",
@@ -918,6 +919,7 @@
    "https://global-external-amd.icims.com/jobs/108930/login",
    "https://global-external-amd.icims.com/jobs/109128/login",
    "https://global-external-amd.icims.com/jobs/109491/login",
+   "https://global-external-amd.icims.com/jobs/109591/login",
    "https://global-external-amd.icims.com/jobs/109665/login",
    "https://global-external-amd.icims.com/jobs/109673/login",
    "https://global-external-amd.icims.com/jobs/109675/login",
@@ -1416,6 +1418,7 @@
    "https://jobs.apple.com/en-us/details/200665950-0836/global-market-analyst-market-intelligence?team=CORSV",
    "https://jobs.apple.com/en-us/details/200668017-0836/battery-management-systems-electrical-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200668017-3543/battery-management-systems-electrical-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200668091-0836/system-silicon-engineering-program-manager-iphone?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200668131-3278/regional-supply-demand-planner-12-months-contract?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200668133-3278/regional-supply-demand-planner?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200670394-0836/emc-design-engineer?team=HRDWR",
@@ -2389,6 +2392,7 @@
    "https://jobs.apple.com/en-us/details/200699815-3715/livestream-functional-lead-retail-customer-care?team=CUST",
    "https://jobs.apple.com/en-us/details/200699832-3543/rf-requirements-and-standards-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699832-3956/rf-requirements-and-standards-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200699836-0836/product-design-engineer-iphone?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699839-3543/rf-requirements-and-standards-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699839-3956/rf-requirements-and-standards-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699848-0670/apple-arcade-content-acquisition-representative?team=SFTWR",
@@ -2403,7 +2407,9 @@
    "https://jobs.apple.com/en-us/details/200699881-3337/performance-qualification-engineer-pcc-release-engineering?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699887-3337/senior-software-engineer-llm-test-architect-private-cloud-compute?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699962-2459/product-manager-auction?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699962-3401/product-manager-auction?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -7322,6 +7328,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557079294",
    "https://apply.careers.microsoft.com/careers/job/1970393557079301",
    "https://apply.careers.microsoft.com/careers/job/1970393557079311",
+   "https://apply.careers.microsoft.com/careers/job/1970393557079313",
    "https://apply.careers.microsoft.com/careers/job/1970393557079314",
    "https://apply.careers.microsoft.com/careers/job/1970393557079316",
    "https://apply.careers.microsoft.com/careers/job/1970393557079322",
@@ -7677,6 +7684,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138204",
    "https://apply.careers.microsoft.com/careers/job/1970393557138208",
    "https://apply.careers.microsoft.com/careers/job/1970393557138230",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138243",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498",
    "https://apply.careers.microsoft.com/careers/job/1970393557138505"
@@ -10130,6 +10138,7 @@
    "https://careers.qualcomm.com/careers/job/446715119288",
    "https://careers.qualcomm.com/careers/job/446715135001",
    "https://careers.qualcomm.com/careers/job/446715135884",
+   "https://careers.qualcomm.com/careers/job/446715242982",
    "https://careers.qualcomm.com/careers/job/446715285777",
    "https://careers.qualcomm.com/careers/job/446715371689",
    "https://careers.qualcomm.com/careers/job/446715377165",
@@ -13783,6 +13792,7 @@
    "https://careers.amd.com/careers-home/jobs/109425?lang=en-us": "Advanced PPA Methodology Development Engineer",
    "https://careers.amd.com/careers-home/jobs/109458?lang=en-us": "AI/ML SW/HW CO-Design Lead",
    "https://careers.amd.com/careers-home/jobs/109491?lang=en-us": "Senior System/Test Validation Engineer",
+   "https://careers.amd.com/careers-home/jobs/109591?lang=en-us": "Director, Product Development Engineering",
    "https://careers.amd.com/careers-home/jobs/109665?lang=en-us": "IP Vertification Lead (Memory PHYs DDRPHY, HBMPHY , GDDRPHY)",
    "https://careers.amd.com/careers-home/jobs/109673?lang=en-us": "DFT-Verification Engineer",
    "https://careers.amd.com/careers-home/jobs/109675?lang=en-us": "DFT Architect - Lead",
@@ -14110,6 +14120,7 @@
    "https://global-external-amd.icims.com/jobs/108930/login": "Senior Staff SOC DFx Verification Engineer",
    "https://global-external-amd.icims.com/jobs/109128/login": "Analog Layout Engineer",
    "https://global-external-amd.icims.com/jobs/109491/login": "Senior System/Test Validation Engineer",
+   "https://global-external-amd.icims.com/jobs/109591/login": "Director, Product Development Engineering",
    "https://global-external-amd.icims.com/jobs/109665/login": "IP Vertification Lead (Memory PHYs DDRPHY, HBMPHY , GDDRPHY)",
    "https://global-external-amd.icims.com/jobs/109673/login": "DFT-Verification Engineer",
    "https://global-external-amd.icims.com/jobs/109675/login": "DFT Architect - Lead",
@@ -14601,6 +14612,7 @@
    "https://jobs.apple.com/en-us/details/200665950-0836/global-market-analyst-market-intelligence?team=CORSV": "Global Market Analyst, Market Intelligence",
    "https://jobs.apple.com/en-us/details/200668017-0836/battery-management-systems-electrical-engineer?team=HRDWR": "Battery Management Systems - Electrical Engineer",
    "https://jobs.apple.com/en-us/details/200668017-3543/battery-management-systems-electrical-engineer?team=HRDWR": "Battery Management Systems - Electrical Engineer",
+   "https://jobs.apple.com/en-us/details/200668091-0836/system-silicon-engineering-program-manager-iphone?team=HRDWR": "System Silicon Engineering Program Manager, iPhone",
    "https://jobs.apple.com/en-us/details/200668131-3278/regional-supply-demand-planner-12-months-contract?team=OPMFG": "Regional Supply Demand Planner (12 Months Contract)",
    "https://jobs.apple.com/en-us/details/200668133-3278/regional-supply-demand-planner?team=OPMFG": "Regional Supply/Demand Planner",
    "https://jobs.apple.com/en-us/details/200670394-0836/emc-design-engineer?team=HRDWR": "EMC Design Engineer",
@@ -15557,6 +15569,7 @@
    "https://jobs.apple.com/en-us/details/200699815-3715/livestream-functional-lead-retail-customer-care?team=CUST": "Livestream Functional Lead - Retail Customer Care",
    "https://jobs.apple.com/en-us/details/200699832-3543/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
    "https://jobs.apple.com/en-us/details/200699832-3956/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
+   "https://jobs.apple.com/en-us/details/200699836-0836/product-design-engineer-iphone?team=HRDWR": "Product Design Engineer - iPhone",
    "https://jobs.apple.com/en-us/details/200699839-3543/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
    "https://jobs.apple.com/en-us/details/200699839-3956/rf-requirements-and-standards-engineer?team=HRDWR": "RF Requirements and Standards Engineer",
    "https://jobs.apple.com/en-us/details/200699848-0670/apple-arcade-content-acquisition-representative?team=SFTWR": "Apple Arcade Content Acquisition Representative",
@@ -15571,7 +15584,9 @@
    "https://jobs.apple.com/en-us/details/200699881-3337/performance-qualification-engineer-pcc-release-engineering?team=SFTWR": "Performance Qualification Engineer, PCC Release Engineering",
    "https://jobs.apple.com/en-us/details/200699887-3337/senior-software-engineer-llm-test-architect-private-cloud-compute?team=SFTWR": "Senior Software Engineer, LLM Test Architect \u2014 Private Cloud Compute",
    "https://jobs.apple.com/en-us/details/200699891-3337/software-engineer-cloudos-services?team=SFTWR": "Software Engineer, cloudOS Services",
-   "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR": "Health Engineering Program Manager"
+   "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR": "Health Engineering Program Manager",
+   "https://jobs.apple.com/en-us/details/200699962-2459/product-manager-auction?team=SFTWR": "Product Manager - Auction",
+   "https://jobs.apple.com/en-us/details/200699962-3401/product-manager-auction?team=SFTWR": "Product Manager - Auction"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -20271,6 +20286,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557079294": "Senior Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557079301": "Senior Firmware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557079311": "AI Business Process Digital Specialist",
+   "https://apply.careers.microsoft.com/careers/job/1970393557079313": "Sr Cloud Solution Architect",
    "https://apply.careers.microsoft.com/careers/job/1970393557079314": "Senior Software Engineer - Agentic AI",
    "https://apply.careers.microsoft.com/careers/job/1970393557079316": "Data Center Technicians INTERN",
    "https://apply.careers.microsoft.com/careers/job/1970393557079322": "Sr. Client Director, Microsoft Advertising - Strategic - Germany",
@@ -20626,6 +20642,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138204": "Critical Environment Technician Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557138208": "Logistics Technician Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557138230": "Sr. Technical Program Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138243": "Sr Cloud Solution Architect - Analytics",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471": "Senior Physical Design Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138505": "Cloud Solution Architecture IC4"
@@ -23064,6 +23081,7 @@
    "https://careers.qualcomm.com/careers/job/446715119288": "SAT Planner, Senior",
    "https://careers.qualcomm.com/careers/job/446715135001": "HW SOC/ASIC Physical Design Engineer, Senior/Staff (US Citizenship Required)",
    "https://careers.qualcomm.com/careers/job/446715135884": "Director of Engineering for ML hardware design & Architecture",
+   "https://careers.qualcomm.com/careers/job/446715242982": "CPUSS Verification (Power Management), Staff/ Senior Staff",
    "https://careers.qualcomm.com/careers/job/446715285777": "Staff Software Engineer, Qualcomm AI Runtime",
    "https://careers.qualcomm.com/careers/job/446715371689": "System Performance Modeling Engineer",
    "https://careers.qualcomm.com/careers/job/446715377165": "ADT Lab Technician-Day shift/Night shift (Zhubei)",
