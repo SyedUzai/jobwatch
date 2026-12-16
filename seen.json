@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -9111,7 +9111,9 @@
    "893399329687",
    "893399329842",
    "893399329850",
+   "893399329857",
    "893399344079",
+   "893399351954",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -9564,6 +9566,7 @@
    "45729308-98e6-4104-8899-2392a76ddb2f",
    "45a0886d-a60d-4d5a-9afa-785a75042044",
    "460b4295-3803-4dda-983d-3b0fea0b0fc4",
+   "46703db4-6023-4ac6-93a8-22dc95009945",
    "46cd942e-2ec4-4998-b4e5-67811f16dafb",
    "4762783e-61e1-4d36-af1d-8dee3c5f70e2",
    "484da208-177b-4625-a490-01beb68bf63a",
@@ -11853,6 +11856,7 @@
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
    "https://ca-careers-rivian.icims.com/jobs/38791/login",
+   "https://ca-careers-rivian.icims.com/jobs/42229/login",
    "https://careers.rivian.com/careers-home/jobs/28786?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/30325?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/30810?lang=en-us&previousLocale=en-US",
@@ -12038,6 +12042,7 @@
    "https://careers.rivian.com/careers-home/jobs/41176?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41200?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41266?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/41302?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41333?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41344?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/41497?lang=en-us&previousLocale=en-US",
@@ -12052,6 +12057,8 @@
    "https://careers.rivian.com/careers-home/jobs/42058?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/42157?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/42192?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/42229?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/42786?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
    "https://sb-careers-rivian.icims.com/jobs/35800/login",
@@ -12236,6 +12243,7 @@
    "https://us-careers-rivian.icims.com/jobs/41176/login",
    "https://us-careers-rivian.icims.com/jobs/41200/login",
    "https://us-careers-rivian.icims.com/jobs/41266/login",
+   "https://us-careers-rivian.icims.com/jobs/41302/login",
    "https://us-careers-rivian.icims.com/jobs/41333/login",
    "https://us-careers-rivian.icims.com/jobs/41344/login",
    "https://us-careers-rivian.icims.com/jobs/41497/login",
@@ -12249,7 +12257,8 @@
    "https://us-careers-rivian.icims.com/jobs/41827/login",
    "https://us-careers-rivian.icims.com/jobs/42058/login",
    "https://us-careers-rivian.icims.com/jobs/42157/login",
-   "https://us-careers-rivian.icims.com/jobs/42192/login"
+   "https://us-careers-rivian.icims.com/jobs/42192/login",
+   "https://us-careers-rivian.icims.com/jobs/42786/login"
   ],
   "SambaNova": [
    "https://sambanova.ai/company/careers/job-openings"
@@ -22365,7 +22374,9 @@
    "893399329687": "Senior SoC Verification Engineer",
    "893399329842": "Senior AI Architect, Foundation Models and SoC Co-Design \u2013 Autonomous Vehicles",
    "893399329850": "Senior Design for Debug Architect and Methodology Engineer",
+   "893399329857": "Senior Silicon Validation Engineer",
    "893399344079": "Senior Design Engineer, Coherent High Speed Interconnect",
+   "893399351954": "Senior Solutions Architect, NVIS Ethernet Networking",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -22811,6 +22822,7 @@
    "45729308-98e6-4104-8899-2392a76ddb2f": "Ecosystem Startups, Account Director",
    "45a0886d-a60d-4d5a-9afa-785a75042044": "Sales and Partnerships",
    "460b4295-3803-4dda-983d-3b0fea0b0fc4": "Software Engineer, Habitat (Online Data)",
+   "46703db4-6023-4ac6-93a8-22dc95009945": "Software Engineer, Integrity Foundations - London",
    "46cd942e-2ec4-4998-b4e5-67811f16dafb": "Product Marketing Manager, Advertising",
    "4762783e-61e1-4d36-af1d-8dee3c5f70e2": "Applied AI Engineer - Tokyo",
    "484da208-177b-4625-a490-01beb68bf63a": "Strategic Finance Lead, GTM",
@@ -25068,6 +25080,7 @@
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
    "https://ca-careers-rivian.icims.com/jobs/38791/login": "Staff DevSecOps Engineer",
+   "https://ca-careers-rivian.icims.com/jobs/42229/login": "Sr. CAE Engineer - Seats Comfort & Whiplash",
    "https://careers.rivian.com/careers-home/jobs/28786?lang=en-us&previousLocale=en-US": "Sr. Cybersecurity Engineer",
    "https://careers.rivian.com/careers-home/jobs/30325?lang=en-us&previousLocale=en-US": "Sr. Staff ASIC Design Verification Engineer",
    "https://careers.rivian.com/careers-home/jobs/30810?lang=en-us&previousLocale=en-US": "Sr. Power Electronics Software Validation Engineer",
@@ -25245,6 +25258,7 @@
    "https://careers.rivian.com/careers-home/jobs/41176?lang=en-us&previousLocale=en-US": "Senior Manager, PD Finance",
    "https://careers.rivian.com/careers-home/jobs/41200?lang=en-us&previousLocale=en-US": "Senior Counsel, Sales and Service",
    "https://careers.rivian.com/careers-home/jobs/41266?lang=en-us&previousLocale=en-US": "UIUC Research Park Intern - Data Analytics Intern",
+   "https://careers.rivian.com/careers-home/jobs/41302?lang=en-us&previousLocale=en-US": "Manager, Marketing Technology",
    "https://careers.rivian.com/careers-home/jobs/41333?lang=en-us&previousLocale=en-US": "Sr. IT System Engineer",
    "https://careers.rivian.com/careers-home/jobs/41344?lang=en-us&previousLocale=en-US": "Sr. Administrative Assistant",
    "https://careers.rivian.com/careers-home/jobs/41497?lang=en-us&previousLocale=en-US": "Manager, Cloud Operations & Efficiency",
@@ -25259,6 +25273,8 @@
    "https://careers.rivian.com/careers-home/jobs/42058?lang=en-us&previousLocale=en-US": "Sr. Embedded Software Engineer, Charging & Energy",
    "https://careers.rivian.com/careers-home/jobs/42157?lang=en-us&previousLocale=en-US": "CNC Machinist III",
    "https://careers.rivian.com/careers-home/jobs/42192?lang=en-us&previousLocale=en-US": "Sr. Manufacturing Engineer - Drive Unit (Stator)",
+   "https://careers.rivian.com/careers-home/jobs/42229?lang=en-us&previousLocale=en-US": "Sr. CAE Engineer - Seats Comfort & Whiplash",
+   "https://careers.rivian.com/careers-home/jobs/42786?lang=en-us&previousLocale=en-US": "Lead Global Supply Manager - Construction",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
    "https://sb-careers-rivian.icims.com/jobs/35800/login": "Sr. Power Electronics Controls Engineer",
@@ -25435,6 +25451,7 @@
    "https://us-careers-rivian.icims.com/jobs/41176/login": "Senior Manager, PD Finance",
    "https://us-careers-rivian.icims.com/jobs/41200/login": "Senior Counsel, Sales and Service",
    "https://us-careers-rivian.icims.com/jobs/41266/login": "UIUC Research Park Intern - Data Analytics Intern",
+   "https://us-careers-rivian.icims.com/jobs/41302/login": "Manager, Marketing Technology",
    "https://us-careers-rivian.icims.com/jobs/41333/login": "Sr. IT System Engineer",
    "https://us-careers-rivian.icims.com/jobs/41344/login": "Sr. Administrative Assistant",
    "https://us-careers-rivian.icims.com/jobs/41497/login": "Manager, Cloud Operations & Efficiency",
@@ -25448,7 +25465,8 @@
    "https://us-careers-rivian.icims.com/jobs/41827/login": "Staff Technical Program Manager, Service Engineering",
    "https://us-careers-rivian.icims.com/jobs/42058/login": "Sr. Embedded Software Engineer, Charging & Energy",
    "https://us-careers-rivian.icims.com/jobs/42157/login": "CNC Machinist III",
-   "https://us-careers-rivian.icims.com/jobs/42192/login": "Sr. Manufacturing Engineer - Drive Unit (Stator)"
+   "https://us-careers-rivian.icims.com/jobs/42192/login": "Sr. Manufacturing Engineer - Drive Unit (Stator)",
+   "https://us-careers-rivian.icims.com/jobs/42786/login": "Lead Global Supply Manager - Construction"
   },
   "Samsung": {
    "/job/12100-Samsung-Blvd-Austin-TX-USA/C2C-Bonding-Engineer_R119383-1": "Hybrid C2C  - BEOL Module Integration Engineer",
