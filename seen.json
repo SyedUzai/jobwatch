@@ -1,8 +1,7 @@
 {
  "failures": {
-  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2415,7 +2414,8 @@
    "https://jobs.apple.com/en-us/details/200699942-3956/modem-system-test-engineer-wireless-technologies-and-ecosystems?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699962-2459/product-manager-auction?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200699962-3401/product-manager-auction?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200699962-3401/product-manager-auction?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200699991-0351/research-engineer-scientist-training-data-evaluation-apple-foundation-models?team=MLAI"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -11195,6 +11195,7 @@
    "https://careers.qualcomm.com/careers/job/446721996624",
    "https://careers.qualcomm.com/careers/job/446721996709",
    "https://careers.qualcomm.com/careers/job/446721996779",
+   "https://careers.qualcomm.com/careers/job/446721996786",
    "https://careers.qualcomm.com/careers/job/446721996787",
    "https://careers.qualcomm.com/careers/job/446721997186",
    "https://careers.qualcomm.com/careers/job/446721997561",
@@ -15612,7 +15613,8 @@
    "https://jobs.apple.com/en-us/details/200699942-3956/modem-system-test-engineer-wireless-technologies-and-ecosystems?team=SFTWR": "Modem System Test Engineer - Wireless Technologies and Ecosystems",
    "https://jobs.apple.com/en-us/details/200699947-3956/health-engineering-program-manager?team=SFTWR": "Health Engineering Program Manager",
    "https://jobs.apple.com/en-us/details/200699962-2459/product-manager-auction?team=SFTWR": "Product Manager - Auction",
-   "https://jobs.apple.com/en-us/details/200699962-3401/product-manager-auction?team=SFTWR": "Product Manager - Auction"
+   "https://jobs.apple.com/en-us/details/200699962-3401/product-manager-auction?team=SFTWR": "Product Manager - Auction",
+   "https://jobs.apple.com/en-us/details/200699991-0351/research-engineer-scientist-training-data-evaluation-apple-foundation-models?team=MLAI": "Research Engineer / Scientist - Training Data & Evaluation, Apple Foundation Models"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -15946,7 +15948,7 @@
    "/job/IND-Bangalore-Electronic-City---S1/Senior-Memory-Design-Engineer_R028099": "Senior Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/SoC-RTL-Design-and-Implementation-Engineer_R027845": "SoC RTL Design and Implementation Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Sr-Memory-Layout-Design-Engineer_R028242": "Sr. Memory Layout Design Engineer",
-   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff  Memory Design Engineer",
+   "/job/IND-Bangalore-Electronic-City---S1/Staff--Memory-Design-Engineer_R028098": "Staff Memory Design Engineer",
    "/job/IND-Bangalore-Electronic-City---S1/Staff-Engineer---Software-Development_R027965": "Staff Engineer \u2013 Software Development",
    "/job/IND-Hyderabad-115-IT-Park-Area/R---D-Software-Engineer_R027033": "R & D Software Engineer",
    "/job/IND-Hyderabad-115-IT-Park-Area/Senior-Application-Engineer_R027730": "Senior Application Engineer",
@@ -24137,6 +24139,7 @@
    "https://careers.qualcomm.com/careers/job/446721996624": "CPU Design Sr Staff Verification Eng / Mgr",
    "https://careers.qualcomm.com/careers/job/446721996709": "WiFi MAC Design - Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446721996779": "WLAN Networking - Principal Engineer",
+   "https://careers.qualcomm.com/careers/job/446721996786": "WLAN Software Network Engineer Senior Staff",
    "https://careers.qualcomm.com/careers/job/446721996787": "Wireless LAN WIFI Networking Senior Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446721997186": "Engineer",
    "https://careers.qualcomm.com/careers/job/446721997561": "ISP Design Engineer, up to Staff",
