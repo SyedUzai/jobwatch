@@ -1,7 +1,8 @@
 {
  "failures": {
+  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3094,6 +3095,7 @@
    "https://jobs.ashbyhq.com/cerebras/07120606-8ddb-43bd-8e79-453573c84760",
    "https://jobs.ashbyhq.com/cerebras/084b4552-7d3a-491b-87ff-92e195aa2ef2",
    "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
+   "https://jobs.ashbyhq.com/cerebras/08b0f578-35db-4e08-b0f0-b1dd6848fd63",
    "https://jobs.ashbyhq.com/cerebras/08ffd14b-cb60-4916-9946-735e49594308",
    "https://jobs.ashbyhq.com/cerebras/099d8b10-9bf1-4287-88ab-f9a3274f45e1",
    "https://jobs.ashbyhq.com/cerebras/0bdb4924-1e51-4139-a4e4-1e315f3a8eb4",
@@ -16279,6 +16281,7 @@
    "https://jobs.ashbyhq.com/cerebras/07120606-8ddb-43bd-8e79-453573c84760": "Infrastructure Engineer (Data Center Operations)",
    "https://jobs.ashbyhq.com/cerebras/084b4552-7d3a-491b-87ff-92e195aa2ef2": "Release Qualification Team Lead",
    "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b": "System Engineer Intern",
+   "https://jobs.ashbyhq.com/cerebras/08b0f578-35db-4e08-b0f0-b1dd6848fd63": "Principal Ops Planning TPM",
    "https://jobs.ashbyhq.com/cerebras/08ffd14b-cb60-4916-9946-735e49594308": "AI Inference Core - Senior SDET, Release Integration Testing",
    "https://jobs.ashbyhq.com/cerebras/099d8b10-9bf1-4287-88ab-f9a3274f45e1": "Physical Security Lead, Manufacturing Operations",
    "https://jobs.ashbyhq.com/cerebras/0bdb4924-1e51-4139-a4e4-1e315f3a8eb4": "Senior Manager, Production & Fleet Operations",
