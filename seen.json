@@ -1,6 +1,6 @@
 {
  "failures": {
-  "Apple": 3,
+  "Apple": 2,
   "SambaNova": 6,
   "Tesla": 6,
   "xAI": 6
@@ -240,6 +240,7 @@
    "https://careers-amd.icims.com/jobs/103386/login",
    "https://careers-amd.icims.com/jobs/103425/login",
    "https://careers-amd.icims.com/jobs/103452/login",
+   "https://careers-amd.icims.com/jobs/103815/login",
    "https://careers-amd.icims.com/jobs/103850/login",
    "https://careers-amd.icims.com/jobs/103853/login",
    "https://careers-amd.icims.com/jobs/103914/login",
@@ -502,6 +503,7 @@
    "https://careers.amd.com/careers-home/jobs/103685?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103688?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103689?lang=en-us",
+   "https://careers.amd.com/careers-home/jobs/103815?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103850?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103853?lang=en-us",
    "https://careers.amd.com/careers-home/jobs/103914?lang=en-us",
@@ -2505,7 +2507,10 @@
    "https://jobs.apple.com/en-us/details/200700404-1242/aiml-resident-audio-algorithms?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700430-0836/aiml-resident-siri-speech?team=MLAI",
-   "https://jobs.apple.com/en-us/details/200700440-3956/aiml-resident-cellular-software-aiml?team=MLAI"
+   "https://jobs.apple.com/en-us/details/200700440-3956/aiml-resident-cellular-software-aiml?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200700479-0157/senior-ai-shopping-strategist-conversational-experiences?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200700479-0836/senior-ai-shopping-strategist-conversational-experiences?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -11583,6 +11588,7 @@
    "https://careers.qualcomm.com/careers/job/446722038056",
    "https://careers.qualcomm.com/careers/job/446722038614",
    "https://careers.qualcomm.com/careers/job/446722039937",
+   "https://careers.qualcomm.com/careers/job/446722040241",
    "https://careers.qualcomm.com/careers/job/446722040772",
    "https://careers.qualcomm.com/careers/job/446722040795",
    "https://careers.qualcomm.com/careers/job/446722041052",
@@ -13903,6 +13909,7 @@
    "https://careers-amd.icims.com/jobs/103386/login": "Senior Engineering Manager, Customer Engineering \u2013 Embedded",
    "https://careers-amd.icims.com/jobs/103425/login": "Senior Manager, Enterprise AI Software GTM",
    "https://careers-amd.icims.com/jobs/103452/login": "Principal Software Development Engineer - LLM Inference & Performance",
+   "https://careers-amd.icims.com/jobs/103815/login": "Advanced Packaging Architect Engineer \u2014 Server Products",
    "https://careers-amd.icims.com/jobs/103850/login": "Principal Software Solutions Architect",
    "https://careers-amd.icims.com/jobs/103853/login": "Firmware Engineer",
    "https://careers-amd.icims.com/jobs/103914/login": "Fellow, Software Development Engineering",
@@ -14160,6 +14167,7 @@
    "https://careers.amd.com/careers-home/jobs/103685?lang=en-us": "MTS Silicon Design Engineer",
    "https://careers.amd.com/careers-home/jobs/103688?lang=en-us": "2027 Term 2 Internship - Core Complex (CCX) Diagnostic Test",
    "https://careers.amd.com/careers-home/jobs/103689?lang=en-us": "2027 Term 2 Internship - IC Design Exploration",
+   "https://careers.amd.com/careers-home/jobs/103815?lang=en-us": "Advanced Packaging Architect Engineer \u2014 Server Products",
    "https://careers.amd.com/careers-home/jobs/103850?lang=en-us": "Principal Software Solutions Architect",
    "https://careers.amd.com/careers-home/jobs/103853?lang=en-us": "Firmware Engineer",
    "https://careers.amd.com/careers-home/jobs/103914?lang=en-us": "Fellow, Software Development Engineering",
@@ -16133,7 +16141,10 @@
    "https://jobs.apple.com/en-us/details/200700404-1242/aiml-resident-audio-algorithms?team=MLAI": "AIML Resident - Audio Algorithms",
    "https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research?team=MLAI": "AIML Resident - Machine Learning Research",
    "https://jobs.apple.com/en-us/details/200700430-0836/aiml-resident-siri-speech?team=MLAI": "AIML Resident - Siri Speech",
-   "https://jobs.apple.com/en-us/details/200700440-3956/aiml-resident-cellular-software-aiml?team=MLAI": "AIML Resident - Cellular Software AIML"
+   "https://jobs.apple.com/en-us/details/200700440-3956/aiml-resident-cellular-software-aiml?team=MLAI": "AIML Resident - Cellular Software AIML",
+   "https://jobs.apple.com/en-us/details/200700479-0157/senior-ai-shopping-strategist-conversational-experiences?team=SLDEV": "Senior AI Shopping Strategist, Conversational Experiences",
+   "https://jobs.apple.com/en-us/details/200700479-0836/senior-ai-shopping-strategist-conversational-experiences?team=SLDEV": "Senior AI Shopping Strategist, Conversational Experiences",
+   "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV": "Solutions Manager, Apple Store Online Operations"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -24955,6 +24966,7 @@
    "https://careers.qualcomm.com/careers/job/446722038056": "Senior Director, Product Management - IoT Processors - Camera and Industrial",
    "https://careers.qualcomm.com/careers/job/446722038614": "FY27 Intern - Firmware Engineering Internship - Canada (16 months)",
    "https://careers.qualcomm.com/careers/job/446722039937": "Embedded Software Engineer, Senior",
+   "https://careers.qualcomm.com/careers/job/446722040241": "SoC Power Validation Engineer",
    "https://careers.qualcomm.com/careers/job/446722040772": "Advanced Node Technology Yield & Diagnostics Engineer \u2013 Senior Staff",
    "https://careers.qualcomm.com/careers/job/446722040795": "Senior Software Engineer, Android Platform / AOSP",
    "https://careers.qualcomm.com/careers/job/446722041052": "# Software Integration Engineer, AI Accelerators",
