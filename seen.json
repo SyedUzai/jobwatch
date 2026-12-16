@@ -1,7 +1,8 @@
 {
  "failures": {
+  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -7690,7 +7691,9 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138243",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498",
-   "https://apply.careers.microsoft.com/careers/job/1970393557138505"
+   "https://apply.careers.microsoft.com/careers/job/1970393557138505",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138833",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138956"
   ],
   "Nvidia": [
    "893375056870",
@@ -8883,6 +8886,8 @@
    "893399277987",
    "893399289338",
    "893399325871",
+   "893399327305",
+   "893399327333",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -11106,6 +11111,7 @@
    "https://careers.qualcomm.com/careers/job/446721757992",
    "https://careers.qualcomm.com/careers/job/446721766484",
    "https://careers.qualcomm.com/careers/job/446721769598",
+   "https://careers.qualcomm.com/careers/job/446721775071",
    "https://careers.qualcomm.com/careers/job/446721778201",
    "https://careers.qualcomm.com/careers/job/446721802536",
    "https://careers.qualcomm.com/careers/job/446721802563",
@@ -11555,7 +11561,8 @@
    "https://careers.qualcomm.com/careers/job/446722725745",
    "https://careers.qualcomm.com/careers/job/446722725829",
    "https://careers.qualcomm.com/careers/job/446722727626",
-   "https://careers.qualcomm.com/careers/job/446722728001"
+   "https://careers.qualcomm.com/careers/job/446722728001",
+   "https://careers.qualcomm.com/careers/job/446722728355"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -20652,7 +20659,9 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138243": "Sr Cloud Solution Architect - Analytics",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471": "Senior Physical Design Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498": "Software Engineer",
-   "https://apply.careers.microsoft.com/careers/job/1970393557138505": "Cloud Solution Architecture IC4"
+   "https://apply.careers.microsoft.com/careers/job/1970393557138505": "Cloud Solution Architecture IC4",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138833": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138956": "Senior Firmware Development Engineer (Modeling)"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -21841,6 +21850,8 @@
    "893399277987": "Software Engineer, DOCA Services Performance",
    "893399289338": "Principal System Software Engineer - Datacenter Power Management",
    "893399325871": "Principal Databases Infrastructure Engineer - IT Databases Foundation",
+   "893399327305": "AI Acceleration and Optimization Intern - 2027",
+   "893399327333": "Cluster Architecture and Deployment Engineer - DSX Delivery",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -24033,6 +24044,7 @@
    "https://careers.qualcomm.com/careers/job/446721757992": "CPU Design Verification Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446721766484": "Power Design Engineer, up to Staff",
    "https://careers.qualcomm.com/careers/job/446721769598": "Senior Facility Engineer (Electrical )",
+   "https://careers.qualcomm.com/careers/job/446721775071": "R&D \u2013 Mobile Agentic Systems SW Engineer",
    "https://careers.qualcomm.com/careers/job/446721778201": "Implementation Engineer, Sr",
    "https://careers.qualcomm.com/careers/job/446721802536": "Sr. Staff Hardware Design Engineer, Rack Scale - Team Lead (AI Data Center)",
    "https://careers.qualcomm.com/careers/job/446721802563": "Sr. Staff Hardware Design Engineer, AI Accelerators",
@@ -24474,7 +24486,8 @@
    "https://careers.qualcomm.com/careers/job/446722725745": "Board Engineer, Sr Staff",
    "https://careers.qualcomm.com/careers/job/446722725829": "Mechanical Engineer, Staff \u2013 Data Center",
    "https://careers.qualcomm.com/careers/job/446722727626": "DDRSS Systems Engineer",
-   "https://careers.qualcomm.com/careers/job/446722728001": "DFT Engineer"
+   "https://careers.qualcomm.com/careers/job/446722728001": "DFT Engineer",
+   "https://careers.qualcomm.com/careers/job/446722728355": "Packaging NPI Engineer, up to Sr. Staff"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
