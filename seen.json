@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1569,6 +1569,7 @@
    "https://jobs.apple.com/en-us/details/200689705-2114/platform-specialist-global-enterprise-accounts?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200690092-1052/site-reliability-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200690318-3715/failure-analysis-engineer-electrical-engineering?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200690336-6482/head-of-facilities-operations-north-asia?team=CORSV",
    "https://jobs.apple.com/en-us/details/200690366-1731/documentation-engineer-technical-writer-m-f-d-structured-authoring-dita-docbook?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200690368-1731/design-verification-engineer-for-cellular-baseband-m-f-d?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200690370-2114/site-reliability-engineer-london?team=SFTWR",
@@ -2532,7 +2533,9 @@
    "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV",
    "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200700543-3956/prototyping-and-fabrication-specialist?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200700543-3956/prototyping-and-fabrication-specialist?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200700635-0836/soc-dram-memory-subsystem-test-and-characterization-engineering-program-manager?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200700635-3543/soc-dram-memory-subsystem-test-and-characterization-engineering-program-manager?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -15307,6 +15310,7 @@
    "https://jobs.apple.com/en-us/details/200689705-2114/platform-specialist-global-enterprise-accounts?team=SLDEV": "Platform Specialist - Global Enterprise Accounts",
    "https://jobs.apple.com/en-us/details/200690092-1052/site-reliability-engineer?team=SFTWR": "Site Reliability Engineer",
    "https://jobs.apple.com/en-us/details/200690318-3715/failure-analysis-engineer-electrical-engineering?team=HRDWR": "Failure Analysis Engineer - Electrical Engineering",
+   "https://jobs.apple.com/en-us/details/200690336-6482/head-of-facilities-operations-north-asia?team=CORSV": "Head of Facilities Operations - North Asia",
    "https://jobs.apple.com/en-us/details/200690366-1731/documentation-engineer-technical-writer-m-f-d-structured-authoring-dita-docbook?team=HRDWR": "Documentation Engineer / Technical Writer (m/f/d) \u2013 Structured Authoring (DITA / DocBook)",
    "https://jobs.apple.com/en-us/details/200690368-1731/design-verification-engineer-for-cellular-baseband-m-f-d?team=HRDWR": "Design Verification Engineer for Cellular Baseband (m/f/d)",
    "https://jobs.apple.com/en-us/details/200690370-2114/site-reliability-engineer-london?team=SFTWR": "Site Reliability Engineer, London",
@@ -16255,7 +16259,9 @@
    "https://jobs.apple.com/en-us/details/200700501-0157/solutions-manager-apple-store-online-operations?team=SLDEV": "Solutions Manager, Apple Store Online Operations",
    "https://jobs.apple.com/en-us/details/200700502-0836/executive-assistant?team=CORSV": "Executive Assistant",
    "https://jobs.apple.com/en-us/details/200700503-0836/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR": "Software Development Engineer in Test, Full Stack, Creativity Apps",
-   "https://jobs.apple.com/en-us/details/200700543-3956/prototyping-and-fabrication-specialist?team=HRDWR": "Prototyping and Fabrication Specialist"
+   "https://jobs.apple.com/en-us/details/200700543-3956/prototyping-and-fabrication-specialist?team=HRDWR": "Prototyping and Fabrication Specialist",
+   "https://jobs.apple.com/en-us/details/200700635-0836/soc-dram-memory-subsystem-test-and-characterization-engineering-program-manager?team=HRDWR": "SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager",
+   "https://jobs.apple.com/en-us/details/200700635-3543/soc-dram-memory-subsystem-test-and-characterization-engineering-program-manager?team=HRDWR": "SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -26607,7 +26613,7 @@
    "7682770": "Administrative Business Partner",
    "7686010": "Tech Lead  Manager ML Optimization",
    "7698498": "Software Engineer, Machine Learning Tooling",
-   "7703602": "Senior Software Engineer, Machine Learning Performance",
+   "7703602": "Staff Software Engineer, Machine Learning Performance",
    "7719332": "Staff Machine Learning Engineer, TLM , Labeling Automation",
    "7733791": "Technical Program Manager, Systems Engineering",
    "7762871": "Group Product Manager, DevAI & Agentic Workflows",
