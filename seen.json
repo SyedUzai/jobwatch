@@ -2545,6 +2545,7 @@
    "https://jobs.apple.com/en-us/details/200700076-0321/advanced-manufacturing-engineer-product-operations?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200700083-1319/telco-account-executive-aim?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200700175-0836/product-manager-apple-store-online?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200700212-0579/retail-account-executive-south-africa?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200700355-0836/senior-software-engineer-ai-ml-compute-platform?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200700404-1242/aiml-resident-audio-algorithms?team=MLAI",
    "https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research?team=MLAI",
@@ -12226,7 +12227,8 @@
    "https://careers.qualcomm.com/careers/job/446722763848",
    "https://careers.qualcomm.com/careers/job/446722764720",
    "https://careers.qualcomm.com/careers/job/446722764732",
-   "https://careers.qualcomm.com/careers/job/446722771399"
+   "https://careers.qualcomm.com/careers/job/446722771399",
+   "https://careers.qualcomm.com/careers/job/446722778406"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -16455,6 +16457,7 @@
    "https://jobs.apple.com/en-us/details/200700076-0321/advanced-manufacturing-engineer-product-operations?team=OPMFG": "Advanced Manufacturing Engineer - Product Operations",
    "https://jobs.apple.com/en-us/details/200700083-1319/telco-account-executive-aim?team=SLDEV": "Telco Account Executive - AIM",
    "https://jobs.apple.com/en-us/details/200700175-0836/product-manager-apple-store-online?team=SLDEV": "Product Manager, Apple Store Online",
+   "https://jobs.apple.com/en-us/details/200700212-0579/retail-account-executive-south-africa?team=SLDEV": "Retail Account Executive - South Africa",
    "https://jobs.apple.com/en-us/details/200700355-0836/senior-software-engineer-ai-ml-compute-platform?team=SFTWR": "Senior Software Engineer, AI/ML Compute Platform",
    "https://jobs.apple.com/en-us/details/200700404-1242/aiml-resident-audio-algorithms?team=MLAI": "AIML Resident - Audio Algorithms",
    "https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research?team=MLAI": "AIML Resident - Machine Learning Research",
@@ -24632,7 +24635,7 @@
    "https://careers.qualcomm.com/careers/job/446719430900": "ASICS Design Engineer, Senior to Staff",
    "https://careers.qualcomm.com/careers/job/446719430952": "ASIC DV Engineer, Principal/Mgr",
    "https://careers.qualcomm.com/careers/job/446719430954": "ASIC Design Verification Engineer, up to Sr. Staff",
-   "https://careers.qualcomm.com/careers/job/446719433144": "Experienced DSP & AI Development Engineer - Hod HaSharon",
+   "https://careers.qualcomm.com/careers/job/446719433144": "DSP & AI Development Engineer - Hod HaSharon",
    "https://careers.qualcomm.com/careers/job/446719435810": "Linux Kernel / PCIe Software Engineer, Staff - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446719436460": "Staff Mixed-Signal Digital Design Engineer\u202f- Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446719438851": "Platform Engineer - IoT Camera System / Embedded Linux",
@@ -25874,7 +25877,8 @@
    "https://careers.qualcomm.com/careers/job/446722763848": "SoC Power Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722764720": "DSP Performance verification Engineer",
    "https://careers.qualcomm.com/careers/job/446722764732": "Module Supplier Quality Staff Engineer (SQE)",
-   "https://careers.qualcomm.com/careers/job/446722771399": "Linux Kernel and Virtualization Engineer, Staff"
+   "https://careers.qualcomm.com/careers/job/446722771399": "Linux Kernel and Virtualization Engineer, Staff",
+   "https://careers.qualcomm.com/careers/job/446722778406": "Display ASIC Design and Implementation Engineer (Sr to Staff )"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
