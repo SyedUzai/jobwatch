@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -4203,6 +4203,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/139439628514927302-software-engineer-iii-infrastructure-google-cloud-security-and-privacy",
    "https://www.google.com/about/careers/applications/jobs/results/139513157784609478-senior-software-engineer-infrastructure-google-cloud-business-platforms",
    "https://www.google.com/about/careers/applications/jobs/results/139516370420146886-senior-research-engineer-machine-learning-geminiapp-personalization",
+   "https://www.google.com/about/careers/applications/jobs/results/139608513574773446-junior-cad-engineer-university-graduate-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/139619748403913414-senior-silicon-validation-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/139622284313666246-software-engineer-bigquery-core-lakehouse",
    "https://www.google.com/about/careers/applications/jobs/results/139644065166566086-senior-soc-test-engineer-google-cloud",
@@ -9287,6 +9288,7 @@
    "893399358774",
    "893399359081",
    "893399359279",
+   "893399361340",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -13166,6 +13168,7 @@
    "5324520007",
    "5324902007",
    "5326577007",
+   "5327009007",
    "5327994007",
    "5328011007",
    "5329018007"
@@ -17718,6 +17721,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/127898875800232646-staff-silicon-validation-engineer": "Staff Silicon Validation Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/127906283545076422-silicon-engineering-manager-emir-and-power-grid-aiml": "Silicon Engineering Manager, EMIR and Power Grid, AI/ML",
    "https://www.google.com/about/careers/applications/jobs/results/127931847190422214-senior-staff-software-engineer-netsoft-design-google-global-infrastructure": "Senior Staff Software Engineer, NetSoft Design, Google Global Infrastructure",
+   "https://www.google.com/about/careers/applications/jobs/results/127950560631366342-silicon-engineer-phd-university-graduate-2027-start": "Silicon Engineer, PhD, University Graduate, 2027 Start",
    "https://www.google.com/about/careers/applications/jobs/results/127964514711675590-software-engineer-iii-networking-google-cloud": "Software Engineer III, Networking, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/127965694384841414-forward-deployed-engineer-iii-generative-ai-google-cloud": "Forward Deployed Engineer III, Generative AI, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/128027874069226182-technical-program-manager-manufacturing-test-google-beam": "Technical Program Manager, Manufacturing Test, Google Beam",
@@ -17889,6 +17893,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/139439628514927302-software-engineer-iii-infrastructure-google-cloud-security-and-privacy": "Software Engineer III, Infrastructure, Google Cloud Security and Privacy",
    "https://www.google.com/about/careers/applications/jobs/results/139513157784609478-senior-software-engineer-infrastructure-google-cloud-business-platforms": "Senior Software Engineer, Infrastructure, Google Cloud Business Platforms",
    "https://www.google.com/about/careers/applications/jobs/results/139516370420146886-senior-research-engineer-machine-learning-geminiapp-personalization": "Senior Research Engineer, Machine Learning, GeminiApp Personalization",
+   "https://www.google.com/about/careers/applications/jobs/results/139608513574773446-junior-cad-engineer-university-graduate-google-cloud": "Junior CAD Engineer, University Graduate, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/139619748403913414-senior-silicon-validation-engineer-google-cloud": "Senior Silicon Validation Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/139622284313666246-software-engineer-bigquery-core-lakehouse": "Software Engineer, BigQuery Core Lakehouse",
    "https://www.google.com/about/careers/applications/jobs/results/139644065166566086-senior-soc-test-engineer-google-cloud": "Senior SoC Test Engineer, Google Cloud",
@@ -22819,6 +22824,7 @@
    "893399358774": "Advanced Cooling Research Intern, Data Center Engineering - Summer 2027",
    "893399359081": "Senior SMT Engineer",
    "893399359279": "Senior SMT Engineer",
+   "893399361340": "Senior Software Test Developer Engineer",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -26611,6 +26617,7 @@
    "5324520007": "Senior Linux Platform Engineer, RISC-V",
    "5324902007": "RTL Engineer, Die-to-Die Link Layer",
    "5326577007": "Sr. Engineer, Mechanical ",
+   "5327009007": "Infrastructure Operations Engineer / SRE",
    "5327994007": "Senior Recruiter, Early Talent",
    "5328011007": "Staff Technical Program Manager, Cloud Platform",
    "5329018007": "Staff Infrastructure Engineer, IT - Contractor"
