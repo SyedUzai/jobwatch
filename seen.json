@@ -1,11 +1,9 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
-  "Marvell": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2552,6 +2550,8 @@
    "https://jobs.apple.com/en-us/details/200699895-3337/staff-software-engineer-evaluation-data-and-analytics-ai-evaluation-platform?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699901-0836/wireless-rf-compliance-validation-engineer-sar-mpe?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699901-3760/wireless-rf-compliance-validation-engineer-sar-mpe?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200699902-0836/wireless-rf-compliance-systems-engineer-sar-mpe?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200699902-3760/wireless-rf-compliance-systems-engineer-sar-mpe?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200699908-4170/aiml-machine-learning-engineer-foundation-model-post-training?team=MLAI",
    "https://jobs.apple.com/en-us/details/200699911-3337/ase-observability-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200699911-3337/ase-observability-software-engineer?team=SFTWR",
@@ -2606,7 +2606,8 @@
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701105-0836/platform-engineer-security-platform-architecture-team?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI"
+   "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200701285-0836/camera-embedded-software-engineer?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -4713,6 +4714,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/87466277013988038-creator-partnerships-lead",
    "https://www.google.com/about/careers/applications/jobs/results/87578263991263942-senior-software-developer-google-workspace-full-stack-web-development",
    "https://www.google.com/about/careers/applications/jobs/results/87659863001178822-staff-software-engineer-embedded-systems-sonic",
+   "https://www.google.com/about/careers/applications/jobs/results/87691074528518854-product-manager-shopping-on-gemini",
    "https://www.google.com/about/careers/applications/jobs/results/87706583655424710-research-scientist-optical-engineering-neutral-atoms-quantum-ai",
    "https://www.google.com/about/careers/applications/jobs/results/87748430595531462-senior-staff-software-engineer-search-platforms-genai-content",
    "https://www.google.com/about/careers/applications/jobs/results/87749530107159238-forward-deployed-engineer-iii-data-cloud-google-cloud",
@@ -16630,6 +16632,8 @@
    "https://jobs.apple.com/en-us/details/200699895-3337/staff-software-engineer-evaluation-data-and-analytics-ai-evaluation-platform?team=SFTWR": "Staff Software Engineer, Evaluation Data and Analytics - AI Evaluation Platform",
    "https://jobs.apple.com/en-us/details/200699901-0836/wireless-rf-compliance-validation-engineer-sar-mpe?team=HRDWR": "Wireless RF Compliance Validation Engineer (SAR/MPE)",
    "https://jobs.apple.com/en-us/details/200699901-3760/wireless-rf-compliance-validation-engineer-sar-mpe?team=HRDWR": "Wireless RF Compliance Validation Engineer (SAR/MPE)",
+   "https://jobs.apple.com/en-us/details/200699902-0836/wireless-rf-compliance-systems-engineer-sar-mpe?team=HRDWR": "Wireless RF Compliance Systems Engineer (SAR/MPE)",
+   "https://jobs.apple.com/en-us/details/200699902-3760/wireless-rf-compliance-systems-engineer-sar-mpe?team=HRDWR": "Wireless RF Compliance Systems Engineer (SAR/MPE)",
    "https://jobs.apple.com/en-us/details/200699908-4170/aiml-machine-learning-engineer-foundation-model-post-training?team=MLAI": "AIML - Machine Learning Engineer - Foundation Model, Post-Training",
    "https://jobs.apple.com/en-us/details/200699911-3337/ase-observability-engineer?team=SFTWR": "ASE Observability Engineer",
    "https://jobs.apple.com/en-us/details/200699911-3337/ase-observability-software-engineer?team=SFTWR": "ASE Observability - Software Engineer",
@@ -16684,7 +16688,8 @@
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR": "Platform Engineer - Security (Platform Architecture Team)",
    "https://jobs.apple.com/en-us/details/200701105-0836/platform-engineer-security-platform-architecture-team?team=HRDWR": "Platform Engineer - Security (Platform Architecture Team)",
    "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR": "Software Engineer, System Services & Daemons, Core OS",
-   "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI": "Sr. Machine Learning Engineer, Siri Global"
+   "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI": "Sr. Machine Learning Engineer, Siri Global",
+   "https://jobs.apple.com/en-us/details/200701285-0836/camera-embedded-software-engineer?team=HRDWR": "Camera Embedded Software Engineer"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -18691,6 +18696,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/87463651715228358-advanced-packaging-development-engineer-quantum-ai": "Advanced Packaging Development Engineer, Quantum AI",
    "https://www.google.com/about/careers/applications/jobs/results/87578263991263942-senior-software-developer-google-workspace-full-stack-web-development": "Senior Software Developer, Google Workspace, Full Stack Web Development",
    "https://www.google.com/about/careers/applications/jobs/results/87659863001178822-staff-software-engineer-embedded-systems-sonic": "Staff Software Engineer, Embedded Systems (SONIC)",
+   "https://www.google.com/about/careers/applications/jobs/results/87691074528518854-product-manager-shopping-on-gemini": "Product Manager, Shopping on Gemini",
    "https://www.google.com/about/careers/applications/jobs/results/87706583655424710-research-scientist-optical-engineering-neutral-atoms-quantum-ai": "Research Scientist, Optical Engineering Neutral Atoms, Quantum AI",
    "https://www.google.com/about/careers/applications/jobs/results/87748430595531462-senior-staff-software-engineer-search-platforms-genai-content": "Senior Staff Software Engineer, Search Platforms, GenAI Content",
    "https://www.google.com/about/careers/applications/jobs/results/87749530107159238-forward-deployed-engineer-iii-data-cloud-google-cloud": "Forward Deployed Engineer III, Data Cloud, Google Cloud",
@@ -24165,7 +24171,7 @@
    "916fa6f6-f441-43c6-9769-27e4bf0b2cc9": " Value Engineer - San Francisco",
    "919b3666-14c2-4c70-b28c-7a49fedc418e": "Product Designer, Advertiser Experiences",
    "91cf75be-a3c6-4f39-9623-f72186fd8553": "Commissioning Project Lead, Data Center Delivery",
-   "923b8689-b5e6-4fb7-a08a-9c6f375c499d": "Manufacturing & Quality Engineer, Manufacturing Processes",
+   "923b8689-b5e6-4fb7-a08a-9c6f375c499d": "Manufacturing & Quality Engineer, Manufacturing Engineer Processes",
    "923eebc8-5591-4057-892f-5825de1a5460": "Senior HR Business Partner",
    "92427d56-1621-4662-b71e-c1166f51e5ed": "Applied Scientist, Life Sciences - Genomics",
    "9248eab6-74e0-4940-98eb-ca09b17da532": "Software Engineer, AI accelerator Runtime",
