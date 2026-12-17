@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -4905,6 +4905,7 @@
    "/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
    "/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0290000",
    "/job/Costa-Rica-San-Jose/Software-Asset-Management-Analyst_JR0289754",
+   "/job/Costa-Rica-San-Jose/Systems-and-Solutions-Engineer_JR0289558",
    "/job/Defect-Metrology-Engineer_JR0284843",
    "/job/Emulation-Design-Engineer_JR0289734",
    "/job/Forward-Deployed-Engineer-Agentic-AI_JR0289535-1",
@@ -18609,6 +18610,7 @@
    "/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989": "Software Application Development Engineer",
    "/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0290000": "Software Application Development Engineer",
    "/job/Costa-Rica-San-Jose/Software-Asset-Management-Analyst_JR0289754": "Software Asset Management Analyst",
+   "/job/Costa-Rica-San-Jose/Systems-and-Solutions-Engineer_JR0289558": "Systems and Solutions Engineer",
    "/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)",
    "/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
    "/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1": "AI Model Optimization Engineer",
