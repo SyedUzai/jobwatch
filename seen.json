@@ -1,7 +1,6 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -4054,6 +4053,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/127416688411845318-staff-design-engineer-edge-ai-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/127589984973529798-staff-software-engineer-data-engineering-search",
    "https://www.google.com/about/careers/applications/jobs/results/127616559009931974-technical-program-manager-iii",
+   "https://www.google.com/about/careers/applications/jobs/results/127699347725787846-senior-software-engineer-embedded-systemsfirmware",
    "https://www.google.com/about/careers/applications/jobs/results/127897174993183430-physical-design-lead-tpu-asic",
    "https://www.google.com/about/careers/applications/jobs/results/127898875800232646-staff-silicon-validation-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/127906283545076422-silicon-engineering-manager-emir-and-power-grid-aiml",
@@ -4364,6 +4364,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/72657761548018374-senior-staff-software-engineer-aiml-genai-google-cloud-ai",
    "https://www.google.com/about/careers/applications/jobs/results/72733563157390022-senior-software-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/72746628447904454-staff-software-engineer-google-cloud-compute-performance",
+   "https://www.google.com/about/careers/applications/jobs/results/72795234592793286-cable-landing-site-operations-lead",
    "https://www.google.com/about/careers/applications/jobs/results/72845773472965318-global-industry-manager-ai-search-and-travel-ads-online-travel-agency-english",
    "https://www.google.com/about/careers/applications/jobs/results/72845773472965318-global-industry-manager-ai-search-travel-english",
    "https://www.google.com/about/careers/applications/jobs/results/72855872014820038-senior-ux-engineer",
@@ -9367,6 +9368,7 @@
    "893399359279",
    "893399361340",
    "893399364667",
+   "893399370765",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -17872,6 +17874,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/127244477403144902-product-solutions-engineer-measurement-english-spanish": "Product Solutions Engineer, Measurement (English, Spanish)",
    "https://www.google.com/about/careers/applications/jobs/results/127416688411845318-staff-design-engineer-edge-ai-google-cloud": "Staff Design Engineer, Edge AI, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/127589984973529798-staff-software-engineer-data-engineering-search": "Staff Software Engineer, Data Engineering, Search",
+   "https://www.google.com/about/careers/applications/jobs/results/127699347725787846-senior-software-engineer-embedded-systemsfirmware": "Senior Software Engineer, Embedded Systems/Firmware",
    "https://www.google.com/about/careers/applications/jobs/results/127897174993183430-physical-design-lead-tpu-asic": "Physical Design Lead, TPU, ASIC",
    "https://www.google.com/about/careers/applications/jobs/results/127898875800232646-staff-silicon-validation-engineer": "Staff Silicon Validation Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/127906283545076422-silicon-engineering-manager-emir-and-power-grid-aiml": "Silicon Engineering Manager, EMIR and Power Grid, AI/ML",
@@ -18162,6 +18165,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/72657761548018374-senior-staff-software-engineer-aiml-genai-google-cloud-ai": "Senior Staff Software Engineer, AI/ML GenAI, Google Cloud AI",
    "https://www.google.com/about/careers/applications/jobs/results/72733563157390022-senior-software-engineer": "Senior Software Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/72746628447904454-staff-software-engineer-google-cloud-compute-performance": "Staff Software Engineer, Google Cloud Compute, Performance",
+   "https://www.google.com/about/careers/applications/jobs/results/72795234592793286-cable-landing-site-operations-lead": "Cable Landing Site Operations Lead",
    "https://www.google.com/about/careers/applications/jobs/results/72845773472965318-global-industry-manager-ai-search-and-travel-ads-online-travel-agency-english": "Global Industry Manager, AI Search and Travel Ads, Online Travel Agency (English)",
    "https://www.google.com/about/careers/applications/jobs/results/72845773472965318-global-industry-manager-ai-search-travel-english": "Global Industry Manager, AI Search, Travel (English)",
    "https://www.google.com/about/careers/applications/jobs/results/72855872014820038-senior-ux-engineer": "Senior UX Engineer",
@@ -23019,6 +23023,7 @@
    "893399359279": "Senior SMT Engineer",
    "893399361340": "Senior Software Test Developer Engineer",
    "893399364667": "Physical Design Backend Engineer",
+   "893399370765": "Product Hardware Engineer",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -27631,7 +27636,6 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
