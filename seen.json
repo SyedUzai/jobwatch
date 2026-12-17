@@ -1,10 +1,9 @@
 {
  "failures": {
   "AMD": 6,
-  "Marvell": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 4,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2604,7 +2603,8 @@
    "https://jobs.apple.com/en-us/details/200700950-2974/us-business-pro?team=APPST",
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701105-0836/platform-engineer-security-platform-architecture-team?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -4523,6 +4523,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/77401101686448838-staff-software-engineer-tpu-performance",
    "https://www.google.com/about/careers/applications/jobs/results/77458101271175878-software-engineer-spanner-data-protection-infra-spanner",
    "https://www.google.com/about/careers/applications/jobs/results/77522073735307974-senior-staff-software-engineer-infrastructure",
+   "https://www.google.com/about/careers/applications/jobs/results/77628344111112902-group-product-manager-ai-finops-and-model-routing",
    "https://www.google.com/about/careers/applications/jobs/results/77665290493534918-staff-software-engineer-drivers-and-systems-engineering",
    "https://www.google.com/about/careers/applications/jobs/results/77673605550219974-forward-deployed-engineer-iii-data-cloud-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/77675214015472326-data-center-operations-manager-custom-search-configuration-service-deployments",
@@ -8213,6 +8214,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557134640",
    "https://apply.careers.microsoft.com/careers/job/1970393557135086",
    "https://apply.careers.microsoft.com/careers/job/1970393557135091",
+   "https://apply.careers.microsoft.com/careers/job/1970393557135118",
    "https://apply.careers.microsoft.com/careers/job/1970393557135653",
    "https://apply.careers.microsoft.com/careers/job/1970393557135709",
    "https://apply.careers.microsoft.com/careers/job/1970393557136317",
@@ -16673,7 +16675,8 @@
    "https://jobs.apple.com/en-us/details/200700950-2974/us-business-pro?team=APPST": "US-Business Pro",
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR": "Platform Engineer - Security (Platform Architecture Team)",
    "https://jobs.apple.com/en-us/details/200701105-0836/platform-engineer-security-platform-architecture-team?team=HRDWR": "Platform Engineer - Security (Platform Architecture Team)",
-   "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR": "Software Engineer, System Services & Daemons, Core OS"
+   "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR": "Software Engineer, System Services & Daemons, Core OS",
+   "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI": "Sr. Machine Learning Engineer, Siri Global"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -18504,6 +18507,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/77401101686448838-staff-software-engineer-tpu-performance": "Staff Software Engineer, TPU, Performance",
    "https://www.google.com/about/careers/applications/jobs/results/77458101271175878-software-engineer-spanner-data-protection-infra-spanner": "Software Engineer, Spanner Data Protection, Infra Spanner",
    "https://www.google.com/about/careers/applications/jobs/results/77522073735307974-senior-staff-software-engineer-infrastructure": "Senior Staff Software Engineer, Infrastructure",
+   "https://www.google.com/about/careers/applications/jobs/results/77628344111112902-group-product-manager-ai-finops-and-model-routing": "Group Product Manager, AI FinOps and Model Routing",
    "https://www.google.com/about/careers/applications/jobs/results/77665290493534918-staff-software-engineer-drivers-and-systems-engineering": "Staff Software Engineer, Drivers and Systems Engineering",
    "https://www.google.com/about/careers/applications/jobs/results/77673605550219974-forward-deployed-engineer-iii-data-cloud-google-cloud": "Forward Deployed Engineer III, Data Cloud, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/77675214015472326-data-center-operations-manager-custom-search-configuration-service-deployments": "Data Center Operations Manager, Custom Search Configuration Service Deployments",
@@ -22062,6 +22066,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557134640": "Senior/ Principal Security Operations Engineer - Red Team",
    "https://apply.careers.microsoft.com/careers/job/1970393557135086": "Senior Data Center Technician",
    "https://apply.careers.microsoft.com/careers/job/1970393557135091": "Logistics / Warehouse Technician",
+   "https://apply.careers.microsoft.com/careers/job/1970393557135118": "Software Engineer 2 - Azure DevOps",
    "https://apply.careers.microsoft.com/careers/job/1970393557135653": "Principal Software Engineering",
    "https://apply.careers.microsoft.com/careers/job/1970393557135709": "SoC Integration Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557136317": "Director America's Lease, Risk Management",
@@ -27544,7 +27549,7 @@
    "8327902": "Market Operations Lead - Germany",
    "8327904": "Market Operations Lead- Spain ",
    "8328913": "Escalation Manager, Event Response Team; \u30a8\u30b9\u30ab\u30ec\u30fc\u30b7\u30e7\u30f3 \u30de\u30cd\u30fc\u30b8\u30e3\u30fc\u3001\u30a4\u30d9\u30f3\u30c8\u5bfe\u5fdc\u30c1\u30fc\u30e0",
-   "8329325": "Safety Assurance Manager / \u5b89\u5168\u6027\u4fdd\u8a3c\u30de\u30cd\u30fc\u30b8\u30e3\u30fc ",
+   "8329325": "Operations Safety and Readiness Manager / \u904b\u7528\u5b89\u5168\u30fb\u6e96\u5099\u30de\u30cd\u30fc\u30b8\u30e3\u30fc",
    "8329360": "Operations Rider-Only Readiness Manager, Japan / \u30e9\u30a4\u30c0\u30fc \u30aa\u30f3\u30ea\u30fc\uff08\u5b8c\u5168\u7121\u4eba\u904b\u8ee2\uff09\u904b\u7528\u6e96\u5099\u30de\u30cd\u30fc\u30b8\u30e3\u30fc\uff08\u30aa\u30da\u30ec\u30fc\u30b7\u30e7\u30f3\u90e8\u9580\u3001\u65e5\u672c\uff09",
    "8329369": "Certified Operations Manager - Autonomous Vehicle Operations / \u904b\u884c\u7ba1\u7406\u8cac\u4efb\u8005\uff08\u6709\u8cc7\u683c\u8005\uff09 - \u81ea\u5f8b\u8d70\u884c\u8eca\u4e21\u306e\u904b\u884c ",
    "8334474": "System Disruption Manager",
