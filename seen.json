@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -4577,6 +4578,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/82903264030270150-senior-cpu-design-verification-engineer-gcpu",
    "https://www.google.com/about/careers/applications/jobs/results/82908435170894534-data-center-facilities-technician-mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/82927011978191558-it-infrastructure-engineer-ii-technicien-systmes-et-rseaux",
+   "https://www.google.com/about/careers/applications/jobs/results/82962624773268166-senior-software-engineer-applied-ai-research",
    "https://www.google.com/about/careers/applications/jobs/results/82989677698523846-senior-software-engineer-machine-learning-applied-ai",
    "https://www.google.com/about/careers/applications/jobs/results/83004925906166470-corporate-development-deal-lead-emea-associate-english",
    "https://www.google.com/about/careers/applications/jobs/results/83004925906166470-corporate-devevelopment-deal-lead-international-emea-associate-english",
@@ -10884,6 +10886,7 @@
    "https://careers.qualcomm.com/careers/job/446718680365",
    "https://careers.qualcomm.com/careers/job/446718686256",
    "https://careers.qualcomm.com/careers/job/446718689387",
+   "https://careers.qualcomm.com/careers/job/446718691843",
    "https://careers.qualcomm.com/careers/job/446718708169",
    "https://careers.qualcomm.com/careers/job/446718710590",
    "https://careers.qualcomm.com/careers/job/446718710615",
@@ -18398,6 +18401,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/82903264030270150-senior-cpu-design-verification-engineer-gcpu": "Senior CPU Design Verification Engineer, gCPU",
    "https://www.google.com/about/careers/applications/jobs/results/82908435170894534-data-center-facilities-technician-mechanical": "Data Center Facilities Technician, Mechanical",
    "https://www.google.com/about/careers/applications/jobs/results/82927011978191558-it-infrastructure-engineer-ii-technicien-systmes-et-rseaux": "IT Infrastructure Engineer II (Technicien Syst\u00e8mes et R\u00e9seaux)",
+   "https://www.google.com/about/careers/applications/jobs/results/82962624773268166-senior-software-engineer-applied-ai-research": "Senior Software Engineer, Applied AI Research",
    "https://www.google.com/about/careers/applications/jobs/results/83004925906166470-corporate-development-deal-lead-emea-associate-english": "Corporate Development Deal Lead, EMEA Associate (English)",
    "https://www.google.com/about/careers/applications/jobs/results/83004925906166470-corporate-devevelopment-deal-lead-international-emea-associate-english": "Corporate Devevelopment Deal Lead, International EMEA Associate (English)",
    "https://www.google.com/about/careers/applications/jobs/results/83016616807146182-senior-technical-program-manager-global-server-operations-networking-tech-lead": "Senior Technical Program Manager, Global Server Operations, Networking Tech Lead",
@@ -24559,6 +24563,7 @@
    "https://careers.qualcomm.com/careers/job/446718680365": "Senior Staff Software Engineer/Architect - Runtime Engineer",
    "https://careers.qualcomm.com/careers/job/446718686256": "Computer Vision System Engineer",
    "https://careers.qualcomm.com/careers/job/446718689387": "Sourcing Manager, IT",
+   "https://careers.qualcomm.com/careers/job/446718691843": "DC Char ATE Test Engineer, up to Sr.",
    "https://careers.qualcomm.com/careers/job/446718708169": "Digital Product Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446718710590": "GPU Research Engineer",
    "https://careers.qualcomm.com/careers/job/446718710615": "CPU Microarchitect/RTL design Engineer, Senior/Staff - Cork, Ireland",
