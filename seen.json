@@ -1,6 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2579,6 +2580,7 @@
    "https://careers.arm.com/job/austin/regional-lab-manager-us/33099/104596347392",
    "https://careers.arm.com/job/austin/senior-ai-platform-engineer/33099/95251267648",
    "https://careers.arm.com/job/austin/senior-ai-specialist/33099/101871613744",
+   "https://careers.arm.com/job/austin/senior-cpu-verification-software-engineer/33099/104721995136",
    "https://careers.arm.com/job/austin/senior-director-soc-infrastructure-design-and-integration/33099/103695680432",
    "https://careers.arm.com/job/austin/senior-director-technical-program-management-post-silicon/33099/95355304640",
    "https://careers.arm.com/job/austin/senior-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -9400,6 +9402,8 @@
    "893399361340",
    "893399364667",
    "893399370765",
+   "893399377734",
+   "893399377738",
    "893399377981",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
@@ -16503,6 +16507,7 @@
    "https://careers.arm.com/job/austin/regional-lab-manager-us/33099/104596347392": "Regional Lab Manager - US",
    "https://careers.arm.com/job/austin/senior-ai-platform-engineer/33099/95251267648": "Senior AI Platform Engineer",
    "https://careers.arm.com/job/austin/senior-ai-specialist/33099/101871613744": "Senior AI Specialist",
+   "https://careers.arm.com/job/austin/senior-cpu-verification-software-engineer/33099/104721995136": "Senior CPU Verification Software Engineer",
    "https://careers.arm.com/job/austin/senior-director-soc-infrastructure-design-and-integration/33099/103695680432": "Senior Director, SoC Infrastructure Design & Integration",
    "https://careers.arm.com/job/austin/senior-director-technical-program-management-post-silicon/33099/95355304640": "Senior Director, Technical Program Management (Post Silicon)",
    "https://careers.arm.com/job/austin/senior-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Senior Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -23101,6 +23106,8 @@
    "893399361340": "Senior Software Test Developer Engineer",
    "893399364667": "Physical Design Backend Engineer",
    "893399370765": "Product Hardware Engineer",
+   "893399377734": "Senior Software Engineer, DOCA",
+   "893399377738": "Senior Manufacturing Development Engineer - Thermal",
    "893399377981": "Senior PCB Fab Supplier and Quality Engineer",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
