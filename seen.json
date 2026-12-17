@@ -1,7 +1,7 @@
 {
  "failures": {
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -9264,6 +9264,7 @@
    "893399358316",
    "893399358702",
    "893399358714",
+   "893399358774",
    "893399359081",
    "893399359279",
    "https://jobs.nvidia.com/careers/job/893382379753",
@@ -22762,6 +22763,7 @@
    "893399358316": "Senior Supplier Quality Engineer",
    "893399358702": "Systems Software Engineer - Autonomous Vehicles",
    "893399358714": "Principal System Software Engineer - Performance",
+   "893399358774": "Advanced Cooling Research Intern, Data Center Engineering - Summer 2027",
    "893399359081": "Senior SMT Engineer",
    "893399359279": "Senior SMT Engineer",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
