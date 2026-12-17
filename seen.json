@@ -1,9 +1,9 @@
 {
  "failures": {
-  "AMD": 1,
-  "Rivian": 1,
+  "AMD": 2,
+  "Rivian": 2,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5857,6 +5857,7 @@
    "/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571",
    "/job/Irvine-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605398",
    "/job/Irvine-CA/Senior-Financial-Analyst_2602744",
+   "/job/Irvine-CA/Senior-Hardware---Silicon-Validation-Engineer_2605682",
    "/job/Irvine-CA/Senior-Staff-Design-Verification-Engineer---PCIE-CXL-Sub-System_2605401",
    "/job/Irvine-CA/Senior-Staff-Digital-Design-Engineer_2603133-1",
    "/job/Irvine-CA/Senior-Staff-Test-Development-Engineer_2602976",
@@ -5912,6 +5913,7 @@
    "/job/Santa-Clara-CA/Firmware-Engineer_2604966",
    "/job/Santa-Clara-CA/Global-Service-Delivery-Senior-Staff-Specialist_2605592",
    "/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1",
+   "/job/Santa-Clara-CA/Hardware---Silicon-Validation-Principal-Engineer_2605739",
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968",
    "/job/Santa-Clara-CA/Indirect-Procurement-Intern--MBA-MS---Summer-2027_2603814-1",
    "/job/Santa-Clara-CA/Lab-Management-and-Test-Engineer--with-DevOps-Growth-Opportunity-_2605484",
@@ -10178,6 +10180,7 @@
    "848c5e55-422c-4797-add4-22e0e6511a47",
    "850a0f1b-26ed-462e-9236-22c9f09aa03c",
    "85feb543-f234-4db3-9d9c-a6fb195ddc19",
+   "86d99884-5e88-4a65-ae17-8ec10971b8a0",
    "872ca3d0-c8c0-4585-9a34-7f9ed6b4dbf9",
    "87989505-81e5-4513-bba0-5f00bb064216",
    "87e5f8c3-3337-480a-9db2-e4cef5db909b",
@@ -13378,6 +13381,7 @@
    "5327009007",
    "5327994007",
    "5328011007",
+   "5328900007",
    "5329018007"
   ],
   "Waymo": [
@@ -19663,6 +19667,7 @@
    "/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571": "AMS CAD Engineer Intern",
    "/job/Irvine-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605398": "Principal ASIC Design Engineer - PCIe/CXL",
    "/job/Irvine-CA/Senior-Financial-Analyst_2602744": "Senior Financial Analyst",
+   "/job/Irvine-CA/Senior-Hardware---Silicon-Validation-Engineer_2605682": "Senior Hardware & Silicon Validation Engineer",
    "/job/Irvine-CA/Senior-Staff-Design-Verification-Engineer---PCIE-CXL-Sub-System_2605401": "Senior Staff Design Verification Engineer \u2013 PCIE/CXL Sub-System",
    "/job/Irvine-CA/Senior-Staff-Digital-Design-Engineer_2603133-1": "Senior Staff Digital Design Engineer",
    "/job/Irvine-CA/Senior-Staff-Test-Development-Engineer_2602976": "Senior Staff ATE Test Development Engineer (Advantest 93K)",
@@ -19712,6 +19717,7 @@
    "/job/Santa-Clara-CA/Firmware-Engineer_2604966": "Firmware Engineer",
    "/job/Santa-Clara-CA/Global-Service-Delivery-Senior-Staff-Specialist_2605592": "Global Service Delivery Senior Staff Specialist",
    "/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1": "Hardware & Design Verification Intern, BS - Summer 2027",
+   "/job/Santa-Clara-CA/Hardware---Silicon-Validation-Principal-Engineer_2605739": "Hardware & Silicon Validation Principal Engineer",
    "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": "Hardware Design Engineer",
    "/job/Santa-Clara-CA/Indirect-Procurement-Intern--MBA-MS---Summer-2027_2603814-1": "Indirect Procurement Intern, MBA/MS - Summer 2027",
    "/job/Santa-Clara-CA/Lab-Management-and-Test-Engineer--with-DevOps-Growth-Opportunity-_2605484": "Lab Management and Test Engineer (with DevOps Growth Opportunity)",
@@ -23910,6 +23916,7 @@
    "848c5e55-422c-4797-add4-22e0e6511a47": "Accounting Manager",
    "850a0f1b-26ed-462e-9236-22c9f09aa03c": "Europe Trade Compliance Lead",
    "85feb543-f234-4db3-9d9c-a6fb195ddc19": "Dedicated Support Engineer - Singapore",
+   "86d99884-5e88-4a65-ae17-8ec10971b8a0": "Partner Sales and Development Manager",
    "87989505-81e5-4513-bba0-5f00bb064216": "Applied AI Engineer, Partner - AWS",
    "87e5f8c3-3337-480a-9db2-e4cef5db909b": "Host Systems Software Engineer",
    "87e74756-24cf-44c7-b850-cebc6c6022ea": "Marketing Coordinator, TBPN",
@@ -27032,6 +27039,7 @@
    "5327009007": "Infrastructure Operations Engineer / SRE",
    "5327994007": "Senior Recruiter, Early Talent",
    "5328011007": "Staff Technical Program Manager, Cloud Platform",
+   "5328900007": "Engineer, Product ",
    "5329018007": "Staff Infrastructure Engineer, IT - Contractor"
   },
   "Waymo": {
