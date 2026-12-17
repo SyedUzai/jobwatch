@@ -1,7 +1,8 @@
 {
  "failures": {
+  "Apple": 1,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -3119,6 +3120,7 @@
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R027780-4",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R027781-2",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R027782",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R028357",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-Design---Power-Integrity-Engineer_R027928",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-Design-Engineer_R027509",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-Design-Engineer_R027927",
@@ -9744,6 +9746,7 @@
    "500c16b5-26ca-46be-9280-abbfff3b5c2b",
    "502fcf97-75b2-4e54-9957-a29cee8eb1ca",
    "503e4d0c-b4cb-44f2-83b1-02ff7af0870a",
+   "508164ae-7c60-4aec-bcc8-fca4db95c840",
    "50d89082-42a3-42ca-93f5-2110b87a3be6",
    "50f842ee-dcd1-4570-a9b6-bf52a9a1ad31",
    "513e213c-2cb1-40d2-950d-3919ff5a68b5",
@@ -12023,6 +12026,7 @@
    "https://careers.qualcomm.com/careers/job/446722750711",
    "https://careers.qualcomm.com/careers/job/446722753469",
    "https://careers.qualcomm.com/careers/job/446722755976",
+   "https://careers.qualcomm.com/careers/job/446722756004",
    "https://careers.qualcomm.com/careers/job/446722756012"
   ],
   "Rivian": [
@@ -12241,6 +12245,7 @@
    "https://careers.rivian.com/careers-home/jobs/42227?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/42229?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/42786?lang=en-us&previousLocale=en-US",
+   "https://careers.rivian.com/careers-home/jobs/42916?lang=en-us&previousLocale=en-US",
    "https://careers.rivian.com/careers-home/jobs/42917?lang=en-us&previousLocale=en-US",
    "https://mx-careers-rivian.icims.com/jobs/37273/login",
    "https://sb-careers-rivian.icims.com/jobs/31332/login",
@@ -12452,6 +12457,7 @@
    "https://us-careers-rivian.icims.com/jobs/42192/login",
    "https://us-careers-rivian.icims.com/jobs/42227/login",
    "https://us-careers-rivian.icims.com/jobs/42786/login",
+   "https://us-careers-rivian.icims.com/jobs/42916/login",
    "https://us-careers-rivian.icims.com/jobs/42917/login"
   ],
   "SambaNova": [
@@ -16797,6 +16803,7 @@
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R027780-4": "ASIC DFT Engineer",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R027781-2": "ASIC DFT Engineer",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R027782": "ASIC DFT Engineer",
+   "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-DFT-Engineer_R028357": "ASIC DFT Engineer",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-Design---Power-Integrity-Engineer_R027928": "ASIC Design - Power Integrity Engineer",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-Design-Engineer_R027509": "ASIC Design Engineer",
    "/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/ASIC-Design-Engineer_R027927": "ASIC Design Engineer",
@@ -23210,6 +23217,7 @@
    "500c16b5-26ca-46be-9280-abbfff3b5c2b": "Trusted Access Lead, Critical Harm Operations",
    "502fcf97-75b2-4e54-9957-a29cee8eb1ca": "Applied AI Engineer, Startups (Mandarin-speaking)",
    "503e4d0c-b4cb-44f2-83b1-02ff7af0870a": "Sales Manager, Global Ads Solutions - Technology",
+   "508164ae-7c60-4aec-bcc8-fca4db95c840": "Manufacturing & Quality Engineer, PCBA",
    "50d89082-42a3-42ca-93f5-2110b87a3be6": "Incident Commander, Detection & Response - APAC",
    "50f842ee-dcd1-4570-a9b6-bf52a9a1ad31": "Applied AI Delivery Lead",
    "513e213c-2cb1-40d2-950d-3919ff5a68b5": "GTM Strategy & Operations, Sales Programs",
@@ -25457,6 +25465,7 @@
    "https://careers.qualcomm.com/careers/job/446722750711": "Systems Engineer - Chipset Power, Director",
    "https://careers.qualcomm.com/careers/job/446722753469": "Senior Embedded Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722755976": "Principal Firmware Engineer",
+   "https://careers.qualcomm.com/careers/job/446722756004": "Digital ASIC Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722756012": "Support Engineer"
   },
   "Rivian": {
@@ -25667,6 +25676,7 @@
    "https://careers.rivian.com/careers-home/jobs/42227?lang=en-us&previousLocale=en-US": "Lead Product Designer, Design Systems (Hybrid)",
    "https://careers.rivian.com/careers-home/jobs/42229?lang=en-us&previousLocale=en-US": "Sr. CAE Engineer - Seats Comfort & Whiplash",
    "https://careers.rivian.com/careers-home/jobs/42786?lang=en-us&previousLocale=en-US": "Lead Global Supply Manager - Construction",
+   "https://careers.rivian.com/careers-home/jobs/42916?lang=en-us&previousLocale=en-US": "Sr. Field Service Technician, Night Shift - Caledonia, MI",
    "https://careers.rivian.com/careers-home/jobs/42917?lang=en-us&previousLocale=en-US": "Sr. Field Service Technician - Caledonia, MI",
    "https://mx-careers-rivian.icims.com/jobs/37273/login": "Senior Supplier Development, Industrialization & Quality Engineer - Seats & Safety",
    "https://sb-careers-rivian.icims.com/jobs/31332/login": "Staff Software Engineer, Charging",
@@ -25870,6 +25880,7 @@
    "https://us-careers-rivian.icims.com/jobs/42192/login": "Sr. Manufacturing Engineer - Drive Unit (Stator)",
    "https://us-careers-rivian.icims.com/jobs/42227/login": "Lead Product Designer, Design Systems (Hybrid)",
    "https://us-careers-rivian.icims.com/jobs/42786/login": "Lead Global Supply Manager - Construction",
+   "https://us-careers-rivian.icims.com/jobs/42916/login": "Sr. Field Service Technician, Night Shift - Caledonia, MI",
    "https://us-careers-rivian.icims.com/jobs/42917/login": "Sr. Field Service Technician - Caledonia, MI"
   },
   "Samsung": {
@@ -27274,6 +27285,7 @@
  "version": 2,
  "warned": {
   "SambaNova": true,
+  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
