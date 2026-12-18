@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Samsung": 6,
@@ -2623,6 +2622,7 @@
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701105-0836/platform-engineer-security-platform-architecture-team?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701108-0836/secure-systems-engineer-platform-architecture?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200701119-0836/physical-design-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI",
    "https://jobs.apple.com/en-us/details/200701285-0836/camera-embedded-software-engineer?team=HRDWR",
@@ -2630,7 +2630,9 @@
    "https://jobs.apple.com/en-us/details/200701342-3577/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200701363-0157/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200701363-3337/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200701401-0836/iphone-hardware-system-design-electrical-engineer?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200701401-0836/iphone-hardware-system-design-electrical-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200701424-3760/sram-circuit-design-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200701471-2638/us-business-pro?team=APPST"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -8291,6 +8293,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138350",
    "https://apply.careers.microsoft.com/careers/job/1970393557138351",
    "https://apply.careers.microsoft.com/careers/job/1970393557138354",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138424",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498",
    "https://apply.careers.microsoft.com/careers/job/1970393557138505",
@@ -16763,6 +16766,7 @@
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR": "Platform Engineer - Security (Platform Architecture Team)",
    "https://jobs.apple.com/en-us/details/200701105-0836/platform-engineer-security-platform-architecture-team?team=HRDWR": "Platform Engineer - Security (Platform Architecture Team)",
    "https://jobs.apple.com/en-us/details/200701108-0836/secure-systems-engineer-platform-architecture?team=HRDWR": "Secure Systems Engineer - Platform Architecture",
+   "https://jobs.apple.com/en-us/details/200701119-0836/physical-design-engineer?team=HRDWR": "Physical Design Engineer",
    "https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR": "Software Engineer, System Services & Daemons, Core OS",
    "https://jobs.apple.com/en-us/details/200701159-3337/sr-machine-learning-engineer-siri-global?team=MLAI": "Sr. Machine Learning Engineer, Siri Global",
    "https://jobs.apple.com/en-us/details/200701285-0836/camera-embedded-software-engineer?team=HRDWR": "Camera Embedded Software Engineer",
@@ -16770,7 +16774,9 @@
    "https://jobs.apple.com/en-us/details/200701342-3577/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR": "Platform Supply Planner, Cloud Infrastructure Business Operations",
    "https://jobs.apple.com/en-us/details/200701363-0157/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR": "Platform Supply Planner, Cloud Infrastructure Business Operations",
    "https://jobs.apple.com/en-us/details/200701363-3337/platform-supply-planner-cloud-infrastructure-business-operations?team=SFTWR": "Platform Supply Planner, Cloud Infrastructure Business Operations",
-   "https://jobs.apple.com/en-us/details/200701401-0836/iphone-hardware-system-design-electrical-engineer?team=HRDWR": "iPhone Hardware System Design Electrical Engineer"
+   "https://jobs.apple.com/en-us/details/200701401-0836/iphone-hardware-system-design-electrical-engineer?team=HRDWR": "iPhone Hardware System Design Electrical Engineer",
+   "https://jobs.apple.com/en-us/details/200701424-3760/sram-circuit-design-engineer?team=HRDWR": "SRAM Circuit Design Engineer",
+   "https://jobs.apple.com/en-us/details/200701471-2638/us-business-pro?team=APPST": "US-Business Pro"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -22211,6 +22217,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557138350": "Sr Cloud Solution Architecture-CTJ-TS/SCI",
    "https://apply.careers.microsoft.com/careers/job/1970393557138351": "Sr Cloud Solution Architecture-CTJ-TS/SCI",
    "https://apply.careers.microsoft.com/careers/job/1970393557138354": "Senior Manufacturing Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557138424": "CE Lease Operation Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557138471": "Senior Physical Design Verification Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138498": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557138505": "Cloud Solution Architecture IC4",
@@ -27379,7 +27386,7 @@
    "5322917007": "Staff Engineer, Diagnostics Development ",
    "5324520007": "Senior Linux Platform Engineer, RISC-V",
    "5324902007": "RTL Engineer, Die-to-Die Link Layer",
-   "5326577007": "Sr. Engineer, Mechanical ",
+   "5326577007": "Staff Engineer, Mechanical ",
    "5327009007": "Infrastructure Operations Engineer / SRE",
    "5327994007": "Senior Recruiter, Early Talent",
    "5328011007": "Staff Technical Program Manager, Cloud Platform",
