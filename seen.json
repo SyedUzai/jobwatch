@@ -1,9 +1,10 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5648,6 +5649,7 @@
    "/job/US-Oregon-Hillsboro/ORAP-Module-Equipment-Technician--Night-Shift_JR0288376-1",
    "/job/US-Oregon-Hillsboro/ORAP-Module-Equipment-Technician_JR0289437",
    "/job/US-Oregon-Hillsboro/Platform-Hardware-Design-Engineer_JR0287109",
+   "/job/US-Oregon-Hillsboro/Pre-Silicon-Verification-Engineer_JR0287850",
    "/job/US-Oregon-Hillsboro/Principal-Engineer--SOC-Performance-Architecture_JR0283992",
    "/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029-new-2027_JR0288083",
    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer---Defect-Metrology_JR0288558",
@@ -9977,6 +9979,7 @@
    "35e650c8-f5a1-470e-82e0-f5366afddfc8",
    "362a91cc-8e64-4922-a650-68161de60daa",
    "366523fa-d193-468d-8126-71c207694559",
+   "36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
    "36c8356d-b7eb-4aef-b0f5-3a3f3f8dfc5a",
    "36fdedc4-7ffc-44b4-bac7-71cc194e4c35",
    "37ee9010-079f-4932-9fc9-45cd9372b6dd",
@@ -12454,7 +12457,8 @@
    "https://careers.qualcomm.com/careers/job/446722764732",
    "https://careers.qualcomm.com/careers/job/446722771399",
    "https://careers.qualcomm.com/careers/job/446722778406",
-   "https://careers.qualcomm.com/careers/job/446722787694"
+   "https://careers.qualcomm.com/careers/job/446722787694",
+   "https://careers.qualcomm.com/careers/job/446722793262"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -19634,6 +19638,7 @@
    "/job/US-Oregon-Hillsboro/ORAP-Module-Equipment-Technician--Night-Shift_JR0288376-1": "ORAP Module Equipment Technician, Night Shift",
    "/job/US-Oregon-Hillsboro/ORAP-Module-Equipment-Technician_JR0289437": "ORAP Module Equipment Technician",
    "/job/US-Oregon-Hillsboro/Platform-Hardware-Design-Engineer_JR0287109": "Platform Hardware Design Engineer",
+   "/job/US-Oregon-Hillsboro/Pre-Silicon-Verification-Engineer_JR0287850": "Pre-Silicon Verification Engineer",
    "/job/US-Oregon-Hillsboro/Principal-Engineer--SOC-Performance-Architecture_JR0283992": "Principal Engineer, SOC Performance Architecture",
    "/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029-new-2027_JR0288083": "Process Integ and Yield Eng PhD Intern Grade 029 new 2027",
    "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer---Defect-Metrology_JR0288558": "Process Integration Development Engineer - Defect Metrology",
@@ -23883,6 +23888,7 @@
    "35e650c8-f5a1-470e-82e0-f5366afddfc8": "Client Partner, Ads Solutions - Telco",
    "362a91cc-8e64-4922-a650-68161de60daa": "Support Delivery Lead, Government",
    "366523fa-d193-468d-8126-71c207694559": "Talent Operations Automation Lead",
+   "36a746ab-66a6-4f3e-b164-3ca8fa9e0658": "Senior Counsel, AI Product",
    "36c8356d-b7eb-4aef-b0f5-3a3f3f8dfc5a": "Manager, Senior Support Engineering",
    "36fdedc4-7ffc-44b4-bac7-71cc194e4c35": "Applied AI Architect, Large Enterprise",
    "37ee9010-079f-4932-9fc9-45cd9372b6dd": "Engineering Manager, Model Experimentation Platform",
@@ -25627,6 +25633,7 @@
    "https://careers.qualcomm.com/careers/job/446721330861": "SVE Validation framework and QA Engineer",
    "https://careers.qualcomm.com/careers/job/446721330863": "System Validation Engineer (AI Accelerator Platform)",
    "https://careers.qualcomm.com/careers/job/446721330866": "System Validation Lead, Staff (AI Accelerator Platform)",
+   "https://careers.qualcomm.com/careers/job/446721331002": "Graphics System/Silicon Validation Engineer",
    "https://careers.qualcomm.com/careers/job/446721332822": "Associate Engineer \u2013 CAD AI/ML",
    "https://careers.qualcomm.com/careers/job/446721333161": "Automotive SOC Product Development and Test Engineer, Senior / Staff (Test Program Owner)",
    "https://careers.qualcomm.com/careers/job/446721334587": "Senior/Staff AI Model Optimization Architect (Hsinchu/Taipei)",
@@ -26328,7 +26335,8 @@
    "https://careers.qualcomm.com/careers/job/446722764732": "Module Supplier Quality Staff Engineer (SQE)",
    "https://careers.qualcomm.com/careers/job/446722771399": "Linux Kernel and Virtualization Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446722778406": "Display ASIC Design and Implementation Engineer (Sr to Staff )",
-   "https://careers.qualcomm.com/careers/job/446722787694": "AI Software Development Engineer"
+   "https://careers.qualcomm.com/careers/job/446722787694": "AI Software Development Engineer",
+   "https://careers.qualcomm.com/careers/job/446722793262": "Sr Staff Radio Frequency Hardware Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
