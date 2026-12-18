@@ -1,6 +1,7 @@
 {
  "failures": {
   "AMD": 6,
+  "Intel": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Samsung": 6,
@@ -2389,6 +2390,7 @@
    "https://jobs.apple.com/en-us/details/200698948-0836/silicon-prototyping-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200698950-3278/apple-ads-field-marketer-apac?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200698951-0836/silicon-prototyping-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200698955-6587/service-team-manager-retail-customer-care?team=CUST",
    "https://jobs.apple.com/en-us/details/200698961-6482/afs-b-e-business-development-program-management-japan?team=CORSV",
    "https://jobs.apple.com/en-us/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200698989-3749/soc-physical-design-engineer-pnr?team=HRDWR",
@@ -16533,6 +16535,7 @@
    "https://jobs.apple.com/en-us/details/200698948-0836/silicon-prototyping-engineer?team=HRDWR": "Silicon Prototyping Engineer",
    "https://jobs.apple.com/en-us/details/200698950-3278/apple-ads-field-marketer-apac?team=SLDEV": "Apple Ads - Field Marketer, APAC",
    "https://jobs.apple.com/en-us/details/200698951-0836/silicon-prototyping-engineer?team=HRDWR": "Silicon Prototyping Engineer",
+   "https://jobs.apple.com/en-us/details/200698955-6587/service-team-manager-retail-customer-care?team=CUST": "Service Team Manager, Retail Customer Care",
    "https://jobs.apple.com/en-us/details/200698961-6482/afs-b-e-business-development-program-management-japan?team=CORSV": "AFS B&E Business Development & Program Management \u2013 Japan",
    "https://jobs.apple.com/en-us/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR": "Java Full Stack Developer - AiDP",
    "https://jobs.apple.com/en-us/details/200698989-3749/soc-physical-design-engineer-pnr?team=HRDWR": "SoC Physical Design Engineer, PnR",
