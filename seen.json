@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -8326,6 +8326,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139323",
    "https://apply.careers.microsoft.com/careers/job/1970393557139336",
    "https://apply.careers.microsoft.com/careers/job/1970393557139491",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139522",
    "https://apply.careers.microsoft.com/careers/job/1970393557139810"
   ],
   "Nvidia": [
@@ -22257,6 +22258,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139323": "Senior Construction Project Management",
    "https://apply.careers.microsoft.com/careers/job/1970393557139336": "Senior Customer Solution Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557139491": "Principal Software Development Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139522": "Sourcing and Contract Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557139810": "Principal Software Engineer"
   },
   "Nvidia": {
