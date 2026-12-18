@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2630,6 +2630,7 @@
    "https://jobs.apple.com/en-us/details/200700703-1052/fullstack-engineer-enterprise-business-apps?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200700828-1319/pos-ops-executive-aim?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200700950-2974/us-business-pro?team=APPST",
+   "https://jobs.apple.com/en-us/details/200701006-3956/senior-infrastructure-intelligence-analyst-infrastructure-services?team=CORSV",
    "https://jobs.apple.com/en-us/details/200701019-3337/senior-site-reliability-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200701054-3337/analytics-quality-tools-automation-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR",
@@ -2649,7 +2650,9 @@
    "https://jobs.apple.com/en-us/details/200701450-3278/project-manager-automation-apple-store-online-user-acceptance-testing-uat?team=CORSV",
    "https://jobs.apple.com/en-us/details/200701471-2638/us-business-pro?team=APPST",
    "https://jobs.apple.com/en-us/details/200701586-2114/senior-software-engineer-payments?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200701681-1251/internship-data-science-and-evaluation-methods-siri-agentic-evaluation?team=MLAI"
+   "https://jobs.apple.com/en-us/details/200701681-1251/internship-data-science-and-evaluation-methods-siri-agentic-evaluation?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200701690-0836/senior-architect-apple-ads?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200701690-2459/senior-architect-apple-ads?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -16942,6 +16945,7 @@
    "https://jobs.apple.com/en-us/details/200700703-1052/fullstack-engineer-enterprise-business-apps?team=SFTWR": "Fullstack Engineer - Enterprise Business Apps",
    "https://jobs.apple.com/en-us/details/200700828-1319/pos-ops-executive-aim?team=SLDEV": "POS Ops Executive - AIM",
    "https://jobs.apple.com/en-us/details/200700950-2974/us-business-pro?team=APPST": "US-Business Pro",
+   "https://jobs.apple.com/en-us/details/200701006-3956/senior-infrastructure-intelligence-analyst-infrastructure-services?team=CORSV": "Senior Infrastructure Intelligence Analyst, Infrastructure Services",
    "https://jobs.apple.com/en-us/details/200701019-3337/senior-site-reliability-engineer?team=SFTWR": "Senior Site Reliability Engineer",
    "https://jobs.apple.com/en-us/details/200701054-3337/analytics-quality-tools-automation-engineer?team=SFTWR": "Analytics Quality, Tools & Automation Engineer",
    "https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR": "Platform Engineer - Security (Platform Architecture Team)",
@@ -16961,7 +16965,9 @@
    "https://jobs.apple.com/en-us/details/200701450-3278/project-manager-automation-apple-store-online-user-acceptance-testing-uat?team=CORSV": "Project Manager, Automation - Apple Store Online User Acceptance Testing (UAT)",
    "https://jobs.apple.com/en-us/details/200701471-2638/us-business-pro?team=APPST": "US-Business Pro",
    "https://jobs.apple.com/en-us/details/200701586-2114/senior-software-engineer-payments?team=SFTWR": "Senior Software Engineer, Payments",
-   "https://jobs.apple.com/en-us/details/200701681-1251/internship-data-science-and-evaluation-methods-siri-agentic-evaluation?team=MLAI": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation"
+   "https://jobs.apple.com/en-us/details/200701681-1251/internship-data-science-and-evaluation-methods-siri-agentic-evaluation?team=MLAI": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+   "https://jobs.apple.com/en-us/details/200701690-0836/senior-architect-apple-ads?team=SFTWR": "Senior Architect - Apple Ads",
+   "https://jobs.apple.com/en-us/details/200701690-2459/senior-architect-apple-ads?team=SFTWR": "Senior Architect - Apple Ads"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
