@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 5,
+  "Samsung": 6,
   "Tesla": 6,
   "xAI": 6
  },
@@ -8535,6 +8535,12 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140520",
    "https://apply.careers.microsoft.com/careers/job/1970393557140529",
    "https://apply.careers.microsoft.com/careers/job/1970393557140545",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140547",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140551",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140552",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140555",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140570",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140571",
    "https://apply.careers.microsoft.com/careers/job/1970393557140572"
   ],
   "Nvidia": [
@@ -11944,6 +11950,7 @@
    "https://careers.qualcomm.com/careers/job/446721208524",
    "https://careers.qualcomm.com/careers/job/446721208901",
    "https://careers.qualcomm.com/careers/job/446721212936",
+   "https://careers.qualcomm.com/careers/job/446721213505",
    "https://careers.qualcomm.com/careers/job/446721217993",
    "https://careers.qualcomm.com/careers/job/446721218104",
    "https://careers.qualcomm.com/careers/job/446721218728",
@@ -12006,6 +12013,7 @@
    "https://careers.qualcomm.com/careers/job/446721326141",
    "https://careers.qualcomm.com/careers/job/446721326151",
    "https://careers.qualcomm.com/careers/job/446721326894",
+   "https://careers.qualcomm.com/careers/job/446721328331",
    "https://careers.qualcomm.com/careers/job/446721328337",
    "https://careers.qualcomm.com/careers/job/446721330557",
    "https://careers.qualcomm.com/careers/job/446721330851",
@@ -12724,6 +12732,7 @@
    "https://careers.qualcomm.com/careers/job/446722753469",
    "https://careers.qualcomm.com/careers/job/446722754421",
    "https://careers.qualcomm.com/careers/job/446722754427",
+   "https://careers.qualcomm.com/careers/job/446722754453",
    "https://careers.qualcomm.com/careers/job/446722755976",
    "https://careers.qualcomm.com/careers/job/446722756004",
    "https://careers.qualcomm.com/careers/job/446722756012",
@@ -12759,7 +12768,8 @@
    "https://careers.qualcomm.com/careers/job/446722802470",
    "https://careers.qualcomm.com/careers/job/446722803959",
    "https://careers.qualcomm.com/careers/job/446722815219",
-   "https://careers.qualcomm.com/careers/job/446722815968"
+   "https://careers.qualcomm.com/careers/job/446722815968",
+   "https://careers.qualcomm.com/careers/job/446722818022"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -22791,6 +22801,12 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140520": "Principal Silicon Design Engineer and/or Senior Principal Silicon Design Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140529": "Principal Physical Design Engineer and/or Senior Principal Physical Design Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140545": "Physical Design Engineer II and/or Senior Physical Design Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140547": "Silicon Design Engineer II and/or Senior Silicon Design Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140551": "Design Verification Engineer II and/or Senior Design Verification Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140552": "Hardware Systems Engineer II and/or Senior Hardware Systems Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140555": "Networking Hardware Engineer II and/or Senior Networking Hardware Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140570": "Principal Hardware Systems Engineer and/or Senior Principal Hardware Systems Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140571": "Principal Networking Hardware Engineer and/or Senior Principal Networking Hardware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140572": "Principal Optical Engineer, Hardware"
   },
   "Nvidia": {
@@ -26177,6 +26193,7 @@
    "https://careers.qualcomm.com/careers/job/446721208524": "Staff Embedded Software Engineer - Cork, Ireland",
    "https://careers.qualcomm.com/careers/job/446721208901": "Test Manufacturing Engineer, Senior to Staff (Kaohsiung or Hsinchu)",
    "https://careers.qualcomm.com/careers/job/446721212936": "SystemC Modeling Engineer \u2013 Turing AI Accelerator Subsystem",
+   "https://careers.qualcomm.com/careers/job/446721213505": "AI Software Program Manager, SR",
    "https://careers.qualcomm.com/careers/job/446721217993": "#System Software Engineer - Power",
    "https://careers.qualcomm.com/careers/job/446721218104": "Camera ISP System Engineer, up to Staff (IoT)",
    "https://careers.qualcomm.com/careers/job/446721218728": "IOT Camera Software Engineer",
@@ -26238,6 +26255,7 @@
    "https://careers.qualcomm.com/careers/job/446721326141": "PMIC Design Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446721326151": "Sr Hardware Design Engineer",
    "https://careers.qualcomm.com/careers/job/446721326894": "GPU Performance Engineer (Multiple locations)",
+   "https://careers.qualcomm.com/careers/job/446721328331": "Program Manager, SR",
    "https://careers.qualcomm.com/careers/job/446721328337": "CPU Post-Silicon Performance Engineer",
    "https://careers.qualcomm.com/careers/job/446721330557": "Modem HW Design Engineer \u2013 AI Driven Next Gen Modem Hardware Development",
    "https://careers.qualcomm.com/careers/job/446721330851": "DDR Validation Lead, Staff (AI Accelerator Platform)",
@@ -26938,6 +26956,7 @@
    "https://careers.qualcomm.com/careers/job/446722753469": "Senior Embedded Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722754421": "DSP Engineer-Staff",
    "https://careers.qualcomm.com/careers/job/446722754427": "DSP Engineer-Staff",
+   "https://careers.qualcomm.com/careers/job/446722754453": "DSP Engineer- Staff",
    "https://careers.qualcomm.com/careers/job/446722755976": "Principal Firmware Engineer",
    "https://careers.qualcomm.com/careers/job/446722756004": "Digital ASIC Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722756012": "Support Engineer",
@@ -26973,7 +26992,8 @@
    "https://careers.qualcomm.com/careers/job/446722802470": "New Grad - Product and Test Engineer",
    "https://careers.qualcomm.com/careers/job/446722803959": "Foundry Supplier Quality, Senior Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446722815219": "FY27 Intern - OPTEE-based Drivers in Kinibi OS - 6 months, Sophia",
-   "https://careers.qualcomm.com/careers/job/446722815968": "Digital Hardware Engineer"
+   "https://careers.qualcomm.com/careers/job/446722815968": "Digital Hardware Engineer",
+   "https://careers.qualcomm.com/careers/job/446722818022": "Support Engineering Intern"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
