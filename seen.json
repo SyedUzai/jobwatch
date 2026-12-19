@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2698,6 +2698,11 @@
    "https://jobs.apple.com/en-us/details/200701823-3673/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200701828-0157/data-center-system-engineering-program-manager-epm?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701829-3350/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200701860-0157/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200701860-0836/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200701860-1435/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200701860-3543/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200701860-3673/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200701902-0836/commercial-management-analyst-apple-retail?team=SLDEV"
   ],
   "Arm": [
@@ -8524,7 +8529,13 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139860",
    "https://apply.careers.microsoft.com/careers/job/1970393557139882",
    "https://apply.careers.microsoft.com/careers/job/1970393557140206",
-   "https://apply.careers.microsoft.com/careers/job/1970393557140508"
+   "https://apply.careers.microsoft.com/careers/job/1970393557140506",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140518",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140520",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140529",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140545",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140572"
   ],
   "Nvidia": [
    "893375056870",
@@ -17159,6 +17170,11 @@
    "https://jobs.apple.com/en-us/details/200701823-3673/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
    "https://jobs.apple.com/en-us/details/200701828-0157/data-center-system-engineering-program-manager-epm?team=HRDWR": "Data Center System Engineering Program Manager (EPM)",
    "https://jobs.apple.com/en-us/details/200701829-3350/sr-software-engineer-shared-frameworks-creator-studio?team=SFTWR": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+   "https://jobs.apple.com/en-us/details/200701860-0157/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+   "https://jobs.apple.com/en-us/details/200701860-0836/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+   "https://jobs.apple.com/en-us/details/200701860-1435/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+   "https://jobs.apple.com/en-us/details/200701860-3543/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR": "Software Engineering Manager, Shared Frameworks - Creator Studio",
+   "https://jobs.apple.com/en-us/details/200701860-3673/software-engineering-manager-shared-frameworks-creator-studio?team=SFTWR": "Software Engineering Manager, Shared Frameworks - Creator Studio",
    "https://jobs.apple.com/en-us/details/200701902-0836/commercial-management-analyst-apple-retail?team=SLDEV": "Commercial Management Analyst, Apple Retail"
   },
   "Arm": {
@@ -22769,7 +22785,13 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139860": "Principal Software Engineer - Microsoft Edge, AI Experiences",
    "https://apply.careers.microsoft.com/careers/job/1970393557139882": "Senior Software Engineer - Microsoft Edge, AI Experiences",
    "https://apply.careers.microsoft.com/careers/job/1970393557140206": "Biz Apps Cloud Solution Architect - CTJ - POLY",
-   "https://apply.careers.microsoft.com/careers/job/1970393557140508": "Research Intern - AI Systems Architecture & Codesign"
+   "https://apply.careers.microsoft.com/careers/job/1970393557140506": "Optical Engineer, Hardware",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140508": "Research Intern - AI Systems Architecture & Codesign",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140518": "Principal Design Verification Engineer and/or Senior Principal Design Verification",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140520": "Principal Silicon Design Engineer and/or Senior Principal Silicon Design Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140529": "Principal Physical Design Engineer and/or Senior Principal Physical Design Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140545": "Physical Design Engineer II and/or Senior Physical Design Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140572": "Principal Optical Engineer, Hardware"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
