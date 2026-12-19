@@ -1,9 +1,9 @@
 {
  "failures": {
   "AMD": 6,
-  "Broadcom": 3,
-  "Intel": 3,
-  "Marvell": 3,
+  "Broadcom": 2,
+  "Intel": 2,
+  "Marvell": 2,
   "Rivian": 6,
   "SambaNova": 6,
   "Samsung": 6,
