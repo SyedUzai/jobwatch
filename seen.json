@@ -1296,6 +1296,7 @@
    "10632514",
    "10633341",
    "10633456",
+   "10633939",
    "3168925",
    "3205794"
   ],
@@ -15821,6 +15822,7 @@
    "10632514": "Virtual Platform Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
    "10633341": "Software Engineer- AI/ML, Amazon Neuron Training",
    "10633456": "ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
+   "10633939": "Applied Scientist, Numerical & Floating-Point Verification, Annapurna Neuron ARG",
    "3168925": "Senior Power and Performance Architect, Annapurna Labs, Machine Learning Hardware",
    "3205794": "Sr. ASIC Design Engineer, Cloud-Scale Machine Learning Acceleration team - Annapurna Labs"
   },
