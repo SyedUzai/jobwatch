@@ -1,10 +1,10 @@
 {
  "failures": {
   "AMD": 6,
-  "Marvell": 1,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -9802,6 +9802,7 @@
    "893399415827",
    "893399415894",
    "893399416283",
+   "893399416493",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -24039,6 +24040,7 @@
    "893399415827": "Senior Physical AI Data Engineer",
    "893399415894": "Senior Software Engineer, Fault Tolerant Quantum Computing",
    "893399416283": "Senior Technical Project Manager, Datacenter",
+   "893399416493": "Senior Technical Project Manager, Datacenter",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
