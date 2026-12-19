@@ -1,8 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
-  "Intel": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Samsung": 6,
@@ -6650,6 +6648,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556960283",
    "https://apply.careers.microsoft.com/careers/job/1970393556960420",
    "https://apply.careers.microsoft.com/careers/job/1970393556960545",
+   "https://apply.careers.microsoft.com/careers/job/1970393556960947",
    "https://apply.careers.microsoft.com/careers/job/1970393556961364",
    "https://apply.careers.microsoft.com/careers/job/1970393556961523",
    "https://apply.careers.microsoft.com/careers/job/1970393556961611",
@@ -20977,6 +20976,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556959640": "Principal Product Manager- Responsible AI - CoreAI",
    "https://apply.careers.microsoft.com/careers/job/1970393556960420": "Principal Software Engineer - AI Frameworks",
    "https://apply.careers.microsoft.com/careers/job/1970393556960545": "Senior Manager, Go to Market Management, Datacenter",
+   "https://apply.careers.microsoft.com/careers/job/1970393556960947": "Principal Software Engineer - Networking & Storage Systems",
    "https://apply.careers.microsoft.com/careers/job/1970393556961364": "Principal Software Engineering Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393556961523": "Industry Advisory - Public Sector",
    "https://apply.careers.microsoft.com/careers/job/1970393556961611": "Senior HR Business Partner, AI Experiences",
