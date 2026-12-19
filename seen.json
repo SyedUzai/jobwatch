@@ -1,6 +1,8 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
+  "Intel": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Samsung": 6,
