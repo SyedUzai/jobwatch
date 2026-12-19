@@ -1,6 +1,9 @@
 {
  "failures": {
   "AMD": 6,
+  "Broadcom": 1,
+  "Intel": 1,
+  "Marvell": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Samsung": 6,
@@ -26291,7 +26294,7 @@
    "https://careers.qualcomm.com/careers/job/446721283308": "NOC Design - Sr Lead/Staff",
    "https://careers.qualcomm.com/careers/job/446721283310": "NOC DV Sr Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446721283496": "NOC Design - Sr Engineer",
-   "https://careers.qualcomm.com/careers/job/446721283504": "NOC Design - Sr Lead/Staff",
+   "https://careers.qualcomm.com/careers/job/446721283504": "Lead Engineer RTL Design - SoC Interconnect / NoC Systems Architecture",
    "https://careers.qualcomm.com/careers/job/446721283506": "NOC Design - Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446721283507": "NOC Design - Sr Lead/Staff",
    "https://careers.qualcomm.com/careers/job/446721292073": "SOC HW Architect- Debug",
