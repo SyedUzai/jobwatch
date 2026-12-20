@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -28290,7 +28290,7 @@
    "8044465": "Business System Lead - People Team and Real Estate",
    "8044534": "AI Enablement Lead",
    "8044544": "Network Operations Manager",
-   "8047200": "External Safety Operations Audit- Remediation Program Manager - Autonomous Vehicles (AVs)",
+   "8047200": "External Vendor Partner Safety Operations Audit- Remediation Program Manager - Autonomous Vehicles (AVs)",
    "8047210": "Access Operations Technical Manager",
    "8047527": "Lead Program Manager - New Platform Validation Operations",
    "8049986": "Senior ML Compiler Engineer, Compute",
