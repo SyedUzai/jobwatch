@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -6354,6 +6354,7 @@
    "/job/Westlake-Village-CA/Staff-Analog-Mixed-Signal-Design---Optical_2605095",
    "/job/Yokneam/Design-Verification---Intern_2604487",
    "/job/Yokneam/Hardware-Board-Design-Senior-Staff-Engineer_2603477",
+   "/job/Yokneam/Physical-Design-Intern_2604557",
    "/job/Yokneam/Senior-Staff-Signal-Integrity-Engineer_2605442",
    "/job/Yokneam/Signal-Integrity-Intern_2604465"
   ],
@@ -20715,6 +20716,7 @@
    "/job/Westlake-Village-CA/Staff-Analog-Mixed-Signal-Design---Optical_2605095": "Staff Analog Mixed-Signal Design - Optical",
    "/job/Yokneam/Design-Verification---Intern_2604487": "Design Verification - Intern",
    "/job/Yokneam/Hardware-Board-Design-Senior-Staff-Engineer_2603477": "Hardware Board Design Senior Staff Engineer",
+   "/job/Yokneam/Physical-Design-Intern_2604557": "Physical Design Intern",
    "/job/Yokneam/Senior-Staff-Signal-Integrity-Engineer_2605442": "Senior Staff Signal Integrity Engineer",
    "/job/Yokneam/Signal-Integrity-Intern_2604465": "Signal Integrity Intern"
   },
