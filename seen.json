@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5462,6 +5462,7 @@
    "/job/Malaysia-Penang/Product-Quality-and-Reliability-Senior-Manager_JR0289774",
    "/job/Malaysia-Penang/Quality-and-Reliability-Engineer--Advance-Packaging---Assembly-_JR0287361",
    "/job/Malaysia-Penang/Remote-Operations-Center-Manufacturing-Technician--Contract-_JR0288384",
+   "/job/Malaysia-Penang/SOC-Functional-Validation-Engineer---Process--Voltage-and-Temperature--PVT-_JR0290291",
    "/job/Malaysia-Penang/Semiconductor-Manufacturing-Engineer_JR0287401",
    "/job/Malaysia-Penang/Senior-Physical-Design-Engineer_JR0289767-1",
    "/job/Malaysia-Penang/Senior-Quality-Engineer--NPI_JR0289585-1",
@@ -20017,6 +20018,7 @@
    "/job/Malaysia-Penang/Product-Quality-and-Reliability-Senior-Manager_JR0289774": "Product Quality and Reliability Senior Manager",
    "/job/Malaysia-Penang/Quality-and-Reliability-Engineer--Advance-Packaging---Assembly-_JR0287361": "Quality and Reliability Engineer (Advance Packaging & Assembly)",
    "/job/Malaysia-Penang/Remote-Operations-Center-Manufacturing-Technician--Contract-_JR0288384": "Remote Operations Center Manufacturing Technician (Contract)",
+   "/job/Malaysia-Penang/SOC-Functional-Validation-Engineer---Process--Voltage-and-Temperature--PVT-_JR0290291": "SOC Functional Validation Engineer - Process, Voltage and Temperature (PVT)",
    "/job/Malaysia-Penang/Semiconductor-Manufacturing-Engineer_JR0287401": "Semiconductor Manufacturing Engineer",
    "/job/Malaysia-Penang/Senior-Physical-Design-Engineer_JR0289767-1": "Senior Physical Design Engineer",
    "/job/Malaysia-Penang/Senior-Quality-Engineer--NPI_JR0289585-1": "Senior Quality Engineer- NPI",
@@ -29271,6 +29273,7 @@
   "AMD": true,
   "Rivian": true,
   "SambaNova": true,
+  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
