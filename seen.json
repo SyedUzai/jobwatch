@@ -2740,7 +2740,8 @@
    "https://jobs.apple.com/en-us/details/200702155-3278/senior-product-manager?team=CUST",
    "https://jobs.apple.com/en-us/details/200702179-3435/ar-vr-module-development-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702179-3715/ar-vr-module-development-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV"
+   "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -7738,6 +7739,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557070050",
    "https://apply.careers.microsoft.com/careers/job/1970393557070072",
    "https://apply.careers.microsoft.com/careers/job/1970393557070075",
+   "https://apply.careers.microsoft.com/careers/job/1970393557070077",
    "https://apply.careers.microsoft.com/careers/job/1970393557070095",
    "https://apply.careers.microsoft.com/careers/job/1970393557070097",
    "https://apply.careers.microsoft.com/careers/job/1970393557070101",
@@ -8721,6 +8723,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139114",
    "https://apply.careers.microsoft.com/careers/job/1970393557139119",
    "https://apply.careers.microsoft.com/careers/job/1970393557139125",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139150",
    "https://apply.careers.microsoft.com/careers/job/1970393557139161",
    "https://apply.careers.microsoft.com/careers/job/1970393557139162",
    "https://apply.careers.microsoft.com/careers/job/1970393557139200",
@@ -10064,6 +10067,7 @@
    "893399469545",
    "893399469571",
    "893399475625",
+   "893399484279",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -17529,7 +17533,8 @@
    "https://jobs.apple.com/en-us/details/200702155-3278/senior-product-manager?team=CUST": "Senior Product Manager",
    "https://jobs.apple.com/en-us/details/200702179-3435/ar-vr-module-development-engineer?team=HRDWR": "AR/VR Module Development Engineer",
    "https://jobs.apple.com/en-us/details/200702179-3715/ar-vr-module-development-engineer?team=HRDWR": "AR/VR Module Development Engineer",
-   "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV": "Administrative Assistant"
+   "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV": "Administrative Assistant",
+   "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR": "Video Apps Performance Test Engineer, Creativity Apps"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -22325,6 +22330,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557070050": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557070072": "Principal Security Researcher",
    "https://apply.careers.microsoft.com/careers/job/1970393557070075": "Senior Quantum Software Engineer - HPC Infrastructure",
+   "https://apply.careers.microsoft.com/careers/job/1970393557070077": "Design Lead",
    "https://apply.careers.microsoft.com/careers/job/1970393557070095": "Global Category Manager - New Product Introduction",
    "https://apply.careers.microsoft.com/careers/job/1970393557070097": "Industry Advisor, Oil & Gas",
    "https://apply.careers.microsoft.com/careers/job/1970393557070101": "Cloud Solution Architect - Entry Level",
@@ -23296,6 +23302,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139114": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557139119": "Senior Data Scientist",
    "https://apply.careers.microsoft.com/careers/job/1970393557139125": "Business Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139150": "Principal Technical Design Lead - Subsystem Intagration",
    "https://apply.careers.microsoft.com/careers/job/1970393557139161": "Digital Cloud Solution Architect - Azure (Spanish Speaking)",
    "https://apply.careers.microsoft.com/careers/job/1970393557139162": "Logistics Technician (DIAT)",
    "https://apply.careers.microsoft.com/careers/job/1970393557139200": "Senior Software Engineer-Windows Cloud Experiences\u202fTeam",
@@ -24635,6 +24642,7 @@
    "893399469545": "Manager, Software Verification",
    "893399469571": "FW Regression Engineer",
    "893399475625": "Software Architect, GPU Networking",
+   "893399484279": "Senior Systems Software Engineer - NV Cloud Functions",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
