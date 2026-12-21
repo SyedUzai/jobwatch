@@ -1,10 +1,9 @@
 {
  "failures": {
   "AMD": 6,
-  "Marvell": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2745,6 +2744,7 @@
    "https://jobs.apple.com/en-us/details/200702179-3435/ar-vr-module-development-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702179-3715/ar-vr-module-development-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200702264-0836/power-system-design-and-integration-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702309-0836/machine-learning-engineer-sensing-connectivity?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702309-3956/machine-learning-engineer-sensing-connectivity?team=SFTWR"
@@ -5815,6 +5815,7 @@
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288494",
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930",
    "/job/US-California-Santa-Clara/Director---Foundry-Business-Development_JR0287066",
+   "/job/US-California-Santa-Clara/Director-of-Business-Development_JR0290115",
    "/job/US-California-Santa-Clara/Discoverability-Lead--GEO-AEO-SEO-_JR0287634",
    "/job/US-California-Santa-Clara/EDA-Tools-Hardware-Engineer_JR0290126",
    "/job/US-California-Santa-Clara/Event-Operations-and-Content-Manager_JR0289390",
@@ -13057,6 +13058,7 @@
    "https://careers.qualcomm.com/careers/job/446722754427",
    "https://careers.qualcomm.com/careers/job/446722754453",
    "https://careers.qualcomm.com/careers/job/446722755281",
+   "https://careers.qualcomm.com/careers/job/446722755817",
    "https://careers.qualcomm.com/careers/job/446722755976",
    "https://careers.qualcomm.com/careers/job/446722756004",
    "https://careers.qualcomm.com/careers/job/446722756012",
@@ -17582,6 +17584,7 @@
    "https://jobs.apple.com/en-us/details/200702179-3435/ar-vr-module-development-engineer?team=HRDWR": "AR/VR Module Development Engineer",
    "https://jobs.apple.com/en-us/details/200702179-3715/ar-vr-module-development-engineer?team=HRDWR": "AR/VR Module Development Engineer",
    "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV": "Administrative Assistant",
+   "https://jobs.apple.com/en-us/details/200702264-0836/power-system-design-and-integration-engineer?team=HRDWR": "Power System Design and Integration Engineer",
    "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR": "Video Apps Performance Test Engineer, Creativity Apps",
    "https://jobs.apple.com/en-us/details/200702309-0836/machine-learning-engineer-sensing-connectivity?team=SFTWR": "Machine Learning Engineer - Sensing & Connectivity",
    "https://jobs.apple.com/en-us/details/200702309-3956/machine-learning-engineer-sensing-connectivity?team=SFTWR": "Machine Learning Engineer - Sensing & Connectivity"
@@ -20505,6 +20508,7 @@
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288494": "Design Verification Engineer",
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930": "Design Verification Engineer",
    "/job/US-California-Santa-Clara/Director---Foundry-Business-Development_JR0287066": "Director - Foundry Business Development",
+   "/job/US-California-Santa-Clara/Director-of-Business-Development_JR0290115": "Director of Business Development",
    "/job/US-California-Santa-Clara/Discoverability-Lead--GEO-AEO-SEO-_JR0287634": "Discoverability Lead (GEO/AEO/SEO)",
    "/job/US-California-Santa-Clara/EDA-Tools-Hardware-Engineer_JR0290126": "EDA Tools Hardware Engineer",
    "/job/US-California-Santa-Clara/Event-Operations-and-Content-Manager_JR0289390": "Event Operations and Content Manager",
@@ -21015,7 +21019,7 @@
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Applications-Engineer---High-Speed-SerDes_2605630": "Principal Applications Engineer - High-Speed SerDes",
-   "/job/Santa-Clara-CA/Principal-Engineer--Applications----CPO-NPO--Cloud-Optics-_2605696": "Principal Engineer, Applications - CPO/NPO (Cloud Optics)",
+   "/job/Santa-Clara-CA/Principal-Engineer--Applications----CPO-NPO--Cloud-Optics-_2605696": "Principal Engineer, Applications -  CPO/NPO (Cloud Optics)",
    "/job/Santa-Clara-CA/Principal-Engineer--Digital-IC-Design_2605667": "Principal Engineer, Digital IC Design",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
    "/job/Santa-Clara-CA/Principal-Engineer--Power-Integrity_2604962": "Principal Engineer, Power Integrity",
@@ -27641,6 +27645,7 @@
    "https://careers.qualcomm.com/careers/job/446722754427": "DSP Engineer-Staff",
    "https://careers.qualcomm.com/careers/job/446722754453": "DSP Engineer- Staff",
    "https://careers.qualcomm.com/careers/job/446722755281": "Mixed-Signal Design Verification Engineer - Cork, Ireland",
+   "https://careers.qualcomm.com/careers/job/446722755817": "SoC Debug Engineer",
    "https://careers.qualcomm.com/careers/job/446722755976": "Principal Firmware Engineer",
    "https://careers.qualcomm.com/careers/job/446722756004": "Digital ASIC Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722756012": "Support Engineer",
