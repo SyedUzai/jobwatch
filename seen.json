@@ -2717,7 +2717,8 @@
    "https://jobs.apple.com/en-us/details/200701872-0836/embedded-software-engineer-firmware?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200701902-0836/commercial-management-analyst-apple-retail?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200701944-0157/event-coordinator-apple-ads-amr?team=MKTG",
-   "https://jobs.apple.com/en-us/details/200701944-0836/event-coordinator-apple-ads-amr?team=MKTG"
+   "https://jobs.apple.com/en-us/details/200701944-0836/event-coordinator-apple-ads-amr?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200702137-3715/sr-robotics-expert?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -11618,6 +11619,7 @@
    "https://careers.qualcomm.com/careers/job/446720174470",
    "https://careers.qualcomm.com/careers/job/446720178865",
    "https://careers.qualcomm.com/careers/job/446720179222",
+   "https://careers.qualcomm.com/careers/job/446720179723",
    "https://careers.qualcomm.com/careers/job/446720179878",
    "https://careers.qualcomm.com/careers/job/446720181055",
    "https://careers.qualcomm.com/careers/job/446720181216",
@@ -12751,6 +12753,8 @@
    "https://careers.qualcomm.com/careers/job/446722651717",
    "https://careers.qualcomm.com/careers/job/446722665078",
    "https://careers.qualcomm.com/careers/job/446722671845",
+   "https://careers.qualcomm.com/careers/job/446722671969",
+   "https://careers.qualcomm.com/careers/job/446722671999",
    "https://careers.qualcomm.com/careers/job/446722674574",
    "https://careers.qualcomm.com/careers/job/446722681367",
    "https://careers.qualcomm.com/careers/job/446722681513",
@@ -17275,7 +17279,8 @@
    "https://jobs.apple.com/en-us/details/200701872-0836/embedded-software-engineer-firmware?team=HRDWR": "Embedded Software Engineer - Firmware",
    "https://jobs.apple.com/en-us/details/200701902-0836/commercial-management-analyst-apple-retail?team=SLDEV": "Commercial Management Analyst, Apple Retail",
    "https://jobs.apple.com/en-us/details/200701944-0157/event-coordinator-apple-ads-amr?team=MKTG": "Event Coordinator, Apple Ads (AMR)",
-   "https://jobs.apple.com/en-us/details/200701944-0836/event-coordinator-apple-ads-amr?team=MKTG": "Event Coordinator, Apple Ads (AMR)"
+   "https://jobs.apple.com/en-us/details/200701944-0836/event-coordinator-apple-ads-amr?team=MKTG": "Event Coordinator, Apple Ads (AMR)",
+   "https://jobs.apple.com/en-us/details/200702137-3715/sr-robotics-expert?team=HRDWR": "Sr Robotics Expert"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -25942,6 +25947,7 @@
    "https://careers.qualcomm.com/careers/job/446720174470": "System Integration & Test Engineer - Top Secret Clearance Preferred (San Diego CA)",
    "https://careers.qualcomm.com/careers/job/446720178865": "Radio Frequency Hardware Engineer (Staff Up To Principal)",
    "https://careers.qualcomm.com/careers/job/446720179222": "Staff Signal Integrity Engineer",
+   "https://careers.qualcomm.com/careers/job/446720179723": "Infra Design Verification Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446720179878": "Sr Staff System Modelling Engineer",
    "https://careers.qualcomm.com/careers/job/446720181055": "CPU Engineer",
    "https://careers.qualcomm.com/careers/job/446720181216": "Staff, Engineer \u2013 Product Integration & Commercialization (PSIC)",
@@ -27051,6 +27057,8 @@
    "https://careers.qualcomm.com/careers/job/446722651717": "Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446722665078": "Automation Developer",
    "https://careers.qualcomm.com/careers/job/446722671845": "CPU Performance & Power Analyst Sr Engineer",
+   "https://careers.qualcomm.com/careers/job/446722671969": "CPU Validation Staff Engineer",
+   "https://careers.qualcomm.com/careers/job/446722671999": "CPU PostSi Validation Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446722674574": "SOC Design Verification Sr Lead Engineer",
    "https://careers.qualcomm.com/careers/job/446722681367": "Staff Embedded Software Engineer, Machine Learning",
    "https://careers.qualcomm.com/careers/job/446722681513": "Digital Display Interface ASIC Design Engineer (Engineer to Senior)",
