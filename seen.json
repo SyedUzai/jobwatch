@@ -3,7 +3,6 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2761,7 +2760,8 @@
    "https://jobs.apple.com/en-us/details/200702309-3956/machine-learning-engineer-sensing-connectivity?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702338-0157/soc-power-binning-and-post-si-optimization-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702345-0157/manager-aso-ops-optimization-solution-management?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200702355-0836/sales-events-program-manager-apple-ads?team=MKTG"
+   "https://jobs.apple.com/en-us/details/200702355-0836/sales-events-program-manager-apple-ads?team=MKTG",
+   "https://jobs.apple.com/en-us/details/200702391-3401/app-intents-framework-engineer?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -17647,7 +17647,8 @@
    "https://jobs.apple.com/en-us/details/200702309-3956/machine-learning-engineer-sensing-connectivity?team=SFTWR": "Machine Learning Engineer - Sensing & Connectivity",
    "https://jobs.apple.com/en-us/details/200702338-0157/soc-power-binning-and-post-si-optimization-engineer?team=HRDWR": "SoC Power Binning and Post-Si Optimization Engineer",
    "https://jobs.apple.com/en-us/details/200702345-0157/manager-aso-ops-optimization-solution-management?team=SLDEV": "Manager, ASO Ops Optimization, Solution Management",
-   "https://jobs.apple.com/en-us/details/200702355-0836/sales-events-program-manager-apple-ads?team=MKTG": "Sales Events Program Manager- Apple Ads"
+   "https://jobs.apple.com/en-us/details/200702355-0836/sales-events-program-manager-apple-ads?team=MKTG": "Sales Events Program Manager- Apple Ads",
+   "https://jobs.apple.com/en-us/details/200702391-3401/app-intents-framework-engineer?team=SFTWR": "App Intents Framework Engineer"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
