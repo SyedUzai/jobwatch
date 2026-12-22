@@ -1,6 +1,7 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -13971,6 +13972,7 @@
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Director--System-IP_R122768",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Engineer--Front-End-Infrastructure---CAD_R123115",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Engineer--GPU-RTL-Power_R123076",
+   "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Staff-Engineer--GPU-RTL-Firmware_R123077",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Staff-GPU-Design-Verification-Engineer--GCDV-_R121608",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1",
    "/job/5060-Station-Road-Cambridge-United-Kingdom/Research-Scientist_R122971",
@@ -28700,6 +28702,7 @@
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Director--System-IP_R122768": "Senior Director, System IP",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Engineer--Front-End-Infrastructure---CAD_R123115": "Senior Engineer, Front-End Infrastructure / CAD",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Engineer--GPU-RTL-Power_R123076": "Senior Engineer, GPU RTL Power",
+   "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Senior-Staff-Engineer--GPU-RTL-Firmware_R123077": "Senior Staff Engineer, GPU RTL Firmware",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/Staff-GPU-Design-Verification-Engineer--GCDV-_R121608": "Staff GPU Design Verification Engineer (GCDV)",
    "/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1": "2027 SARC/ACL R&D Internship Program \u2013 Multiple Engineering Teams",
    "/job/5060-Station-Road-Cambridge-United-Kingdom/Research-Scientist_R122971": "Research Scientist",
