@@ -3,7 +3,6 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -1565,6 +1564,7 @@
    "https://jobs.apple.com/en-us/details/200681989-2114/business-development-manager-apple-pay-e-commerce-france?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200682110-3715/korea-app-store-producer?team=MKTG",
    "https://jobs.apple.com/en-us/details/200682872-3715/senior-product-data-scientist-icloud?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200683157-3715/global-sourcing-and-supply-manager?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200683509-2114/site-reliability-engineer-sre-london?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200683527-0836/mgr-engineering-program-management-ai-platforms-infrastructure?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200683609-6242/logistics-operations-specialist-data-center-operations?team=OPMFG",
@@ -10027,6 +10027,7 @@
    "893399232952",
    "893399232963",
    "893399233105",
+   "893399233165",
    "893399233379",
    "893399246813",
    "893399247116",
@@ -16461,6 +16462,7 @@
    "https://jobs.apple.com/en-us/details/200681989-2114/business-development-manager-apple-pay-e-commerce-france?team=SLDEV": "Business Development Manager - Apple Pay E-Commerce, France",
    "https://jobs.apple.com/en-us/details/200682110-3715/korea-app-store-producer?team=MKTG": "Korea App Store Producer",
    "https://jobs.apple.com/en-us/details/200682872-3715/senior-product-data-scientist-icloud?team=SFTWR": "Senior Product Data Scientist, iCloud",
+   "https://jobs.apple.com/en-us/details/200683157-3715/global-sourcing-and-supply-manager?team=OPMFG": "Global Sourcing and Supply Manager",
    "https://jobs.apple.com/en-us/details/200683509-2114/site-reliability-engineer-sre-london?team=SFTWR": "Site Reliability Engineer (SRE), London",
    "https://jobs.apple.com/en-us/details/200683527-0836/mgr-engineering-program-management-ai-platforms-infrastructure?team=SFTWR": "Mgr, Engineering Program Management, AI Platforms & Infrastructure",
    "https://jobs.apple.com/en-us/details/200683609-6242/logistics-operations-specialist-data-center-operations?team=OPMFG": "Logistics Operations Specialist, Data Center Operations",
@@ -24688,6 +24690,7 @@
    "893399232952": "Senior Software Test Development Engineer",
    "893399232963": "Senior Site Reliability Engineer \u2013 Backup and Data Protection",
    "893399233105": "Senior Machine Learning Engineer - Physical AI and Synthetic Data",
+   "893399233165": "Product Quality Engineer",
    "893399233379": "Senior Firmware Verification and Bringup Engineer",
    "893399246813": "Senior ASIC Design Engineer",
    "893399247116": "Senior Reliability Engineer, DGX Cloud",
@@ -29654,7 +29657,6 @@
   "AMD": true,
   "Rivian": true,
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
