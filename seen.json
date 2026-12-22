@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2755,6 +2755,7 @@
    "https://jobs.apple.com/en-us/details/200702155-3278/senior-product-manager?team=CUST",
    "https://jobs.apple.com/en-us/details/200702179-3435/ar-vr-module-development-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702179-3715/ar-vr-module-development-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200702179-3916/ar-vr-module-development-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV",
    "https://jobs.apple.com/en-us/details/200702264-0836/power-system-design-and-integration-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR",
@@ -13145,6 +13146,7 @@
    "https://careers.qualcomm.com/careers/job/446722803959",
    "https://careers.qualcomm.com/careers/job/446722815064",
    "https://careers.qualcomm.com/careers/job/446722815219",
+   "https://careers.qualcomm.com/careers/job/446722815371",
    "https://careers.qualcomm.com/careers/job/446722815968",
    "https://careers.qualcomm.com/careers/job/446722817312",
    "https://careers.qualcomm.com/careers/job/446722818022",
@@ -13155,7 +13157,8 @@
    "https://careers.qualcomm.com/careers/job/446722882220",
    "https://careers.qualcomm.com/careers/job/446722882248",
    "https://careers.qualcomm.com/careers/job/446722882691",
-   "https://careers.qualcomm.com/careers/job/446722886925"
+   "https://careers.qualcomm.com/careers/job/446722886925",
+   "https://careers.qualcomm.com/careers/job/446722888777"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -17643,6 +17646,7 @@
    "https://jobs.apple.com/en-us/details/200702155-3278/senior-product-manager?team=CUST": "Senior Product Manager",
    "https://jobs.apple.com/en-us/details/200702179-3435/ar-vr-module-development-engineer?team=HRDWR": "AR/VR Module Development Engineer",
    "https://jobs.apple.com/en-us/details/200702179-3715/ar-vr-module-development-engineer?team=HRDWR": "AR/VR Module Development Engineer",
+   "https://jobs.apple.com/en-us/details/200702179-3916/ar-vr-module-development-engineer?team=HRDWR": "AR/VR Module Development Engineer",
    "https://jobs.apple.com/en-us/details/200702186-7087/administrative-assistant?team=CORSV": "Administrative Assistant",
    "https://jobs.apple.com/en-us/details/200702264-0836/power-system-design-and-integration-engineer?team=HRDWR": "Power System Design and Integration Engineer",
    "https://jobs.apple.com/en-us/details/200702298-0836/video-apps-performance-test-engineer-creativity-apps?team=SFTWR": "Video Apps Performance Test Engineer, Creativity Apps",
@@ -27780,6 +27784,7 @@
    "https://careers.qualcomm.com/careers/job/446722803959": "Foundry Supplier Quality, Senior Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446722815064": "System Level Test Engineer - Staff",
    "https://careers.qualcomm.com/careers/job/446722815219": "FY27 Intern - OPTEE-based Drivers in Kinibi OS - 6 months, Sophia",
+   "https://careers.qualcomm.com/careers/job/446722815371": "CAD Software Applications Engineer",
    "https://careers.qualcomm.com/careers/job/446722815968": "Digital Hardware Engineer",
    "https://careers.qualcomm.com/careers/job/446722817312": "DDR Validation Lead, Senior Staff (AI Accelerator Platform)",
    "https://careers.qualcomm.com/careers/job/446722818022": "Support Engineering Intern",
@@ -27790,7 +27795,8 @@
    "https://careers.qualcomm.com/careers/job/446722882220": "SoC Debug Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446722882248": "SoC Debug Engineer, Senior Staff",
    "https://careers.qualcomm.com/careers/job/446722882691": "Sr Staff CPU/NPU Architecture RTL Design Engineer",
-   "https://careers.qualcomm.com/careers/job/446722886925": "CPU Server Physical Design Engineer"
+   "https://careers.qualcomm.com/careers/job/446722886925": "CPU Server Physical Design Engineer",
+   "https://careers.qualcomm.com/careers/job/446722888777": "PCIe Software Applications Engineer - Neihu"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
