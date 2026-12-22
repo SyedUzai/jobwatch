@@ -6417,6 +6417,7 @@
    "/job/San-Diego-CA/Manager--Trade-Shows_2605345",
    "/job/San-Diego-CA/Sr-Staff-Manager--Brand-Architecture---Governance_2605346",
    "/job/Santa-Clara-CA/AV-Events-Production-Specialist_2605348",
+   "/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1",
    "/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1",
    "/job/Santa-Clara-CA/Advanced-Packaging-Optical-Integration-Engineer_2605560",
    "/job/Santa-Clara-CA/Application-Engineering-Director_2605768",
@@ -6603,6 +6604,7 @@
    "/job/Westlake-Village-CA/Staff-Analog-Mixed-Signal-Design---Optical_2605095",
    "/job/Yokneam/Design-Verification---Intern_2604487",
    "/job/Yokneam/Hardware-Board-Design-Senior-Staff-Engineer_2603477",
+   "/job/Yokneam/Package-Layout-Senior-Principal-Engineer_2605832",
    "/job/Yokneam/Physical-Design-Intern_2604557",
    "/job/Yokneam/Senior-Staff-Signal-Integrity-Engineer_2605442",
    "/job/Yokneam/Signal-Integrity-Intern_2604465"
@@ -13277,6 +13279,7 @@
    "https://careers.qualcomm.com/careers/job/446722817312",
    "https://careers.qualcomm.com/careers/job/446722818022",
    "https://careers.qualcomm.com/careers/job/446722855354",
+   "https://careers.qualcomm.com/careers/job/446722862990",
    "https://careers.qualcomm.com/careers/job/446722863286",
    "https://careers.qualcomm.com/careers/job/446722866111",
    "https://careers.qualcomm.com/careers/job/446722866447",
@@ -13289,7 +13292,8 @@
    "https://careers.qualcomm.com/careers/job/446722888777",
    "https://careers.qualcomm.com/careers/job/446722889080",
    "https://careers.qualcomm.com/careers/job/446722894824",
-   "https://careers.qualcomm.com/careers/job/446722898458"
+   "https://careers.qualcomm.com/careers/job/446722898458",
+   "https://careers.qualcomm.com/careers/job/446722914640"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -21276,6 +21280,7 @@
    "/job/San-Diego-CA/IT-Director--Marketing-Technology-Applications_2604136": "IT Director, Marketing Technology Applications",
    "/job/San-Diego-CA/Sr-Staff-Manager--Brand-Architecture---Governance_2605346": "Sr. Staff Manager, Brand Architecture & Governance",
    "/job/Santa-Clara-CA/AV-Events-Production-Specialist_2605348": "AV Events Production Specialist",
+   "/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1": "Accelerated Computing Solutions Analyst - Early Career",
    "/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1": "Accounting Intern, BS - Summer 2027",
    "/job/Santa-Clara-CA/Advanced-Packaging-Optical-Integration-Engineer_2605560": "Advanced Packaging Optical Integration Engineer",
    "/job/Santa-Clara-CA/Application-Engineering-Director_2605768": "Application Engineering Director",
@@ -21456,6 +21461,7 @@
    "/job/Westlake-Village-CA/Staff-Analog-Mixed-Signal-Design---Optical_2605095": "Staff Analog Mixed-Signal Design - Optical",
    "/job/Yokneam/Design-Verification---Intern_2604487": "Design Verification - Intern",
    "/job/Yokneam/Hardware-Board-Design-Senior-Staff-Engineer_2603477": "Hardware Board Design Senior Staff Engineer",
+   "/job/Yokneam/Package-Layout-Senior-Principal-Engineer_2605832": "Package Layout Senior Principal Engineer",
    "/job/Yokneam/Physical-Design-Intern_2604557": "Physical Design Intern",
    "/job/Yokneam/Senior-Staff-Signal-Integrity-Engineer_2605442": "Senior Staff Signal Integrity Engineer",
    "/job/Yokneam/Signal-Integrity-Intern_2604465": "Signal Integrity Intern"
@@ -28048,6 +28054,7 @@
    "https://careers.qualcomm.com/careers/job/446722817312": "DDR Validation Lead, Senior Staff (AI Accelerator Platform)",
    "https://careers.qualcomm.com/careers/job/446722818022": "Support Engineering Intern",
    "https://careers.qualcomm.com/careers/job/446722855354": "CPU Formal Verification Engineer - Cambridge, UK",
+   "https://careers.qualcomm.com/careers/job/446722862990": "Product Support Group Engineer/ Yield Management Engineer",
    "https://careers.qualcomm.com/careers/job/446722863286": "Audio Tuning Software Customer Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722866111": "Platform BSP Software Engineer - BSP Services",
    "https://careers.qualcomm.com/careers/job/446722866447": "Senior Platform BSP Software Engineer - RTOS Kernel",
@@ -28060,7 +28067,8 @@
    "https://careers.qualcomm.com/careers/job/446722888777": "PCIe Software Applications Engineer - Neihu",
    "https://careers.qualcomm.com/careers/job/446722889080": "Systems Engineer \u2014 SoC System Modeling",
    "https://careers.qualcomm.com/careers/job/446722894824": "Design Implementation Engineer, Senior",
-   "https://careers.qualcomm.com/careers/job/446722898458": "ASICS Design Verification Engineer- Sr. Engineer"
+   "https://careers.qualcomm.com/careers/job/446722898458": "ASICS Design Verification Engineer- Sr. Engineer",
+   "https://careers.qualcomm.com/careers/job/446722914640": "Design Engineer, Compute Subsystems"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
