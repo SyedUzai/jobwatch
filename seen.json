@@ -3,7 +3,6 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -13250,7 +13249,8 @@
    "https://careers.qualcomm.com/careers/job/446722886925",
    "https://careers.qualcomm.com/careers/job/446722888777",
    "https://careers.qualcomm.com/careers/job/446722889080",
-   "https://careers.qualcomm.com/careers/job/446722894824"
+   "https://careers.qualcomm.com/careers/job/446722894824",
+   "https://careers.qualcomm.com/careers/job/446722898458"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -27980,7 +27980,8 @@
    "https://careers.qualcomm.com/careers/job/446722886925": "CPU Server Physical Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722888777": "PCIe Software Applications Engineer - Neihu",
    "https://careers.qualcomm.com/careers/job/446722889080": "Systems Engineer \u2014 SoC System Modeling",
-   "https://careers.qualcomm.com/careers/job/446722894824": "Design Implementation Engineer, Senior"
+   "https://careers.qualcomm.com/careers/job/446722894824": "Design Implementation Engineer, Senior",
+   "https://careers.qualcomm.com/careers/job/446722898458": "ASICS Design Verification Engineer- Sr. Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
