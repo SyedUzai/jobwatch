@@ -2770,10 +2770,13 @@
    "https://jobs.apple.com/en-us/details/200702309-3956/machine-learning-engineer-sensing-connectivity?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702338-0157/soc-power-binning-and-post-si-optimization-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702345-0157/manager-aso-ops-optimization-solution-management?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200702352-0157/business-development-partner-manager-retail-channel?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200702352-0157/business-development-partner-manager-strategic-channel?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200702352-0836/business-development-partner-manager-retail-channel?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200702352-0836/business-development-partner-manager-strategic-channel?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200702355-0836/sales-events-program-manager-apple-ads?team=MKTG",
    "https://jobs.apple.com/en-us/details/200702391-3401/app-intents-framework-engineer?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702422-0321/ml-system-software-engineer?team=OPMFG"
   ],
   "Arm": [
@@ -8927,6 +8930,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140520",
    "https://apply.careers.microsoft.com/careers/job/1970393557140529",
    "https://apply.careers.microsoft.com/careers/job/1970393557140531",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140540",
    "https://apply.careers.microsoft.com/careers/job/1970393557140543",
    "https://apply.careers.microsoft.com/careers/job/1970393557140544",
    "https://apply.careers.microsoft.com/careers/job/1970393557140545",
@@ -17806,10 +17810,13 @@
    "https://jobs.apple.com/en-us/details/200702309-3956/machine-learning-engineer-sensing-connectivity?team=SFTWR": "Machine Learning Engineer - Sensing & Connectivity",
    "https://jobs.apple.com/en-us/details/200702338-0157/soc-power-binning-and-post-si-optimization-engineer?team=HRDWR": "SoC Power Binning and Post-Si Optimization Engineer",
    "https://jobs.apple.com/en-us/details/200702345-0157/manager-aso-ops-optimization-solution-management?team=SLDEV": "Manager, ASO Ops Optimization, Solution Management",
+   "https://jobs.apple.com/en-us/details/200702352-0157/business-development-partner-manager-retail-channel?team=SLDEV": "Business Development Partner Manager - Retail Channel",
    "https://jobs.apple.com/en-us/details/200702352-0157/business-development-partner-manager-strategic-channel?team=SLDEV": "Business Development Partner Manager - Strategic Channel",
+   "https://jobs.apple.com/en-us/details/200702352-0836/business-development-partner-manager-retail-channel?team=SLDEV": "Business Development Partner Manager - Retail Channel",
    "https://jobs.apple.com/en-us/details/200702352-0836/business-development-partner-manager-strategic-channel?team=SLDEV": "Business Development Partner Manager - Strategic Channel",
    "https://jobs.apple.com/en-us/details/200702355-0836/sales-events-program-manager-apple-ads?team=MKTG": "Sales Events Program Manager- Apple Ads",
    "https://jobs.apple.com/en-us/details/200702391-3401/app-intents-framework-engineer?team=SFTWR": "App Intents Framework Engineer",
+   "https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR": "Compute Runtime Software Engineer",
    "https://jobs.apple.com/en-us/details/200702422-0321/ml-system-software-engineer?team=OPMFG": "ML System Software Engineer"
   },
   "Arm": {
@@ -23748,6 +23755,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140520": "Principal Silicon Design Engineer and/or Senior Principal Silicon Design Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140529": "Principal Physical Design Engineer and/or Senior Principal Physical Design Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140531": "Principal Silicon Engineer - Design for Testability (DFT)",
+   "https://apply.careers.microsoft.com/careers/job/1970393557140540": "Senior Physical Design Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140543": "Principal Silicon Validation Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140544": "Principal Silicon Architect",
    "https://apply.careers.microsoft.com/careers/job/1970393557140545": "Physical Design Engineer II and/or Senior Physical Design Engineer",
