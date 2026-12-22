@@ -4095,6 +4095,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/112530347870036678-ai-sales-specialist-manager-professional-services-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/112625249467409094-senior-software-developer-primes-web-observability-and-uis",
    "https://www.google.com/about/careers/applications/jobs/results/112649396847289030-software-engineering-manager-ii-block-storage-control-plane",
+   "https://www.google.com/about/careers/applications/jobs/results/112707541040800454-silicon-validation-engineer",
    "https://www.google.com/about/careers/applications/jobs/results/112757856582673094-associate-principal-analyst-trust-and-safety-rbm",
    "https://www.google.com/about/careers/applications/jobs/results/112834912590930630-research-engineer-responsible-frontier-ai-deepmind",
    "https://www.google.com/about/careers/applications/jobs/results/112850349777134278-analyst-trust-and-safety-ads-content-safety",
@@ -9220,6 +9221,7 @@
    "893395609294",
    "893395609338",
    "893395627141",
+   "893395656661",
    "893395673557",
    "893395673673",
    "893395673674",
@@ -13218,6 +13220,7 @@
    "https://careers.qualcomm.com/careers/job/446722815968",
    "https://careers.qualcomm.com/careers/job/446722817312",
    "https://careers.qualcomm.com/careers/job/446722818022",
+   "https://careers.qualcomm.com/careers/job/446722855354",
    "https://careers.qualcomm.com/careers/job/446722863286",
    "https://careers.qualcomm.com/careers/job/446722866111",
    "https://careers.qualcomm.com/careers/job/446722866447",
@@ -13228,6 +13231,7 @@
    "https://careers.qualcomm.com/careers/job/446722882691",
    "https://careers.qualcomm.com/careers/job/446722886925",
    "https://careers.qualcomm.com/careers/job/446722888777",
+   "https://careers.qualcomm.com/careers/job/446722889080",
    "https://careers.qualcomm.com/careers/job/446722894824"
   ],
   "Rivian": [
@@ -19017,6 +19021,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/112530347870036678-ai-sales-specialist-manager-professional-services-google-cloud": "AI Sales Specialist Manager, Professional Services, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/112625249467409094-senior-software-developer-primes-web-observability-and-uis": "Senior Software Developer, Primes Web Observability and UIs",
    "https://www.google.com/about/careers/applications/jobs/results/112649396847289030-software-engineering-manager-ii-block-storage-control-plane": "Software Engineering Manager II, Block Storage Control Plane",
+   "https://www.google.com/about/careers/applications/jobs/results/112707541040800454-silicon-validation-engineer": "Silicon Validation Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/112757856582673094-associate-principal-analyst-trust-and-safety-rbm": "Associate Principal Analyst, Trust and Safety, RBM",
    "https://www.google.com/about/careers/applications/jobs/results/112834912590930630-research-engineer-responsible-frontier-ai-deepmind": "Research Engineer, Responsible Frontier AI, DeepMind",
    "https://www.google.com/about/careers/applications/jobs/results/112850349777134278-analyst-trust-and-safety-ads-content-safety": "Analyst, Trust and Safety, Ads Content Safety",
@@ -23967,6 +23972,7 @@
    "893395609294": "ASIC Design Engineer - Hardware",
    "893395609338": "Senior Thermal Mechanical Photonic Designer",
    "893395627141": "Senior Storage Production Engineer - DGX Cloud",
+   "893395656661": "Chip Design Verification Engineer",
    "893395673557": "Manager, Networking Firmware",
    "893395673673": "Manager, Firmware",
    "893395673674": "Principal Graphics Developer Tools Engineer",
@@ -27928,6 +27934,7 @@
    "https://careers.qualcomm.com/careers/job/446722815968": "Digital Hardware Engineer",
    "https://careers.qualcomm.com/careers/job/446722817312": "DDR Validation Lead, Senior Staff (AI Accelerator Platform)",
    "https://careers.qualcomm.com/careers/job/446722818022": "Support Engineering Intern",
+   "https://careers.qualcomm.com/careers/job/446722855354": "CPU Formal Verification Engineer - Cambridge, UK",
    "https://careers.qualcomm.com/careers/job/446722863286": "Audio Tuning Software Customer Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722866111": "Platform BSP Software Engineer - BSP Services",
    "https://careers.qualcomm.com/careers/job/446722866447": "Senior Platform BSP Software Engineer - RTOS Kernel",
@@ -27938,6 +27945,7 @@
    "https://careers.qualcomm.com/careers/job/446722882691": "Sr Staff CPU/NPU Architecture RTL Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722886925": "CPU Server Physical Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722888777": "PCIe Software Applications Engineer - Neihu",
+   "https://careers.qualcomm.com/careers/job/446722889080": "Systems Engineer \u2014 SoC System Modeling",
    "https://careers.qualcomm.com/careers/job/446722894824": "Design Implementation Engineer, Senior"
   },
   "Rivian": {
