@@ -1,8 +1,10 @@
 {
  "failures": {
   "AMD": 6,
+  "Broadcom": 1,
   "Rivian": 6,
   "SambaNova": 6,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2826,7 +2828,10 @@
    "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV",
    "https://jobs.apple.com/en-us/details/200702730-3715/aso-readiness-program-manager?team=CUST",
-   "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-nlp-llm-2027-new-grad?team=MLAI"
+   "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-nlp-llm-2027-new-grad?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200702794-3956/cellular-system-performance-characterization-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200702796-3956/cellular-system-performance-characterization-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -4692,6 +4697,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/139004972959179462-software-engineer-aiml-ops-google-maps",
    "https://www.google.com/about/careers/applications/jobs/results/139048201805013702-lead-semiconductor-supplier-quality-engineer-google-cloud-infrastructure-supply-chain-and-manufacturing-operations",
    "https://www.google.com/about/careers/applications/jobs/results/139059064851047110-product-solutions-engineer-gtech-customer-experience",
+   "https://www.google.com/about/careers/applications/jobs/results/139135058928640710-senior-software-engineer-aiml-youtube-ads-creative-optimization",
    "https://www.google.com/about/careers/applications/jobs/results/139234508896379590-software-engineer-manager-core-verifications-selfie",
    "https://www.google.com/about/careers/applications/jobs/results/139284330517013190-data-center-facilities-technician",
    "https://www.google.com/about/careers/applications/jobs/results/139330943797076678-group-product-manager-youtube-creator-partnerships",
@@ -18147,7 +18153,10 @@
    "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR": "Senior Process Integration Engineer",
    "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV": "Talent Specialist, 12 months contract",
    "https://jobs.apple.com/en-us/details/200702730-3715/aso-readiness-program-manager?team=CUST": "ASO Readiness Program Manager",
-   "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-nlp-llm-2027-new-grad?team=MLAI": "Machine Learning Engineer - NLP/LLM (2027 New Grad)"
+   "https://jobs.apple.com/en-us/details/200702747-0351/machine-learning-engineer-nlp-llm-2027-new-grad?team=MLAI": "Machine Learning Engineer - NLP/LLM (2027 New Grad)",
+   "https://jobs.apple.com/en-us/details/200702794-3956/cellular-system-performance-characterization-engineer?team=HRDWR": "Cellular System Performance Characterization Engineer",
+   "https://jobs.apple.com/en-us/details/200702796-3956/cellular-system-performance-characterization-engineer?team=HRDWR": "Cellular System Performance Characterization Engineer",
+   "https://jobs.apple.com/en-us/details/200702797-3337/software-engineer-commerce-engineering?team=SFTWR": "Software Engineer, Commerce Engineering"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -19945,6 +19954,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/139004972959179462-software-engineer-aiml-ops-google-maps": "Software Engineer, AI/ML Ops, Google Maps",
    "https://www.google.com/about/careers/applications/jobs/results/139048201805013702-lead-semiconductor-supplier-quality-engineer-google-cloud-infrastructure-supply-chain-and-manufacturing-operations": "Lead Semiconductor Supplier Quality Engineer, Google Cloud, Infrastructure Supply Chain and Manufacturing Operations",
    "https://www.google.com/about/careers/applications/jobs/results/139059064851047110-product-solutions-engineer-gtech-customer-experience": "Product Solutions Engineer, gTech Customer Experience",
+   "https://www.google.com/about/careers/applications/jobs/results/139135058928640710-senior-software-engineer-aiml-youtube-ads-creative-optimization": "Senior Software Engineer, AI/ML, YouTube Ads Creative Optimization",
    "https://www.google.com/about/careers/applications/jobs/results/139234508896379590-software-engineer-manager-core-verifications-selfie": "Software Engineer Manager, Core Verifications, Selfie",
    "https://www.google.com/about/careers/applications/jobs/results/139284330517013190-data-center-facilities-technician": "Data Center Facilities Technician",
    "https://www.google.com/about/careers/applications/jobs/results/139330943797076678-group-product-manager-youtube-creator-partnerships": "Group Product Manager, YouTube Creator Partnerships",
