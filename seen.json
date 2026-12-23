@@ -1,9 +1,10 @@
 {
  "failures": {
   "AMD": 6,
+  "Microsoft": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 3,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -6525,6 +6526,7 @@
    "/job/Hyderabad/Senior-Staff-QA-Engineer--C-C----Python--CXL--PCIE-_2601104",
    "/job/IL---Petah-Tikva/Staff-Engineer--Physical-Design_2605534",
    "/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571",
+   "/job/Irvine-CA/Analog-Verification--Sr-Staff_2605794",
    "/job/Irvine-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605398",
    "/job/Irvine-CA/Senior-Financial-Analyst_2602744",
    "/job/Irvine-CA/Senior-Hardware---Silicon-Validation-Engineer_2605682",
@@ -6575,6 +6577,7 @@
    "/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1",
    "/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1",
    "/job/Santa-Clara-CA/Advanced-Packaging-Optical-Integration-Engineer_2605560",
+   "/job/Santa-Clara-CA/Analog-Verification--Sr-Staff_2605795",
    "/job/Santa-Clara-CA/Application-Engineering-Director_2605768",
    "/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
    "/job/Santa-Clara-CA/Brand-Strategy-Intern--MBA---Summer-2027_2603989-1",
@@ -13531,7 +13534,8 @@
    "https://careers.qualcomm.com/careers/job/446722927736",
    "https://careers.qualcomm.com/careers/job/446722928077",
    "https://careers.qualcomm.com/careers/job/446722928164",
-   "https://careers.qualcomm.com/careers/job/446722930207"
+   "https://careers.qualcomm.com/careers/job/446722930207",
+   "https://careers.qualcomm.com/careers/job/446722944737"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -21649,6 +21653,7 @@
    "/job/Hyderabad/Senior-Staff-QA-Engineer--C-C----Python--CXL--PCIE-_2601104": "Senior Staff QA Engineer (C. C++, Python, CXL, PCIE)",
    "/job/IL---Petah-Tikva/Staff-Engineer--Physical-Design_2605534": "Staff Engineer, Physical Design",
    "/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571": "AMS CAD Engineer Intern",
+   "/job/Irvine-CA/Analog-Verification--Sr-Staff_2605794": "Analog Verification, Sr. Staff",
    "/job/Irvine-CA/Principal-RTL-Design-Engineer---Center-of-Excellence--COE-_2605398": "Principal ASIC Design Engineer - PCIe/CXL",
    "/job/Irvine-CA/Senior-Financial-Analyst_2602744": "Senior Financial Analyst",
    "/job/Irvine-CA/Senior-Hardware---Silicon-Validation-Engineer_2605682": "Senior Hardware & Silicon Validation Engineer",
@@ -21694,6 +21699,7 @@
    "/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165-1": "Accelerated Computing Solutions Analyst - Early Career",
    "/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1": "Accounting Intern, BS - Summer 2027",
    "/job/Santa-Clara-CA/Advanced-Packaging-Optical-Integration-Engineer_2605560": "Advanced Packaging Optical Integration Engineer",
+   "/job/Santa-Clara-CA/Analog-Verification--Sr-Staff_2605795": "Analog Verification, Sr. Staff",
    "/job/Santa-Clara-CA/Application-Engineering-Director_2605768": "Application Engineering Director",
    "/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1": "Applied AI/ML Research Scientist Intern, MS - Summer 2027",
    "/job/Santa-Clara-CA/Brand-Strategy-Intern--MBA---Summer-2027_2603989-1": "Brand Strategy Intern, MBA - Summer 2027",
@@ -28562,7 +28568,8 @@
    "https://careers.qualcomm.com/careers/job/446722927736": "#Embedded Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722928077": "Digital Test Engineer",
    "https://careers.qualcomm.com/careers/job/446722928164": "AI Software Applications Engineer",
-   "https://careers.qualcomm.com/careers/job/446722930207": "RISCV Infra System IP Design-Staff Engineer"
+   "https://careers.qualcomm.com/careers/job/446722930207": "RISCV Infra System IP Design-Staff Engineer",
+   "https://careers.qualcomm.com/careers/job/446722944737": "ASICS Design Engineer, Senior Staff"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
