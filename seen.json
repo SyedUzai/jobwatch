@@ -1,9 +1,10 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 6,
+  "Samsung": 5,
   "Tesla": 6,
   "xAI": 6
  },
@@ -14771,6 +14772,7 @@
    "7374300",
    "7382506",
    "7387093",
+   "7409556",
    "7421737",
    "7429718",
    "7429791",
@@ -29820,6 +29822,7 @@
    "7374300": "Onboard Software Performance Engineer (C++)",
    "7382506": "Senior Android Platform Engineer",
    "7387093": "Tech Lead Manager- Onboard Software Performance",
+   "7409556": "Mechanical Engineer, Vehicle Engineering",
    "7421737": "Senior Staff ML Engineer, Driver Understanding and Evaluation",
    "7429718": "Staff Machine Learning Engineer, Infrastructure",
    "7429791": "Staff Machine Learning Engineer, Mapping",
