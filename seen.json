@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2816,7 +2816,8 @@
    "https://jobs.apple.com/en-us/details/200702661-0836/engineering-program-manager-apple-information-security?team=MLAI",
    "https://jobs.apple.com/en-us/details/200702661-3337/engineering-program-manager-apple-information-security?team=MLAI",
    "https://jobs.apple.com/en-us/details/200702662-0365/%EF%A3%BF-noise-vibration-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST"
+   "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST",
+   "https://jobs.apple.com/en-us/details/200702691-6482/apple-media-services-payments-lead-japan-and-south-korea?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -13405,7 +13406,8 @@
    "https://careers.qualcomm.com/careers/job/446722889080",
    "https://careers.qualcomm.com/careers/job/446722894824",
    "https://careers.qualcomm.com/careers/job/446722898458",
-   "https://careers.qualcomm.com/careers/job/446722914640"
+   "https://careers.qualcomm.com/careers/job/446722914640",
+   "https://careers.qualcomm.com/careers/job/446722928077"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -17971,7 +17973,8 @@
    "https://jobs.apple.com/en-us/details/200702661-0836/engineering-program-manager-apple-information-security?team=MLAI": "Engineering Program Manager, Apple Information Security",
    "https://jobs.apple.com/en-us/details/200702661-3337/engineering-program-manager-apple-information-security?team=MLAI": "Engineering Program Manager, Apple Information Security",
    "https://jobs.apple.com/en-us/details/200702662-0365/%EF%A3%BF-noise-vibration-engineer?team=HRDWR": "\uf8ff Noise & Vibration Engineer",
-   "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST": "US-Business Pro"
+   "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST": "US-Business Pro",
+   "https://jobs.apple.com/en-us/details/200702691-6482/apple-media-services-payments-lead-japan-and-south-korea?team=SLDEV": "Apple Media Services Payments Lead, Japan and South Korea"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -28307,7 +28310,8 @@
    "https://careers.qualcomm.com/careers/job/446722889080": "Systems Engineer \u2014 SoC System Modeling",
    "https://careers.qualcomm.com/careers/job/446722894824": "Design Implementation Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722898458": "ASICS Design Verification Engineer- Sr. Engineer",
-   "https://careers.qualcomm.com/careers/job/446722914640": "Design Engineer, Compute Subsystems"
+   "https://careers.qualcomm.com/careers/job/446722914640": "Design Engineer, Compute Subsystems",
+   "https://careers.qualcomm.com/careers/job/446722928077": "Digital Test Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
