@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
+  "Samsung": 2,
   "Tesla": 6,
   "xAI": 6
  },
@@ -9059,7 +9059,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140571",
    "https://apply.careers.microsoft.com/careers/job/1970393557140572",
    "https://apply.careers.microsoft.com/careers/job/1970393557140606",
-   "https://apply.careers.microsoft.com/careers/job/1970393557140873"
+   "https://apply.careers.microsoft.com/careers/job/1970393557140873",
+   "https://apply.careers.microsoft.com/careers/job/1970393557157433"
   ],
   "Nvidia": [
    "893375056870",
@@ -10184,6 +10185,7 @@
    "893399076116",
    "893399076119",
    "893399076140",
+   "893399081518",
    "893399081583",
    "893399081622",
    "893399081637",
@@ -24068,7 +24070,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140571": "Principal Networking Hardware Engineer and/or Senior Principal Networking Hardware Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140572": "Principal Optical Engineer, Hardware",
    "https://apply.careers.microsoft.com/careers/job/1970393557140606": "Data Center Critical Environment Mechanical Engineer",
-   "https://apply.careers.microsoft.com/careers/job/1970393557140873": "Principal Software Engineer"
+   "https://apply.careers.microsoft.com/careers/job/1970393557140873": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557157433": "Principal Solution Architect - Apps & AI"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -25189,6 +25192,7 @@
    "893399076116": "Senior Compiler Engineer, Machine Learning \u2013 GPU",
    "893399076119": "Software Verification Engineer - Networking",
    "893399076140": "Senior System Software Engineer - GPU Server",
+   "893399081518": "Security and Networking Research Student, Data Science and AI",
    "893399081583": "Senior Sim-to-Real Robotics Engineer, Humanoids \u2013 Isaac Sim",
    "893399081622": "Senior System Software Engineer, Build and Test Infrastructure",
    "893399081637": "Senior System Software Engineer, CPU",
