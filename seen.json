@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -5657,6 +5657,7 @@
    "/job/Malaysia-Penang/Manufacturing-Technical-Supervisor_JR0289323",
    "/job/Malaysia-Penang/Material-Supply-Chain-Technical-Analyst_JR0289600",
    "/job/Malaysia-Penang/Mechanical-Engineer_JR0288319",
+   "/job/Malaysia-Penang/Mechanical-Engineer_JR0290363",
    "/job/Malaysia-Penang/Memory-Electrical-Validation-Engineer_JR0288589",
    "/job/Malaysia-Penang/Memory-Electrical-Validation-Engineer_JR0288594",
    "/job/Malaysia-Penang/Module-Engineer_JR0287230-1",
@@ -6094,6 +6095,7 @@
    "/job/US-Oregon-Hillsboro/Industrial-Engineer_JR0289928-1",
    "/job/US-Oregon-Hillsboro/Install-Qualification-Operations-Specialist--contract-_JR0286755-1",
    "/job/US-Oregon-Hillsboro/Intel-Contract-Employee---Intel-Foundry-Module-Development-Engineer---Fab-25_JR0290397",
+   "/job/US-Oregon-Hillsboro/Intel-Foundry---Senior-Field-Service-Specialist---External-OEM---ICE-Transition-Pathway--LTD---HVM--ICE_JR0290404",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617",
@@ -20695,6 +20697,7 @@
    "/job/Malaysia-Penang/Manufacturing-Technical-Supervisor_JR0289323": "Manufacturing Technical Supervisor",
    "/job/Malaysia-Penang/Material-Supply-Chain-Technical-Analyst_JR0289600": "Material Supply Chain Technical Analyst",
    "/job/Malaysia-Penang/Mechanical-Engineer_JR0288319": "Mechanical Engineer",
+   "/job/Malaysia-Penang/Mechanical-Engineer_JR0290363": "Mechanical Engineer",
    "/job/Malaysia-Penang/Memory-Electrical-Validation-Engineer_JR0288589": "Memory Electrical Validation Engineer",
    "/job/Malaysia-Penang/Memory-Electrical-Validation-Engineer_JR0288594": "Memory Electrical Validation Engineer",
    "/job/Malaysia-Penang/Module-Engineer_JR0287230-1": "Module Engineer",
@@ -21115,6 +21118,7 @@
    "/job/US-Oregon-Hillsboro/Industrial-Engineer_JR0289928-1": "Industrial Engineer",
    "/job/US-Oregon-Hillsboro/Install-Qualification-Operations-Specialist--contract-_JR0286755-1": "Install Qualification Operations Specialist (contract)",
    "/job/US-Oregon-Hillsboro/Intel-Contract-Employee---Intel-Foundry-Module-Development-Engineer---Fab-25_JR0290397": "Intel Contract Employee - Intel Foundry Module Development Engineer \u2013 Fab 25",
+   "/job/US-Oregon-Hillsboro/Intel-Foundry---Senior-Field-Service-Specialist---External-OEM---ICE-Transition-Pathway--LTD---HVM--ICE_JR0290404": "Intel Foundry - Senior Field Service Specialist \u2013 External OEM & ICE Transition Pathway (LTD / HVM) ICE",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598": "Intel Foundry Device Infrastructure Development Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572": "Intel Foundry LTD Product Yield Development Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617": "Module Development Engineer (Ph.D.) - Intel Foundry",
@@ -30238,6 +30242,7 @@
   "AMD": true,
   "Rivian": true,
   "SambaNova": true,
+  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
