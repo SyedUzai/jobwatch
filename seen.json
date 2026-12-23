@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -13364,6 +13364,11 @@
    "https://careers.qualcomm.com/careers/job/446722763848",
    "https://careers.qualcomm.com/careers/job/446722764720",
    "https://careers.qualcomm.com/careers/job/446722764732",
+   "https://careers.qualcomm.com/careers/job/446722765387",
+   "https://careers.qualcomm.com/careers/job/446722765664",
+   "https://careers.qualcomm.com/careers/job/446722765688",
+   "https://careers.qualcomm.com/careers/job/446722766527",
+   "https://careers.qualcomm.com/careers/job/446722766658",
    "https://careers.qualcomm.com/careers/job/446722771399",
    "https://careers.qualcomm.com/careers/job/446722778317",
    "https://careers.qualcomm.com/careers/job/446722778406",
@@ -13407,6 +13412,7 @@
    "https://careers.qualcomm.com/careers/job/446722894824",
    "https://careers.qualcomm.com/careers/job/446722898458",
    "https://careers.qualcomm.com/careers/job/446722914640",
+   "https://careers.qualcomm.com/careers/job/446722927736",
    "https://careers.qualcomm.com/careers/job/446722928077"
   ],
   "Rivian": [
@@ -28268,6 +28274,11 @@
    "https://careers.qualcomm.com/careers/job/446722763848": "SoC Power Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722764720": "DSP Performance verification Engineer",
    "https://careers.qualcomm.com/careers/job/446722764732": "Module Supplier Quality Staff Engineer (SQE)",
+   "https://careers.qualcomm.com/careers/job/446722765387": "Shanghai Event - AI SW Engineer(Multiple Specializations)",
+   "https://careers.qualcomm.com/careers/job/446722765664": "Shanghai Event - SW Test Engineer (AI, Multimedia, Linux/Android System)",
+   "https://careers.qualcomm.com/careers/job/446722765688": "Beijing Event - AI SW Engineer(Multiple Specializations)",
+   "https://careers.qualcomm.com/careers/job/446722766527": "Shanghai Event - Linux Kernel, Android Performance, Power, Stability, Integration SW Engineer",
+   "https://careers.qualcomm.com/careers/job/446722766658": "Shanghai Event - Multimedia SW Engineer(Camera, Display,Graphics, Audio)",
    "https://careers.qualcomm.com/careers/job/446722771399": "Linux Kernel and Virtualization Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446722778317": "Sr Engineer- PPAT",
    "https://careers.qualcomm.com/careers/job/446722778406": "Display ASIC Design and Implementation Engineer (Sr to Staff )",
@@ -28311,6 +28322,7 @@
    "https://careers.qualcomm.com/careers/job/446722894824": "Design Implementation Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722898458": "ASICS Design Verification Engineer- Sr. Engineer",
    "https://careers.qualcomm.com/careers/job/446722914640": "Design Engineer, Compute Subsystems",
+   "https://careers.qualcomm.com/careers/job/446722927736": "#Embedded Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722928077": "Digital Test Engineer"
   },
   "Rivian": {
