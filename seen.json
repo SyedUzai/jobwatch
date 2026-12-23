@@ -2804,7 +2804,14 @@
    "https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200702588-0836/business-operations-project-manager-marketplace-platforms-technologies?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200702588-0836/business-operations-project-manager-marketplace-platforms-technologies?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200702659-0157/sr-engineering-program-manager-apple-information-security?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200702659-0836/sr-engineering-program-manager-apple-information-security?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200702659-3337/sr-engineering-program-manager-apple-information-security?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200702661-0157/engineering-program-manager-apple-information-security?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200702661-0836/engineering-program-manager-apple-information-security?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200702661-3337/engineering-program-manager-apple-information-security?team=MLAI",
+   "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -17931,7 +17938,14 @@
    "https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR": "Machine Learning Research Engineer, Graphics & Compute Accel",
    "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR": "Software Engineer - Device Management & Partners, CoreOS",
    "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
-   "https://jobs.apple.com/en-us/details/200702588-0836/business-operations-project-manager-marketplace-platforms-technologies?team=SFTWR": "Business Operations Project Manager, Marketplace Platforms & Technologies"
+   "https://jobs.apple.com/en-us/details/200702588-0836/business-operations-project-manager-marketplace-platforms-technologies?team=SFTWR": "Business Operations Project Manager, Marketplace Platforms & Technologies",
+   "https://jobs.apple.com/en-us/details/200702659-0157/sr-engineering-program-manager-apple-information-security?team=MLAI": "Sr. Engineering Program Manager, Apple Information Security",
+   "https://jobs.apple.com/en-us/details/200702659-0836/sr-engineering-program-manager-apple-information-security?team=MLAI": "Sr. Engineering Program Manager, Apple Information Security",
+   "https://jobs.apple.com/en-us/details/200702659-3337/sr-engineering-program-manager-apple-information-security?team=MLAI": "Sr. Engineering Program Manager, Apple Information Security",
+   "https://jobs.apple.com/en-us/details/200702661-0157/engineering-program-manager-apple-information-security?team=MLAI": "Engineering Program Manager, Apple Information Security",
+   "https://jobs.apple.com/en-us/details/200702661-0836/engineering-program-manager-apple-information-security?team=MLAI": "Engineering Program Manager, Apple Information Security",
+   "https://jobs.apple.com/en-us/details/200702661-3337/engineering-program-manager-apple-information-security?team=MLAI": "Engineering Program Manager, Apple Information Security",
+   "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST": "US-Business Pro"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
