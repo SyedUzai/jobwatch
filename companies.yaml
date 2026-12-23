@@ -4,7 +4,7 @@
 # Source types:
 #   greenhouse / ashby / lever  → whole public job board (fast, reliable)
 #   workday                     → Workday careers API, searched with search_queries
-#                                 (paced + cookies to avoid 429s; falls back to the browser)
+#                                 (called from inside headless Chrome to avoid 429 blocks)
 #   eightfold                   → Eightfold career sites (Nvidia)
 #   tesla                       → Tesla's careers feed
 #

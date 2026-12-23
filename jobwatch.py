@@ -124,12 +124,13 @@ def load_dotenv(path: Path) -> None:
 RATE_LIMIT_WAITS = [5, 15, 30]  # seconds to back off after a 429 "Too Many Requests"
 
 
-def http_request(method: str, url: str, session: requests.Session | None = None, **kw) -> requests.Response:
+def http_request(method: str, url: str, session: requests.Session | None = None,
+                 waits: list[int] | None = None, **kw) -> requests.Response:
     """GET/POST with one retry on network errors and polite back-off on 429/503."""
     kw.setdefault("timeout", TIMEOUT)
     kw.setdefault("headers", {"User-Agent": UA, "Accept": "application/json"})
     send = (session or requests).request
-    waits = list(RATE_LIMIT_WAITS)
+    waits = list(RATE_LIMIT_WAITS if waits is None else waits)
     net_retries = 1
     while True:
         try:
@@ -241,53 +242,107 @@ def fetch_lever(src: dict, cfg: dict) -> list[Job]:
                 (j.get("categories") or {}).get("location", ""), age_from(j.get("createdAt"))) for j in data]
 
 
+# Runs the same search request from inside the loaded careers page, so it carries the browser's own
+# cookies and network fingerprint. Returns [status, body text].
+WORKDAY_FETCH_JS = """async ([url, payload]) => {
+  const headers = {'Accept': 'application/json', 'Content-Type': 'application/json'};
+  const m = document.cookie.match(/CALYPSO_CSRF_TOKEN=([^;]+)/);
+  if (m) headers['X-CALYPSO-CSRF-TOKEN'] = m[1];
+  const r = await fetch(url, {method: 'POST', headers, body: JSON.stringify(payload)});
+  return [r.status, await r.text()];
+}"""
+
+
 def fetch_workday(src: dict, cfg: dict) -> list[Job]:
-    """Workday careers API, made to look like a normal visit (cookies, Origin/Referer) and
-    paced to avoid 429s. If Workday still rate-limits us, render the search page instead."""
+    """Workday careers API. Workday often answers plain scripts with 429, so this tries, in order:
+    API requests made inside a real browser page, plain requests, then reading the rendered page. Whatever was collected before a block is kept, and the newest postings are read first."""
     host, tenant, site = src["host"], src["tenant"], src["site"]
     home = f"https://{host}/en-US/{site}"
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     pages = int(src.get("pages", 1))
     pause = float(src.get("pause_s", 2.5))
     qs = queries_for(src, cfg, "search_queries")
+    # A blank search returns the site's newest postings first; read those, then the keyword searches.
+    todo = [("", p) for p in range(int(src.get("latest_pages", 3)))]
+    todo += [(q, p) for q in qs if q for p in range(pages)]
     jobs: dict[str, Job] = {}
-    try:
-        s = requests.Session()
-        base_headers = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"}
-        http_get(home, session=s, headers={**base_headers, "Accept": "text/html"})  # sets cookies
-        api_headers = {**base_headers, "Accept": "application/json", "Content-Type": "application/json",
-                       "Origin": f"https://{host}", "Referer": home}
-        # A blank search returns the site's newest postings first; read those, then the keyword searches.
-        passes = [("", int(src.get("latest_pages", 3)))] + [(q, pages) for q in qs if q]
-        for q, n_pages in passes:
-            for p in range(n_pages):
-                time.sleep(pause)
-                data = http_post(api, {"appliedFacets": {}, "limit": 20, "offset": p * 20,
-                                       "searchText": q}, session=s, headers=api_headers).json()
-                posts = data.get("jobPostings", [])
-                for j in posts:
-                    path = j.get("externalPath", "")
-                    if path:
-                        jobs[path] = Job(path, j.get("title", ""), home + path, j.get("locationsText", ""),
-                                         age_from(j.get("postedOn")))
-                if len(posts) < 20:
-                    break
-        return list(jobs.values())
-    except requests.HTTPError as e:
-        if e.response is None or e.response.status_code not in (401, 403, 429):
-            raise
-        api_err = f"API {e.response.status_code}"
+    errors: list[str] = []
 
-    # Fallback: let a real browser load the search page (it calls the same API with full browser cookies).
+    def search_all(post) -> None:
+        """Work through `todo`, removing each search once it is done so the next method resumes there."""
+        while todo:
+            q, p = todo[0]
+            time.sleep(pause)
+            posts = post({"appliedFacets": {}, "limit": 20, "offset": p * 20,
+                          "searchText": q}).get("jobPostings", [])
+            for j in posts:
+                path = j.get("externalPath", "")
+                if path:
+                    jobs[path] = Job(path, j.get("title", ""), home + path, j.get("locationsText", ""),
+                                     age_from(j.get("postedOn")))
+            todo.pop(0)
+            if len(posts) < 20:  # last page of this search
+                todo[:] = [t for t in todo if t[0] != q]
+
+    # 1. From inside a real browser page. This goes first because a blocked script request can get
+    # the browser blocked too for a while.
+    try:
+        page = Browser.page()
+        try:
+            def open_home() -> None:
+                page.goto(home, wait_until="domcontentloaded", timeout=30000)
+                page.wait_for_timeout(3000)
+
+            def browser_post(body: dict) -> dict:
+                for wait in (10, 20, None):
+                    try:
+                        status, text = page.evaluate(WORKDAY_FETCH_JS, [api, body])
+                    except Exception:  # when blocking, Workday can redirect the page to another site
+                        status, text = "page blocked", ""
+                    if status == 200:
+                        return json.loads(text)
+                    if wait is None or status not in (429, 503, "page blocked"):
+                        break
+                    page.wait_for_timeout(wait * 1000)
+                    open_home()
+                raise RuntimeError(str(status))
+
+            open_home()
+            search_all(browser_post)
+        finally:
+            page.context.close()
+    except Exception as e:
+        errors.append(f"in-browser API: {str(e).splitlines()[0][:80] if str(e) else type(e).__name__}")
+
+    # 2. Plain requests for whatever is left (also covers running without Playwright installed).
+    if todo:
+        try:
+            s = requests.Session()
+            base_headers = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"}
+            http_get(home, session=s, waits=[5], headers={**base_headers, "Accept": "text/html"})  # sets cookies
+            api_headers = {**base_headers, "Accept": "application/json", "Content-Type": "application/json",
+                           "Origin": f"https://{host}", "Referer": home}
+            search_all(lambda body: http_post(api, body, session=s, waits=[5], headers=api_headers).json())
+        except (requests.RequestException, ValueError) as e:
+            code = getattr(getattr(e, "response", None), "status_code", None)
+            errors.append(f"API {code or type(e).__name__}")
+    if not todo:
+        return list(jobs.values())
+    if jobs:
+        print(f"    {src.get('name', host)}: partial results, {len(todo)} searches not done ({'; '.join(errors)})")
+        return list(jobs.values())
+
+    # 3. Nothing at all yet: read the rendered search page, newest postings first.
     try:
         found = fetch_browser({"url": f"{home}?q={{query}}", "link": r"/job/", "wait_ms": 8000},
-                              {"browser_queries": qs[:3]})
+                              {"browser_queries": [""] + [q for q in qs if q][:3]})
     except Exception as e:
-        raise RuntimeError(f"{api_err}; browser fallback: {e}")
+        raise RuntimeError(f"{'; '.join(errors)}; browser fallback: {e}")
     for j in found:  # use the same ID format as the API so switching methods never re-alerts
         m = re.search(r"(/job/[^?#]+)", j.url)
         if m:
             jobs[m.group(1)] = Job(m.group(1), j.title, j.url, j.location)
+    print(f"    {src.get('name', host)}: partial results, read from the rendered page ({'; '.join(errors)})")
     return list(jobs.values())
 
 
