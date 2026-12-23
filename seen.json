@@ -1,6 +1,7 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -13441,7 +13442,8 @@
    "https://careers.qualcomm.com/careers/job/446722917241",
    "https://careers.qualcomm.com/careers/job/446722927736",
    "https://careers.qualcomm.com/careers/job/446722928077",
-   "https://careers.qualcomm.com/careers/job/446722928164"
+   "https://careers.qualcomm.com/careers/job/446722928164",
+   "https://careers.qualcomm.com/careers/job/446722930207"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -14079,6 +14081,7 @@
    "/job/1530-FM-973-Taylor-TX-USA/THU-Service-Quality-and-Reliability-Engineer_R122076-1",
    "/job/1530-FM-973-Taylor-TX-USA/THU-Service-Rigging-Support-Engineer_R122074",
    "/job/1530-FM-973-Taylor-TX-USA/Technician--Manufacturing-Operations-21_R121600",
+   "/job/1530-FM-973-Taylor-TX-USA/Tool-Hookup-Cost-Leader_R119762",
    "/job/1530-FM-973-Taylor-TX-USA/Workplace-Services---Operations-Professional_R121862",
    "/job/1530-FM-973-Taylor-TX-USA/Workspace-Solutions-CMS-Professional_R122451",
    "/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-New-Grad--SEED--Program_R119156-1",
@@ -14105,6 +14108,7 @@
    "/job/240-Dividend-Dr-Coppell-TX-USA/Professional-II--Business-Performance-Management_R122868",
    "/job/250-Americana-Way-Glendale-CA-USA/Samsung-Experience-Store---Store-Lead_R122731",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Autonomous-Equipment-Engineer_R121494",
+   "/job/284-Mawsons-Way-Newberry-SC-USA/CNC-Programmer_R121250",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Computer-Systems-Analyst_R122765",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Development-Purchasing-Part-Leader_R121859",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Electrical-Technician_R121425",
@@ -14218,6 +14222,7 @@
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Legal-Counsel--Labor---Employment-Law_R118556",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager---CE-Retail-Deployment---Installation--Onsite---Plano--TX-_R120398",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--Channel-Marketing--Home-Entertainment-_R121335",
+   "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--DA-Laundry---Parts-Category-Management-and-Expansion-Business_R123180-1",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--MX-B2B-Sales-Operations--Onsite---Plano--TX-_R122443",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--Product-Management---Channel-Marketing--Plano--TX-_R120867",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--Public-Relations_R120064-1",
@@ -28379,7 +28384,8 @@
    "https://careers.qualcomm.com/careers/job/446722917241": "Lead Engineer, Senior - Graphics Driver",
    "https://careers.qualcomm.com/careers/job/446722927736": "#Embedded Software Engineer",
    "https://careers.qualcomm.com/careers/job/446722928077": "Digital Test Engineer",
-   "https://careers.qualcomm.com/careers/job/446722928164": "AI Software Applications Engineer"
+   "https://careers.qualcomm.com/careers/job/446722928164": "AI Software Applications Engineer",
+   "https://careers.qualcomm.com/careers/job/446722930207": "RISCV Infra System IP Design-Staff Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
@@ -28982,6 +28988,7 @@
    "/job/1530-FM-973-Taylor-TX-USA/Senior-VFD-Maintenance-Technician_R121064": "Senior VFD Maintenance Technician",
    "/job/1530-FM-973-Taylor-TX-USA/THU-Service-Architect-Engineer_R122075": "THU Service Architect Engineer",
    "/job/1530-FM-973-Taylor-TX-USA/Technician--Manufacturing-Operations-21_R121600": "Technician, Manufacturing Operations-21",
+   "/job/1530-FM-973-Taylor-TX-USA/Tool-Hookup-Cost-Leader_R119762": "Senior Manager, Tool Hook-Up Cost \u2014 Taylor",
    "/job/1530-FM-973-Taylor-TX-USA/Workplace-Services---Operations-Professional_R121862": "Workplace Services & Operations Professional",
    "/job/1530-FM-973-Taylor-TX-USA/Workspace-Solutions-CMS-Professional_R122451": "Workspace Solutions CMS Professional",
    "/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-New-Grad--SEED--Program_R119156-1": "2027 New Grad: Samsung Emerging Engineer Development Program",
@@ -29007,6 +29014,7 @@
    "/job/240-Dividend-Dr-Coppell-TX-USA/Professional-II--Business-Performance-Management_R122868": "Professional II, Business Performance Management",
    "/job/250-Americana-Way-Glendale-CA-USA/Samsung-Experience-Store---Store-Lead_R122731": "Samsung Experience Store - Store Lead",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Autonomous-Equipment-Engineer_R121494": "Autonomous Equipment Engineer",
+   "/job/284-Mawsons-Way-Newberry-SC-USA/CNC-Programmer_R121250": "CNC Programmer",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Computer-Systems-Analyst_R122765": "Computer Systems Analyst",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Development-Purchasing-Part-Leader_R121859": "Development Purchasing Part Leader",
    "/job/284-Mawsons-Way-Newberry-SC-USA/Electrical-Technician_R121425": "Electrical Technician",
@@ -29118,6 +29126,7 @@
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Legal-Counsel--Labor---Employment-Law_R118556": "Senior Legal Counsel, Labor & Employment Law",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager---CE-Retail-Deployment---Installation--Onsite---Plano--TX-_R120398": "Senior Manager \u2013 CE Retail Deployment & Installation (Onsite - Plano, TX)",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--Channel-Marketing--Home-Entertainment-_R121335": "Senior Manager, Channel Marketing (Home Entertainment)",
+   "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--DA-Laundry---Parts-Category-Management-and-Expansion-Business_R123180-1": "Senior Manager, DA Laundry & Parts Category Management and Expansion Business",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--MX-B2B-Sales-Operations--Onsite---Plano--TX-_R122443": "Senior Manager, MX B2B Sales Operations (Onsite - Plano, TX)",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--Product-Management---Channel-Marketing--Plano--TX-_R120867": "Senior Manager, Product Management - Channel Marketing (Plano, TX)",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Manager--Public-Relations_R120064-1": "Senior Manager, Public Relations",
