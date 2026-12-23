@@ -3,7 +3,6 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -9105,6 +9104,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139882",
    "https://apply.careers.microsoft.com/careers/job/1970393557139902",
    "https://apply.careers.microsoft.com/careers/job/1970393557139937",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139941",
    "https://apply.careers.microsoft.com/careers/job/1970393557140025",
    "https://apply.careers.microsoft.com/careers/job/1970393557140030",
    "https://apply.careers.microsoft.com/careers/job/1970393557140130",
@@ -21767,7 +21767,7 @@
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer---EMIR_2605124": "Principal Analog/Mixed Signal CAD Engineer - EMIR",
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Applications-Engineer---High-Speed-SerDes_2605630": "Principal Applications Engineer - High-Speed SerDes",
-   "/job/Santa-Clara-CA/Principal-Engineer--Applications----CPO-NPO--Cloud-Optics-_2605696": "Principal Engineer, Applications -  CPO/NPO (Cloud Optics)",
+   "/job/Santa-Clara-CA/Principal-Engineer--Applications----CPO-NPO--Cloud-Optics-_2605696": "Principal Engineer, Applications - CPO/NPO (Cloud Optics)",
    "/job/Santa-Clara-CA/Principal-Engineer--Digital-IC-Design_2605667": "Principal Engineer, Digital IC Design",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
    "/job/Santa-Clara-CA/Principal-Engineer--Power-Integrity_2604962": "Principal Engineer, Power Integrity",
@@ -24206,6 +24206,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557139882": "Senior Software Engineer - Microsoft Edge, AI Experiences",
    "https://apply.careers.microsoft.com/careers/job/1970393557139902": "Sr Cloud Solution Architect - CTJ - Poly",
    "https://apply.careers.microsoft.com/careers/job/1970393557139937": "Senior Validation Engineer - Power and Performance",
+   "https://apply.careers.microsoft.com/careers/job/1970393557139941": "Enterprise Digital Security Specialist",
    "https://apply.careers.microsoft.com/careers/job/1970393557140025": "Senior Electrical Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140030": "Datacenter Project Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557140130": "CoreAI Software Engineer",
@@ -30530,7 +30531,6 @@
   "AMD": true,
   "Rivian": true,
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
