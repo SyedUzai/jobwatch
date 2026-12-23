@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -2821,7 +2821,8 @@
    "https://jobs.apple.com/en-us/details/200702662-0365/%EF%A3%BF-noise-vibration-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST",
    "https://jobs.apple.com/en-us/details/200702691-6482/apple-media-services-payments-lead-japan-and-south-korea?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -11275,6 +11276,7 @@
    "a2e1c212-4512-4261-a653-73c22e38eea9",
    "a36322aa-829e-47b0-821d-d15a40733b83",
    "a3825ab9-72b7-4ce3-89f0-9def7b7b15af",
+   "a419f833-613c-4530-9c34-bcd578cd27c3",
    "a4332746-163e-4506-b62a-90758fb7a950",
    "a433a2d5-dda5-434f-aae2-4675a90a0d3f",
    "a4453a40-6853-4361-a7c0-99accafae797",
@@ -18007,7 +18009,8 @@
    "https://jobs.apple.com/en-us/details/200702662-0365/%EF%A3%BF-noise-vibration-engineer?team=HRDWR": "\uf8ff Noise & Vibration Engineer",
    "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST": "US-Business Pro",
    "https://jobs.apple.com/en-us/details/200702691-6482/apple-media-services-payments-lead-japan-and-south-korea?team=SLDEV": "Apple Media Services Payments Lead, Japan and South Korea",
-   "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR": "Senior Process Integration Engineer"
+   "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR": "Senior Process Integration Engineer",
+   "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV": "Talent Specialist, 12 months contract"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -26231,6 +26234,7 @@
    "a2e1c212-4512-4261-a653-73c22e38eea9": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
    "a36322aa-829e-47b0-821d-d15a40733b83": "Software Engineer, Guardian ",
    "a3825ab9-72b7-4ce3-89f0-9def7b7b15af": "Senior HR Business Partner, India (Mumbai/ Bangalore)",
+   "a419f833-613c-4530-9c34-bcd578cd27c3": "Head of AI Transformation, APAC",
    "a4332746-163e-4506-b62a-90758fb7a950": "Forward Deployed Engineer (FDE), Healthcare - Seattle",
    "a433a2d5-dda5-434f-aae2-4675a90a0d3f": "Technical Program Manager, AI Infrastructure & Software Optimization",
    "a4453a40-6853-4361-a7c0-99accafae797": "Technical Sales Enablement Lead, Applied AI Architecture EMEA",
