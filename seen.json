@@ -2822,7 +2822,8 @@
    "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST",
    "https://jobs.apple.com/en-us/details/200702691-6482/apple-media-services-payments-lead-japan-and-south-korea?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV"
+   "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV",
+   "https://jobs.apple.com/en-us/details/200702730-3715/aso-readiness-program-manager?team=CUST"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -4048,6 +4049,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/107330031532810950-analytical-lead-planning-and-measurement-large-customer-sales",
    "https://www.google.com/about/careers/applications/jobs/results/107402195573318342-senior-soc-power-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/107432776814207686-cloud-services-senior-financial-analyst-cloud-gotomarket-finance",
+   "https://www.google.com/about/careers/applications/jobs/results/107535438343742150-technical-program-manager-ii-data-center",
    "https://www.google.com/about/careers/applications/jobs/results/107622429685097158-design-verification-engineer-tpu-silicon-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/107627119789384390-senior-associate-global-product-solutions-network-responsibility",
    "https://www.google.com/about/careers/applications/jobs/results/107651183417402054-senior-physical-design-engineer",
@@ -18080,7 +18082,8 @@
    "https://jobs.apple.com/en-us/details/200702663-0486/us-business-pro?team=APPST": "US-Business Pro",
    "https://jobs.apple.com/en-us/details/200702691-6482/apple-media-services-payments-lead-japan-and-south-korea?team=SLDEV": "Apple Media Services Payments Lead, Japan and South Korea",
    "https://jobs.apple.com/en-us/details/200702696-5471/senior-process-integration-engineer?team=HRDWR": "Senior Process Integration Engineer",
-   "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV": "Talent Specialist, 12 months contract"
+   "https://jobs.apple.com/en-us/details/200702697-3278/talent-specialist-12-months-contract?team=CORSV": "Talent Specialist, 12 months contract",
+   "https://jobs.apple.com/en-us/details/200702730-3715/aso-readiness-program-manager?team=CUST": "ASO Readiness Program Manager"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -19276,6 +19279,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/107244308280550086-web-solutions-engineer-gup-distribution-technology": "Web Solutions Engineer, gUP Distribution Technology",
    "https://www.google.com/about/careers/applications/jobs/results/107330031532810950-analytical-lead-planning-and-measurement-large-customer-sales": "Analytical Lead, Planning and Measurement, Large Customer Sales",
    "https://www.google.com/about/careers/applications/jobs/results/107402195573318342-senior-soc-power-engineer-google-cloud": "Senior SoC Power Engineer, Google Cloud",
+   "https://www.google.com/about/careers/applications/jobs/results/107535438343742150-technical-program-manager-ii-data-center": "Technical Program Manager II, Data Center",
    "https://www.google.com/about/careers/applications/jobs/results/107622429685097158-design-verification-engineer-tpu-silicon-google-cloud": "Design Verification Engineer, TPU, Silicon, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/107651183417402054-senior-physical-design-engineer": "Senior Physical Design Engineer",
    "https://www.google.com/about/careers/applications/jobs/results/107701525802820294-software-engineering-associate-greach-program": "Software Engineering Associate, gReach Program",
