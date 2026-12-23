@@ -2803,7 +2803,8 @@
    "https://jobs.apple.com/en-us/details/200702572-3401/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200702588-0836/business-operations-project-manager-marketplace-platforms-technologies?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -6077,6 +6078,7 @@
    "/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
    "/job/US-Oregon-Hillsboro/Industrial-Engineer_JR0289928-1",
    "/job/US-Oregon-Hillsboro/Install-Qualification-Operations-Specialist--contract-_JR0286755-1",
+   "/job/US-Oregon-Hillsboro/Intel-Contract-Employee---Intel-Foundry-Module-Development-Engineer---Fab-25_JR0290397",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617",
@@ -6145,6 +6147,7 @@
    "/job/US-Oregon-Hillsboro/Senior-Design-Verification-Engineer---Neuromorphic-Computing_JR0286776",
    "/job/US-Oregon-Hillsboro/Senior-F5-Application-Delivery-Network-Engineer_JR0288829",
    "/job/US-Oregon-Hillsboro/Senior-GPU-Performance-Software-Engineer_JR0286580",
+   "/job/US-Oregon-Hillsboro/Senior-Manufacturing-Equipment-Technician--Intel-Contract--Foundry-_JR0290391",
    "/job/US-Oregon-Hillsboro/Senior-Middleware-Software-Development-Engineer_JR0286296",
    "/job/US-Oregon-Hillsboro/Senior-Module-Development-Engineer_JR0286675",
    "/job/US-Oregon-Hillsboro/Senior-Module-Development-Technical-Leader---LTD-Dry-Etch_JR0288793",
@@ -17927,7 +17930,8 @@
    "https://jobs.apple.com/en-us/details/200702572-3401/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR": "Computational Photography/Computer Vision Machine Learning Engineer",
    "https://jobs.apple.com/en-us/details/200702574-0836/machine-learning-research-engineer-graphics-compute-accel?team=SFTWR": "Machine Learning Research Engineer, Graphics & Compute Accel",
    "https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR": "Software Engineer - Device Management & Partners, CoreOS",
-   "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR": "Job Title Software Development Engineer in Test - Charging & Inductive Power"
+   "https://jobs.apple.com/en-us/details/200702583-3543/job-title-software-development-engineer-in-test-charging-inductive-power?team=SFTWR": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
+   "https://jobs.apple.com/en-us/details/200702588-0836/business-operations-project-manager-marketplace-platforms-technologies?team=SFTWR": "Business Operations Project Manager, Marketplace Platforms & Technologies"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -21051,6 +21055,7 @@
    "/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517": "GPU Compiler Engineering Intern",
    "/job/US-Oregon-Hillsboro/Industrial-Engineer_JR0289928-1": "Industrial Engineer",
    "/job/US-Oregon-Hillsboro/Install-Qualification-Operations-Specialist--contract-_JR0286755-1": "Install Qualification Operations Specialist (contract)",
+   "/job/US-Oregon-Hillsboro/Intel-Contract-Employee---Intel-Foundry-Module-Development-Engineer---Fab-25_JR0290397": "Intel Contract Employee - Intel Foundry Module Development Engineer \u2013 Fab 25",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Device-Infrastructure-Development-Engineer_JR0289598": "Intel Foundry Device Infrastructure Development Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-LTD-Product-Yield-Development-Engineer_JR0288572": "Intel Foundry LTD Product Yield Development Engineer",
    "/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer--PhD-_JR0288617": "Module Development Engineer (Ph.D.) - Intel Foundry",
@@ -21117,6 +21122,7 @@
    "/job/US-Oregon-Hillsboro/Senior-Design-Verification-Engineer---Neuromorphic-Computing_JR0286776": "Senior Design Verification Engineer - Neuromorphic Computing",
    "/job/US-Oregon-Hillsboro/Senior-F5-Application-Delivery-Network-Engineer_JR0288829": "Senior F5 Application Delivery Network Engineer",
    "/job/US-Oregon-Hillsboro/Senior-GPU-Performance-Software-Engineer_JR0286580": "Senior GPU Performance Software Engineer",
+   "/job/US-Oregon-Hillsboro/Senior-Manufacturing-Equipment-Technician--Intel-Contract--Foundry-_JR0290391": "Senior Manufacturing Equipment Technician (Intel Contract /Foundry)",
    "/job/US-Oregon-Hillsboro/Senior-Middleware-Software-Development-Engineer_JR0286296": "Senior Middleware Software Development Engineer",
    "/job/US-Oregon-Hillsboro/Senior-Module-Development-Engineer_JR0286675": "Senior Module Development Engineer",
    "/job/US-Oregon-Hillsboro/Senior-Module-Technologist--Co-Packaged-Optics_JR0289910": "Senior Module Technologist, Co-Packaged Optics",
