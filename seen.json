@@ -3,7 +3,7 @@
   "AMD": 6,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 4,
+  "Samsung": 3,
   "Tesla": 6,
   "xAI": 6
  },
@@ -6563,6 +6563,7 @@
    "/job/Pavia-Italy/PHY-Senior-Firmware-Engineer_2605482",
    "/job/Pavia-Italy/Principal--Validation-Engineering-Optical-Interconnect_2605044",
    "/job/Pavia-Italy/Senior-Firmware-Engineer_2605483",
+   "/job/Pavia-Italy/Senior-Validation-Engineer--Hardware---Silicon-Validation-_2605827",
    "/job/Pavia-Italy/Silicon-Validation-Staff-Engineer_2604521",
    "/job/Pavia-Italy/Staff-Application-Engineer_2605629",
    "/job/Petah-Tikva/AI-engineer-intern_2605266",
@@ -8995,6 +8996,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557135709",
    "https://apply.careers.microsoft.com/careers/job/1970393557136317",
    "https://apply.careers.microsoft.com/careers/job/1970393557136332",
+   "https://apply.careers.microsoft.com/careers/job/1970393557136334",
    "https://apply.careers.microsoft.com/careers/job/1970393557136353",
    "https://apply.careers.microsoft.com/careers/job/1970393557136407",
    "https://apply.careers.microsoft.com/careers/job/1970393557136481",
@@ -9124,6 +9126,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140572",
    "https://apply.careers.microsoft.com/careers/job/1970393557140606",
    "https://apply.careers.microsoft.com/careers/job/1970393557140873",
+   "https://apply.careers.microsoft.com/careers/job/1970393557153540",
    "https://apply.careers.microsoft.com/careers/job/1970393557157433"
   ],
   "Nvidia": [
@@ -21701,6 +21704,7 @@
    "/job/Pavia-Italy/PHY-Senior-Firmware-Engineer_2605482": "PHY Senior Firmware Engineer",
    "/job/Pavia-Italy/Principal--Validation-Engineering-Optical-Interconnect_2605044": "Principal Validation Engineering Optical Interconnect",
    "/job/Pavia-Italy/Senior-Firmware-Engineer_2605483": "Senior Firmware Engineer",
+   "/job/Pavia-Italy/Senior-Validation-Engineer--Hardware---Silicon-Validation-_2605827": "Senior Validation Engineer (Hardware & Silicon Validation)",
    "/job/Pavia-Italy/Staff-Application-Engineer_2605629": "Staff Application Engineer",
    "/job/Petah-Tikva/AI-engineer-intern_2605266": "AI engineer intern",
    "/job/Petah-Tikva/AI-research-intern_2605267": "AI research intern",
@@ -24080,6 +24084,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557135709": "SoC Integration Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557136317": "Director America's Lease, Risk Management",
    "https://apply.careers.microsoft.com/careers/job/1970393557136332": "Director Americas Lease, Planning/Scheduling Program",
+   "https://apply.careers.microsoft.com/careers/job/1970393557136334": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557136353": "Principal Applied Scientist",
    "https://apply.careers.microsoft.com/careers/job/1970393557136407": "\u200b\u200bSoftware Engineer II\u200b",
    "https://apply.careers.microsoft.com/careers/job/1970393557136481": "Data Center Technician",
@@ -24209,6 +24214,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140572": "Principal Optical Engineer, Hardware",
    "https://apply.careers.microsoft.com/careers/job/1970393557140606": "Data Center Critical Environment Mechanical Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140873": "Principal Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557153540": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557157433": "Principal Solution Architect - Apps & AI"
   },
   "Nvidia": {
