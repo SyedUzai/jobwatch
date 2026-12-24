@@ -1,7 +1,7 @@
 {
  "failures": {
   "AMD": 6,
-  "Groq": 5,
+  "Groq": 6,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
