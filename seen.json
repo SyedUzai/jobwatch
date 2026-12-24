@@ -1,7 +1,7 @@
 {
  "failures": {
   "AMD": 6,
-  "Groq": 1,
+  "Groq": 2,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -6279,6 +6279,7 @@
    "/job/US-Oregon-Hillsboro/Materials-Program-Manager--Contract-_JR0287763",
    "/job/US-Oregon-Hillsboro/Mechanical-or-Electrical-Tool-Install-Engineer_JR0289188",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer---LTD-Dry-Etch_JR0289029",
+   "/job/US-Oregon-Hillsboro/Module-Development-Engineer-MS---Intel-Foundry_JR0290075",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0286991",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0289030",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0289899",
@@ -21587,6 +21588,7 @@
    "/job/US-Oregon-Hillsboro/Materials-Program-Manager--Contract-_JR0287763": "Materials Program Manager (Contract)",
    "/job/US-Oregon-Hillsboro/Mechanical-or-Electrical-Tool-Install-Engineer_JR0289188": "Mechanical or Electrical Tool Install Engineer",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer---LTD-Dry-Etch_JR0289029": "Module Development Engineer - LTD Dry Etch",
+   "/job/US-Oregon-Hillsboro/Module-Development-Engineer-MS---Intel-Foundry_JR0290075": "Module Development Engineer MS - Intel Foundry",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0289030": "Module Development Engineer",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0289899": "Module Development Engineer",
    "/job/US-Oregon-Hillsboro/Module-Development-Engineer_JR0290074": "Module Development Engineer",
