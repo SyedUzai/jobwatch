@@ -4078,6 +4078,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/106710590948287174-software-engineer-iii-infrastructure-google-cloud-security",
    "https://www.google.com/about/careers/applications/jobs/results/106758406819193542-senior-staff-cpu-design-verification-lead",
    "https://www.google.com/about/careers/applications/jobs/results/106771249476051654-staff-software-engineer-aiml-genai-google-cloud-ai",
+   "https://www.google.com/about/careers/applications/jobs/results/106775744528425670-head-of-northam-partner-strategy-and-operations-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/106909906421850822-staff-software-engineer-display-test-raxium",
    "https://www.google.com/about/careers/applications/jobs/results/106938699882603206-field-sales-representative-iii-semiconductor-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/106941165193831110-data-analytics-customer-engineer-google-cloud-mandarin-english",
@@ -5606,6 +5607,7 @@
    "/job/India-Bangalore/Memory-Electrical-Validation-Engineer_JR0287713",
    "/job/India-Bangalore/Memory-Electrical-Validation-Engineer_JR0287714",
    "/job/India-Bangalore/Mixed-Signal-IP-Verification-Engineer_JR0288284",
+   "/job/India-Bangalore/PCB-layout-Engineer_JR0289388",
    "/job/India-Bangalore/PDK-Engineer-Extraction-Development_JR0289617",
    "/job/India-Bangalore/Physical-Design-Automation-Engineer_JR0288534",
    "/job/India-Bangalore/Physical-Design-Engineer-STA_JR0289850-1",
@@ -5619,6 +5621,7 @@
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483",
    "/job/India-Bangalore/SOC-Design-Engineer---RTL-Logic_JR0288402",
    "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952",
+   "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0290353",
    "/job/India-Bangalore/Senior-Physical-Design-Engineer_JR0289738",
    "/job/India-Bangalore/Senior-Physical-Design-Timing-Engineer_JR0290287-1",
    "/job/India-Bangalore/Senior-Physical-Design-Timing-Engineer_JR0290344",
@@ -9221,7 +9224,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140632",
    "https://apply.careers.microsoft.com/careers/job/1970393557140873",
    "https://apply.careers.microsoft.com/careers/job/1970393557153540",
-   "https://apply.careers.microsoft.com/careers/job/1970393557157433"
+   "https://apply.careers.microsoft.com/careers/job/1970393557157433",
+   "https://apply.careers.microsoft.com/careers/job/1970393557162210"
   ],
   "Nvidia": [
    "893375056870",
@@ -12409,6 +12413,7 @@
    "https://careers.qualcomm.com/careers/job/446720429937",
    "https://careers.qualcomm.com/careers/job/446720440617",
    "https://careers.qualcomm.com/careers/job/446720446607",
+   "https://careers.qualcomm.com/careers/job/446720446610",
    "https://careers.qualcomm.com/careers/job/446720449165",
    "https://careers.qualcomm.com/careers/job/446720467358",
    "https://careers.qualcomm.com/careers/job/446720475528",
@@ -19469,6 +19474,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/106710590948287174-software-engineer-iii-infrastructure-google-cloud-security": "Software Engineer III, Infrastructure, Google Cloud Security",
    "https://www.google.com/about/careers/applications/jobs/results/106758406819193542-senior-staff-cpu-design-verification-lead": "Senior Staff CPU Design Verification Lead",
    "https://www.google.com/about/careers/applications/jobs/results/106771249476051654-staff-software-engineer-aiml-genai-google-cloud-ai": "Staff Software Engineer, AI/ML GenAI, Google Cloud AI",
+   "https://www.google.com/about/careers/applications/jobs/results/106775744528425670-head-of-northam-partner-strategy-and-operations-google-cloud": "Head of NorthAm Partner Strategy and Operations, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/106909906421850822-staff-software-engineer-display-test-raxium": "Staff Software Engineer, Display Test, Raxium",
    "https://www.google.com/about/careers/applications/jobs/results/106938699882603206-field-sales-representative-iii-semiconductor-google-cloud": "Field Sales Representative III, Semiconductor, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/106941165193831110-data-analytics-customer-engineer-google-cloud-mandarin-english": "Data Analytics Customer Engineer, Google Cloud (Mandarin, English)",
@@ -20899,6 +20905,7 @@
    "/job/India-Bangalore/Memory-Electrical-Validation-Engineer_JR0287713": "Memory Electrical Validation Engineer",
    "/job/India-Bangalore/Memory-Electrical-Validation-Engineer_JR0287714": "Memory Electrical Validation Engineer",
    "/job/India-Bangalore/Mixed-Signal-IP-Verification-Engineer_JR0288284": "Mixed Signal IP Verification Engineer",
+   "/job/India-Bangalore/PCB-layout-Engineer_JR0289388": "PCB layout Engineer",
    "/job/India-Bangalore/PDK-Engineer-Extraction-Development_JR0289617": "PDK Engineer Extraction Development",
    "/job/India-Bangalore/Physical-Design-Automation-Engineer_JR0288534": "Physical Design Automation Engineer",
    "/job/India-Bangalore/Physical-Design-Engineer-STA_JR0289850-1": "Physical Design Engineer-STA",
@@ -20912,6 +20919,7 @@
    "/job/India-Bangalore/Product-Quality-and-Reliability-Engineer_JR0289483": "Product Quality and Reliability Engineer",
    "/job/India-Bangalore/SOC-Design-Engineer---RTL-Logic_JR0288402": "SOC Design Engineer \u2013 RTL/Logic",
    "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0288952": "SOC Functional Validation Engineer",
+   "/job/India-Bangalore/SOC-Functional-Validation-Engineer_JR0290353": "SOC Functional Validation Engineer",
    "/job/India-Bangalore/Senior-Physical-Design-Engineer_JR0289738": "Senior Physical Design Engineer",
    "/job/India-Bangalore/Senior-Physical-Design-Timing-Engineer_JR0290287-1": "Senior Physical Design Timing Engineer",
    "/job/India-Bangalore/Senior-Physical-Design-Timing-Engineer_JR0290344": "Senior Physical Design Timing Engineer",
@@ -24423,7 +24431,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557140632": "Electrical Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557140873": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557153540": "Principal Software Engineer",
-   "https://apply.careers.microsoft.com/careers/job/1970393557157433": "Principal Solution Architect - Apps & AI"
+   "https://apply.careers.microsoft.com/careers/job/1970393557157433": "Principal Solution Architect - Apps & AI",
+   "https://apply.careers.microsoft.com/careers/job/1970393557162210": "Principal Customer Experience Engineer Manager"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
@@ -27593,6 +27602,7 @@
    "https://careers.qualcomm.com/careers/job/446720429937": "NOC DV Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446720440617": "Senior Lead Physical Design Engineer-CPU",
    "https://careers.qualcomm.com/careers/job/446720446607": "Sr. Staff/Staff SoC Engineer \u2013 AI & Data Center Systems",
+   "https://careers.qualcomm.com/careers/job/446720446610": "AI System Architect (NPU / GPU / Interconnect)",
    "https://careers.qualcomm.com/careers/job/446720449165": "Senior Lead Engineer - Linux Kernel Development",
    "https://careers.qualcomm.com/careers/job/446720467358": "Manager, Sourcing",
    "https://careers.qualcomm.com/careers/job/446720475528": "Design Verification Engineer \u2014 Memory Subsystem",
