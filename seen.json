@@ -1,7 +1,7 @@
 {
  "failures": {
   "AMD": 6,
-  "Groq": 4,
+  "Groq": 5,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -6207,6 +6207,7 @@
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-TD-Quality-and-Reliability-Engineer_JR0290182",
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Wafer-Level-Test-Development-Engineer_JR0289105",
    "/job/US-New-Mexico-Albuquerque/Sort-Probe-Card-Module-Engineer_JR0288385",
+   "/job/US-New-Mexico-Albuquerque/Sort-Test-Module-Engineering-Manager_JR0288669",
    "/job/US-New-Mexico-Albuquerque/Supply-Chain-Program-Manager--Contract-_JR0287771",
    "/job/US-New-Mexico-Albuquerque/Tool-Install-Manager_JR0287758",
    "/job/US-New-Mexico-Albuquerque/WPM-C4-NM-Module-Equipment-Technician-Sh4---Intel-Contract-Employee_JR0289433",
@@ -21522,6 +21523,7 @@
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-TD-Quality-and-Reliability-Engineer_JR0290182": "Silicon Photonics TD Quality and Reliability Engineer",
    "/job/US-New-Mexico-Albuquerque/Silicon-Photonics-Wafer-Level-Test-Development-Engineer_JR0289105": "Silicon Photonics Wafer Level Test Development Engineer",
    "/job/US-New-Mexico-Albuquerque/Sort-Probe-Card-Module-Engineer_JR0288385": "Sort Probe Card Module Engineer",
+   "/job/US-New-Mexico-Albuquerque/Sort-Test-Module-Engineering-Manager_JR0288669": "Sort/Test Module Engineering Manager",
    "/job/US-New-Mexico-Albuquerque/Supply-Chain-Program-Manager--Contract-_JR0287771": "Supply Chain Program Manager (Contract)",
    "/job/US-New-Mexico-Albuquerque/Tool-Install-Manager_JR0287758": "Tool Install Manager",
    "/job/US-New-Mexico-Albuquerque/WPM-C4-NM-Module-Equipment-Technician-Sh4---Intel-Contract-Employee_JR0289433": "WPM C4 NM Module Equipment Technician Sh.4 - Intel Contract Employee",
