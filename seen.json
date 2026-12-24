@@ -1667,6 +1667,7 @@
    "https://jobs.apple.com/en-us/details/200692081-3760/circuit-design-engineer-library-process-monitor?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200692312-0157/senior-program-manager-ww-supply-demand-planning-bpr?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200692312-3956/senior-program-manager-ww-supply-demand-planning-bpr?team=OPMFG",
+   "https://jobs.apple.com/en-us/details/200692400-1052/software-engineer-search-indexing-platform-apple-ads?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200692562-0836/security-software-engineering-manager-systems-kernel?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200692612-2114/mandatory-take-back-mtb-reporting-project-manager?team=CORSV",
    "https://jobs.apple.com/en-us/details/200692704-3337/senior-ml-research-engineer-ai-evaluation-platform?team=SFTWR",
@@ -2853,7 +2854,8 @@
    "https://jobs.apple.com/en-us/details/200702834-0836/software-development-engineer-wireless-technologies-ecosystems?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702839-0836/senior-wireless-standard-engineer-wireless-technologies-ecosystems?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200702844-0836/wireless-software-development-engineer-wireless-technologies-ecosystems?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200702849-3956/junior-3d-production-artist-vision-products-software?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200702849-3956/junior-3d-production-artist-vision-products-software?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200702883-3278/business-system-and-process-manager?team=OPMFG"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -17090,6 +17092,7 @@
    "https://jobs.apple.com/en-us/details/200692081-3760/circuit-design-engineer-library-process-monitor?team=HRDWR": "Circuit Design Engineer - Library/Process Monitor",
    "https://jobs.apple.com/en-us/details/200692312-0157/senior-program-manager-ww-supply-demand-planning-bpr?team=OPMFG": "Senior Program Manager, WW Supply Demand Planning BPR",
    "https://jobs.apple.com/en-us/details/200692312-3956/senior-program-manager-ww-supply-demand-planning-bpr?team=OPMFG": "Senior Program Manager, WW Supply Demand Planning BPR",
+   "https://jobs.apple.com/en-us/details/200692400-1052/software-engineer-search-indexing-platform-apple-ads?team=SFTWR": "Software Engineer \u2014 Search & Indexing Platform, Apple Ads",
    "https://jobs.apple.com/en-us/details/200692562-0836/security-software-engineering-manager-systems-kernel?team=SFTWR": "Security Software Engineering Manager - Systems & Kernel",
    "https://jobs.apple.com/en-us/details/200692612-2114/mandatory-take-back-mtb-reporting-project-manager?team=CORSV": "Mandatory Take Back (MTB) Reporting Project Manager",
    "https://jobs.apple.com/en-us/details/200692704-3337/senior-ml-research-engineer-ai-evaluation-platform?team=SFTWR": "Senior ML Research Engineer, AI Evaluation Platform",
@@ -18262,7 +18265,8 @@
    "https://jobs.apple.com/en-us/details/200702834-0836/software-development-engineer-wireless-technologies-ecosystems?team=SFTWR": "Software Development Engineer - Wireless Technologies & Ecosystems",
    "https://jobs.apple.com/en-us/details/200702839-0836/senior-wireless-standard-engineer-wireless-technologies-ecosystems?team=SFTWR": "Senior Wireless Standard Engineer - Wireless Technologies & Ecosystems",
    "https://jobs.apple.com/en-us/details/200702844-0836/wireless-software-development-engineer-wireless-technologies-ecosystems?team=SFTWR": "Wireless Software Development Engineer, Wireless Technologies & Ecosystems",
-   "https://jobs.apple.com/en-us/details/200702849-3956/junior-3d-production-artist-vision-products-software?team=SFTWR": "Junior 3D Production Artist, Vision Products Software"
+   "https://jobs.apple.com/en-us/details/200702849-3956/junior-3d-production-artist-vision-products-software?team=SFTWR": "Junior 3D Production Artist, Vision Products Software",
+   "https://jobs.apple.com/en-us/details/200702883-3278/business-system-and-process-manager?team=OPMFG": "Business System and Process Manager"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -27203,7 +27207,7 @@
    "https://careers.qualcomm.com/careers/job/446717655197": "RTL Design -Staff/Sr Staff",
    "https://careers.qualcomm.com/careers/job/446717656625": "Peripherals Design Verification -Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446717667994": "GPU Systems Driver Engineer",
-   "https://careers.qualcomm.com/careers/job/446717672570": "Lead / Staff Engineer - Core Platform Storage",
+   "https://careers.qualcomm.com/careers/job/446717672570": "Staff Engineer - Core Platform Storage",
    "https://careers.qualcomm.com/careers/job/446717673112": "Director, Product Management - Ethernet Portfolio (PHY, NIC, & Switching)",
    "https://careers.qualcomm.com/careers/job/446717703765": "Staff Software Engineer \u2013 Platform Debug",
    "https://careers.qualcomm.com/careers/job/446717732133": "STA/Timing Methodology Engineer (Lead/Staff)",
