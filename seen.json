@@ -1,13 +1,12 @@
 {
  "failures": {
   "AMD": 6,
-  "Broadcom": 4,
+  "Broadcom": 5,
   "Groq": 6,
-  "Intel": 3,
-  "Marvell": 4,
+  "Intel": 4,
+  "Marvell": 3,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -22062,7 +22061,7 @@
    "/job/Santa-Clara-CA/Principal-Analog-Mixed-Signal-CAD-Engineer_2605214": "Principal Analog/Mixed Signal CAD Engineer",
    "/job/Santa-Clara-CA/Principal-Applications-Engineer---High-Speed-SerDes_2605630": "Principal Applications Engineer - High-Speed SerDes",
    "/job/Santa-Clara-CA/Principal-Engineer---Power-System-and-PCB-Design_2605786": "Principal Engineer - Power System and PCB Design",
-   "/job/Santa-Clara-CA/Principal-Engineer--Applications----CPO-NPO--Cloud-Optics-_2605696": "Principal Engineer, Applications -  CPO/NPO (Cloud Optics)",
+   "/job/Santa-Clara-CA/Principal-Engineer--Applications----CPO-NPO--Cloud-Optics-_2605696": "Principal Engineer, Applications - CPO/NPO (Cloud Optics)",
    "/job/Santa-Clara-CA/Principal-Engineer--Digital-IC-Design_2605667": "Principal Engineer, Digital IC Design",
    "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": "Principal Engineer, Photonics System Engineering",
    "/job/Santa-Clara-CA/Principal-Engineer--Power-Integrity_2604962": "Principal Engineer, Power Integrity",
