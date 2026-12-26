@@ -1,13 +1,13 @@
 {
  "failures": {
   "AMD": 6,
-  "Broadcom": 3,
+  "Broadcom": 4,
   "Groq": 6,
-  "Intel": 2,
-  "Marvell": 3,
+  "Intel": 3,
+  "Marvell": 4,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 2,
+  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -30885,6 +30885,7 @@
   "AMD": true,
   "Broadcom": true,
   "Groq": true,
+  "Intel": true,
   "Marvell": true,
   "Rivian": true,
   "SambaNova": true,
