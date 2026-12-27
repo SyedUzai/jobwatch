@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
   "Groq": 6,
   "Rivian": 6,
   "SambaNova": 6,
@@ -14391,6 +14390,7 @@
    "/job/2050-Derry-Rd-W-Mississauga-Canada/Senior-People-Data-Analyst--Onsite---Mississauga--Canada-_R122684",
    "/job/2050-Derry-Rd-W-Mississauga-Canada/Senior-Specialist-II--Category-Demand-Planning_R122489",
    "/job/2050-Derry-Rd-W-Mississauga-Canada/Senior-Specialist-II--DtC-SCM_R122744",
+   "/job/22-Aharon-Bert-st-Petah-Tikva-Israel/Head-of-Customer-Service_R123263",
    "/job/22-Aharon-Bert-st-Petah-Tikva-Israel/Legal-Counsel_R122300",
    "/job/22-Aharon-Bert-st-Petah-Tikva-Israel/Operations-and-Tech-support-Specialist_R122847",
    "/job/239-Los-Cerritos-Center-Space-D13-Cerritos-CA--USA/Samsung-Experience-Store---Store-Manager_R122634",
@@ -29600,6 +29600,7 @@
    "/job/2050-Derry-Rd-W-Mississauga-Canada/Senior-People-Data-Analyst--Onsite---Mississauga--Canada-_R122684": "Senior People Data Analyst (Onsite - Mississauga, Canada)",
    "/job/2050-Derry-Rd-W-Mississauga-Canada/Senior-Specialist-II--Category-Demand-Planning_R122489": "Senior Specialist II, Category Demand Planning",
    "/job/2050-Derry-Rd-W-Mississauga-Canada/Senior-Specialist-II--DtC-SCM_R122744": "Senior Specialist II, DtC SCM",
+   "/job/22-Aharon-Bert-st-Petah-Tikva-Israel/Head-of-Customer-Service_R123263": "Head of Customer Service",
    "/job/22-Aharon-Bert-st-Petah-Tikva-Israel/Operations-and-Tech-support-Specialist_R122847": "Operations and Tech support Specialist",
    "/job/239-Los-Cerritos-Center-Space-D13-Cerritos-CA--USA/Samsung-Experience-Store---Store-Manager_R122634": "Samsung Experience Store \u2013 Store Manager",
    "/job/240-Dividend-Dr-Coppell-TX-USA/Claims-Sr-Manager_R121641": "Claims Sr Manager",
