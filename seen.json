@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
   "Groq": 6,
   "Rivian": 6,
   "SambaNova": 6,
@@ -2877,7 +2876,8 @@
    "https://jobs.apple.com/en-us/details/200702900-3278/regional-supplier-manager-rsm-outbound-logistics-hk-taiwan?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200702912-3278/lead-project-manager-freight-pmo-apac-logistics?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200702978-3715/hardware-engineering-program-manager-iphone?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -18376,7 +18376,8 @@
    "https://jobs.apple.com/en-us/details/200702900-3278/regional-supplier-manager-rsm-outbound-logistics-hk-taiwan?team=OPMFG": "Regional Supplier Manager (RSM) - Outbound Logistics (HK & Taiwan)",
    "https://jobs.apple.com/en-us/details/200702912-3278/lead-project-manager-freight-pmo-apac-logistics?team=OPMFG": "Lead Project Manager, Freight PMO (APAC Logistics)",
    "https://jobs.apple.com/en-us/details/200702978-3715/hardware-engineering-program-manager-iphone?team=HRDWR": "Hardware Engineering Program Manager - iPhone",
-   "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR": "Watch System Electronic Engineer"
+   "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR": "Watch System Electronic Engineer",
+   "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR": "SoC Architect"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
