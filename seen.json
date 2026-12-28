@@ -1,8 +1,7 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
-  "Groq": 2,
+  "Groq": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -9343,6 +9342,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557153540",
    "https://apply.careers.microsoft.com/careers/job/1970393557157433",
    "https://apply.careers.microsoft.com/careers/job/1970393557158183",
+   "https://apply.careers.microsoft.com/careers/job/1970393557159042",
    "https://apply.careers.microsoft.com/careers/job/1970393557162210"
   ],
   "Nvidia": [
@@ -13429,6 +13429,7 @@
    "https://careers.qualcomm.com/careers/job/446722328181",
    "https://careers.qualcomm.com/careers/job/446722328771",
    "https://careers.qualcomm.com/careers/job/446722329162",
+   "https://careers.qualcomm.com/careers/job/446722329895",
    "https://careers.qualcomm.com/careers/job/446722333246",
    "https://careers.qualcomm.com/careers/job/446722333580",
    "https://careers.qualcomm.com/careers/job/446722333962",
@@ -14731,6 +14732,7 @@
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Sales-Manager--Performance-Sales_R121559",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Designer--Marketing_R122340",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Finance-Manager_R122574",
+   "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Manager--Business-Development--Samsung-Wallet_R121566",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Manager--Sales-Revenue-and-Monetization_R123051",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Technical-Program-Manager---Fintech_R121078",
    "/job/PVI-BuildingHanoi-Vietnam/AC-Regional-Sales-North-Senior-Professional_R122946-5",
@@ -15422,7 +15424,9 @@
    "8495497",
    "8501906",
    "8504748",
-   "8508232"
+   "8508232",
+   "8517664",
+   "8517668"
   ],
   "d-Matrix": [
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675",
@@ -24719,6 +24723,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557153540": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557157433": "Principal Solution Architect - Apps & AI",
    "https://apply.careers.microsoft.com/careers/job/1970393557158183": "Senior Silicon Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557159042": "Principal Platform Systems Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557162210": "Principal Customer Experience Engineer Manager"
   },
   "Nvidia": {
@@ -28768,6 +28773,7 @@
    "https://careers.qualcomm.com/careers/job/446722328181": "Design Implementation (Video) Synthesis Engineer",
    "https://careers.qualcomm.com/careers/job/446722328771": "IP Physical Design Engineer",
    "https://careers.qualcomm.com/careers/job/446722329162": "Camera Modeling Engineer - Haifa",
+   "https://careers.qualcomm.com/careers/job/446722329895": "RTL Implementation(Power)-Sr Engineer",
    "https://careers.qualcomm.com/careers/job/446722333246": "#Engineer, Full-Stack Platform Development",
    "https://careers.qualcomm.com/careers/job/446722333580": "Camera Systems Engineer",
    "https://careers.qualcomm.com/careers/job/446722333962": "Validation Leader \u2013 Upstream Platform Validation - Qualcomm - Remote, France",
@@ -30028,6 +30034,7 @@
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Manager--Solutions-Architect_R122798-1": "Manager, Solutions Architect",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Sales-Manager--Performance-Sales_R121559": "Sales Manager, Performance Sales",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Finance-Manager_R122574": "Senior Finance Manager",
+   "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Manager--Business-Development--Samsung-Wallet_R121566": "Senior Manager, Business Development, Samsung Wallet",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Manager--Sales-Revenue-and-Monetization_R123051": "Senior Manager, Sales Revenue and Monetization",
    "/job/One-Pennsylvania-Plaza-26th-Floor-New-York-NY-USA/Senior-Technical-Program-Manager---Fintech_R121078": "Senior Technical Program Manager \u2013 Fintech",
    "/job/PVI-BuildingHanoi-Vietnam/AC-Regional-Sales-North-Senior-Professional_R122946-5": "Regional Sales North Manager",
@@ -30711,7 +30718,9 @@
    "8495497": "Strategic Partnerships Development Manager - International Ride Hailing Operations",
    "8501906": "Staff Tech Lead, ML Inference Scalability",
    "8504748": "Software Engineer, Motion Control",
-   "8508232": "2027 Summer Intern,  MS/PhD, Machine Learning Intern"
+   "8508232": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+   "8517664": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
+   "8517668": "Staff ML Accelerator Architect"
   },
   "d-Matrix": {
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675": "Director, Software Quality Engineering",
