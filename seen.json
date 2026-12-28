@@ -2882,7 +2882,8 @@
    "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200703042-0865/soc-architect?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV"
+   "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -6163,6 +6164,10 @@
    "/job/US-Arizona-Phoenix/Substrate-Quality-and-Reliability-Engineer_JR0289463",
    "/job/US-Arizona-Phoenix/Supply-Chain-Planning-Manager_JR0289869",
    "/job/US-Arizona-Phoenix/Supply-Planning-Manager--Arizona-Manufacturing_JR0287349-1",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290082",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290084",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290085",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290239",
    "/job/US-Arizona-Phoenix/Test-Collateral-Module---Module-Engineer_JR0290479",
    "/job/US-Arizona-Phoenix/Transport-Media-and-Materials-Engineer_JR0289883",
    "/job/US-Arizona-Phoenix/Vacuum-Systems-Group-Shift-Group-Leader_JR0289890",
@@ -10694,6 +10699,7 @@
    "893399598646",
    "893399598694",
    "893399615277",
+   "893399617078",
    "https://jobs.nvidia.com/careers/job/893382379753",
    "https://jobs.nvidia.com/careers/job/893383960607",
    "https://jobs.nvidia.com/careers/job/893384057739",
@@ -13815,6 +13821,7 @@
    "https://careers.qualcomm.com/careers/job/446722930207",
    "https://careers.qualcomm.com/careers/job/446722941976",
    "https://careers.qualcomm.com/careers/job/446722944737",
+   "https://careers.qualcomm.com/careers/job/446722952766",
    "https://careers.qualcomm.com/careers/job/446722960990",
    "https://careers.qualcomm.com/careers/job/446722986773",
    "https://careers.qualcomm.com/careers/job/446722995032",
@@ -15431,7 +15438,8 @@
    "8504748",
    "8508232",
    "8517664",
-   "8517668"
+   "8517668",
+   "8518007"
   ],
   "d-Matrix": [
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675",
@@ -18486,7 +18494,8 @@
    "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR": "Watch System Electronic Engineer",
    "https://jobs.apple.com/en-us/details/200703042-0865/soc-architect?team=HRDWR": "SoC Architect",
    "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR": "SoC Architect",
-   "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV": "Forward Deployed Engineer (Data)"
+   "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV": "Forward Deployed Engineer (Data)",
+   "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -21617,6 +21626,10 @@
    "/job/US-Arizona-Phoenix/Substrate-Quality-and-Reliability-Engineer_JR0289463": "Substrate Quality and Reliability Engineer",
    "/job/US-Arizona-Phoenix/Supply-Chain-Planning-Manager_JR0289869": "Supply Chain Planning Manager",
    "/job/US-Arizona-Phoenix/Supply-Planning-Manager--Arizona-Manufacturing_JR0287349-1": "Supply Planning Manager, Arizona Manufacturing",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290082": "TCM Bulk Chemical Technician",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290084": "TCM Bulk Chemical Technician",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290085": "TCM Bulk Chemical Technician",
+   "/job/US-Arizona-Phoenix/TCM-Bulk-Chemical-Technician_JR0290239": "TCM Bulk Chemical Technician",
    "/job/US-Arizona-Phoenix/Test-Collateral-Module---Module-Engineer_JR0290479": "Test Collateral Module - Module Engineer",
    "/job/US-Arizona-Phoenix/Transport-Media-and-Materials-Engineer_JR0289883": "Transport Media and Materials Engineer",
    "/job/US-Arizona-Phoenix/Vacuum-Systems-Group-Shift-Group-Leader_JR0289890": "Vacuum Systems Group Shift Group Leader",
@@ -26077,6 +26090,7 @@
    "893399598646": "Senior Product Engineer - Board",
    "893399598694": "Principal Technical Marketing Manager, Memory",
    "893399615277": "Senior Physical Design Engineer",
+   "893399617078": "Senior Software Engineer, JAX",
    "https://jobs.nvidia.com/careers/job/893382379753": "Senior Solutions Architect, Cloud Infrastructure and DevOps - NVIS",
    "https://jobs.nvidia.com/careers/job/893383960607": "Senior High-Speed IO Validation Engineer",
    "https://jobs.nvidia.com/careers/job/893384057739": "Senior High Speed SerDes Validation Engineer",
@@ -29165,6 +29179,7 @@
    "https://careers.qualcomm.com/careers/job/446722930207": "RISCV Infra System IP Design-Staff Engineer",
    "https://careers.qualcomm.com/careers/job/446722941976": "Director, Technology Cores & IP Program Management",
    "https://careers.qualcomm.com/careers/job/446722944737": "ASICS Design Engineer, Senior Staff",
+   "https://careers.qualcomm.com/careers/job/446722952766": "Automotive Infotainment and ADAS Hardware Applications Engineer",
    "https://careers.qualcomm.com/careers/job/446722960990": "Linux Image Lead (Principal Engineer)",
    "https://careers.qualcomm.com/careers/job/446722986773": "Software Development Engineer - Full Stack and AI Applications",
    "https://careers.qualcomm.com/careers/job/446722995032": "Synthesis Engineer",
@@ -30731,7 +30746,8 @@
    "8504748": "Software Engineer, Motion Control",
    "8508232": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
    "8517664": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
-   "8517668": "Staff ML Accelerator Architect"
+   "8517668": "Staff ML Accelerator Architect",
+   "8518007": "Staff Systems Engineer, Vehicle Security"
   },
   "d-Matrix": {
    "0162ccc1-dcf0-44c6-a42a-3f74ab96e675": "Director, Software Quality Engineering",
