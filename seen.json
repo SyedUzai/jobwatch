@@ -2879,7 +2879,8 @@
    "https://jobs.apple.com/en-us/details/200702912-3278/lead-project-manager-freight-pmo-apac-logistics?team=OPMFG",
    "https://jobs.apple.com/en-us/details/200702978-3715/hardware-engineering-program-manager-iphone?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR",
-   "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR"
+   "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR",
+   "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -5101,6 +5102,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/80499731611951814-apac-marketing-manager-youtube-subscriptions",
    "https://www.google.com/about/careers/applications/jobs/results/80536235612742342-physical-design-technical-lead-asic-tpu",
    "https://www.google.com/about/careers/applications/jobs/results/80661737778356934-director-platforms-system-development-site-lead-gcp",
+   "https://www.google.com/about/careers/applications/jobs/results/80684728738292422-materials-engineer-softgoods",
    "https://www.google.com/about/careers/applications/jobs/results/80684728738292422-specialized-hardware-engineer-iii",
    "https://www.google.com/about/careers/applications/jobs/results/80687713740563142-staff-electrical-engineering-manager",
    "https://www.google.com/about/careers/applications/jobs/results/80928836794884806-software-engineer-iii-infrastructure-google-cloud-global-networking",
@@ -5818,6 +5820,7 @@
    "/job/Malaysia-Penang/Graduate-Talent--Lab-Engineer-_JR0290352",
    "/job/Malaysia-Penang/Graduate-Talent--Package-Design-Engineer-_JR0289984",
    "/job/Malaysia-Penang/Graduate-Talent--Package-Electrical-Engineer-_JR0289816",
+   "/job/Malaysia-Penang/Graduate-Talent--Product-Development-Engineer-_JR0290359-1",
    "/job/Malaysia-Penang/Graduate-Talent--SoC-Functional-Validation-_JR0288989",
    "/job/Malaysia-Penang/Graduate-Talent--SoC-Functional-Validation-_JR0290355",
    "/job/Malaysia-Penang/Graduate-Talent--SoC-Functional-Validation-_JR0290356",
@@ -5866,6 +5869,7 @@
    "/job/Malaysia-Penang/Senior-Physical-Design-Engineer_JR0289767-1",
    "/job/Malaysia-Penang/Senior-Quality-Engineer---Facilities-Operations_JR0290400-1",
    "/job/Malaysia-Penang/Senior-Quality-Engineer--NPI_JR0289585-1",
+   "/job/Malaysia-Penang/Shift-Engineer_JR0290402",
    "/job/Malaysia-Penang/Shift-Self-Sustaining-Technician--Contract-_JR0289981",
    "/job/Malaysia-Penang/Silicon-Packaging-Design-Engineer_JR0290163-1",
    "/job/Malaysia-Penang/Silicon-Packaging-Design-Engineer_JR0290164",
@@ -18434,7 +18438,8 @@
    "https://jobs.apple.com/en-us/details/200702912-3278/lead-project-manager-freight-pmo-apac-logistics?team=OPMFG": "Lead Project Manager, Freight PMO (APAC Logistics)",
    "https://jobs.apple.com/en-us/details/200702978-3715/hardware-engineering-program-manager-iphone?team=HRDWR": "Hardware Engineering Program Manager - iPhone",
    "https://jobs.apple.com/en-us/details/200702995-3715/watch-system-electronic-engineer?team=HRDWR": "Watch System Electronic Engineer",
-   "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR": "SoC Architect"
+   "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR": "SoC Architect",
+   "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV": "Forward Deployed Engineer (Data)"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -20568,6 +20573,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/80499731611951814-apac-marketing-manager-youtube-subscriptions": "APAC Marketing Manager, YouTube Subscriptions",
    "https://www.google.com/about/careers/applications/jobs/results/80536235612742342-physical-design-technical-lead-asic-tpu": "Physical Design Technical Lead, ASIC, TPU",
    "https://www.google.com/about/careers/applications/jobs/results/80661737778356934-director-platforms-system-development-site-lead-gcp": "Director, Platforms System Development Site Lead, GCP",
+   "https://www.google.com/about/careers/applications/jobs/results/80684728738292422-materials-engineer-softgoods": "Materials Engineer, Softgoods",
    "https://www.google.com/about/careers/applications/jobs/results/80684728738292422-specialized-hardware-engineer-iii": "Specialized Hardware Engineer III",
    "https://www.google.com/about/careers/applications/jobs/results/80687713740563142-staff-electrical-engineering-manager": "Staff Electrical Engineering Manager",
    "https://www.google.com/about/careers/applications/jobs/results/80928836794884806-software-engineer-iii-infrastructure-google-cloud-global-networking": "Software Engineer III, Infrastructure, Google Cloud Global Networking",
@@ -21241,6 +21247,7 @@
    "/job/Malaysia-Penang/Graduate-Talent--Lab-Engineer-_JR0290352": "Graduate Talent (Lab Engineer)",
    "/job/Malaysia-Penang/Graduate-Talent--Package-Design-Engineer-_JR0289984": "Graduate Talent (Package Design Engineer)",
    "/job/Malaysia-Penang/Graduate-Talent--Package-Electrical-Engineer-_JR0289816": "Graduate Talent (Package Electrical Engineer)",
+   "/job/Malaysia-Penang/Graduate-Talent--Product-Development-Engineer-_JR0290359-1": "Graduate Talent (Product Development Engineer)",
    "/job/Malaysia-Penang/Graduate-Talent--SoC-Functional-Validation-_JR0288989": "Graduate Talent (SoC Functional Validation)",
    "/job/Malaysia-Penang/Graduate-Talent--SoC-Functional-Validation-_JR0290355": "Graduate Talent (SoC Functional Validation)",
    "/job/Malaysia-Penang/Graduate-Talent--SoC-Functional-Validation-_JR0290356": "Graduate Talent (SoC Functional Validation)",
@@ -21287,6 +21294,7 @@
    "/job/Malaysia-Penang/Senior-Physical-Design-Engineer_JR0289767-1": "Senior Physical Design Engineer",
    "/job/Malaysia-Penang/Senior-Quality-Engineer---Facilities-Operations_JR0290400-1": "Senior Quality Engineer - Facilities Operations",
    "/job/Malaysia-Penang/Senior-Quality-Engineer--NPI_JR0289585-1": "Senior Quality Engineer- NPI",
+   "/job/Malaysia-Penang/Shift-Engineer_JR0290402": "Shift Engineer",
    "/job/Malaysia-Penang/Shift-Self-Sustaining-Technician--Contract-_JR0289981": "Shift Self Sustaining Technician (Contract)",
    "/job/Malaysia-Penang/Silicon-Packaging-Design-Engineer_JR0290163-1": "Silicon Packaging Design Engineer",
    "/job/Malaysia-Penang/Silicon-Packaging-Design-Engineer_JR0290164": "Silicon Packaging Design Engineer",
