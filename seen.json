@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Groq": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -31091,7 +31090,6 @@
  "version": 2,
  "warned": {
   "AMD": true,
-  "Groq": true,
   "Rivian": true,
   "SambaNova": true,
   "Tesla": true,
