@@ -1,6 +1,7 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -10535,6 +10536,7 @@
    "893399094768",
    "893399094769",
    "893399094770",
+   "893399094814",
    "893399095312",
    "893399095421",
    "893399096549",
@@ -26006,6 +26008,7 @@
    "893399094768": "Software R&D Engineer, Logic Synthesis",
    "893399094769": "Applied Research Engineer, Chip Design",
    "893399094770": "Software R&D Engineer, Timing and Physical Optimization",
+   "893399094814": "Principal Software Architect",
    "893399095312": "Senior Staff Software Engineer, Client Platforms - Firmware and Hardware",
    "893399095421": "Raytracing Software Graphics Engineer",
    "893399096549": "Mixed Signal Design Engineer (RDSS Intern)",
