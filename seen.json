@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -2884,6 +2883,7 @@
    "https://jobs.apple.com/en-us/details/200703042-0865/soc-architect?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV"
   ],
   "Arm": [
@@ -5882,6 +5882,7 @@
    "/job/Malaysia-Penang/Module-Engineer_JR0290403",
    "/job/Malaysia-Penang/Module-Equipment-Technician--Contract-_JR0289905",
    "/job/Malaysia-Penang/Module-Equipment-Technician_JR0289907",
+   "/job/Malaysia-Penang/Module-Equipment-Technician_JR0290401",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289396",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289399",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289403",
@@ -7477,6 +7478,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556999961",
    "https://apply.careers.microsoft.com/careers/job/1970393557000103",
    "https://apply.careers.microsoft.com/careers/job/1970393557000111",
+   "https://apply.careers.microsoft.com/careers/job/1970393557000173",
    "https://apply.careers.microsoft.com/careers/job/1970393557000180",
    "https://apply.careers.microsoft.com/careers/job/1970393557000183",
    "https://apply.careers.microsoft.com/careers/job/1970393557000185",
@@ -8609,6 +8611,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075893",
    "https://apply.careers.microsoft.com/careers/job/1970393557075894",
    "https://apply.careers.microsoft.com/careers/job/1970393557075913",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075940",
    "https://apply.careers.microsoft.com/careers/job/1970393557075975",
    "https://apply.careers.microsoft.com/careers/job/1970393557075976",
    "https://apply.careers.microsoft.com/careers/job/1970393557075980",
@@ -9022,6 +9025,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114589",
    "https://apply.careers.microsoft.com/careers/job/1970393557114597",
    "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114610",
    "https://apply.careers.microsoft.com/careers/job/1970393557114623",
    "https://apply.careers.microsoft.com/careers/job/1970393557114631",
    "https://apply.careers.microsoft.com/careers/job/1970393557114633",
@@ -18536,6 +18540,7 @@
    "https://jobs.apple.com/en-us/details/200703042-0865/soc-architect?team=HRDWR": "SoC Architect",
    "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR": "SoC Architect",
    "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV": "Forward Deployed Engineer (Data)",
+   "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV": "Data Architect",
    "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail"
   },
   "Arm": {
@@ -21401,6 +21406,7 @@
    "/job/Malaysia-Penang/Module-Engineer_JR0290403": "Module Engineer",
    "/job/Malaysia-Penang/Module-Equipment-Technician--Contract-_JR0289905": "Module Equipment Technician (Contract)",
    "/job/Malaysia-Penang/Module-Equipment-Technician_JR0289907": "Module Equipment Technician",
+   "/job/Malaysia-Penang/Module-Equipment-Technician_JR0290401": "Module Equipment Technician",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289396": "PCH Functional Validation Engineer",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289399": "PCH Functional Validation Engineer",
    "/job/Malaysia-Penang/PCH-Functional-Validation-Engineer_JR0289403": "PCH Functional Validation Engineer",
@@ -22944,6 +22950,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393556999834": "Cloud Solution Architect - Cloud & AI Data",
    "https://apply.careers.microsoft.com/careers/job/1970393557000103": "Software Engineer II - CTJ- POLY",
    "https://apply.careers.microsoft.com/careers/job/1970393557000111": "Principal AI Software Engineer",
+   "https://apply.careers.microsoft.com/careers/job/1970393557000173": "Senior Account Technology Strategist",
    "https://apply.careers.microsoft.com/careers/job/1970393557000180": "Cloud Solution Architect - Copilot",
    "https://apply.careers.microsoft.com/careers/job/1970393557000183": "Solution Engineer - Data Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557000185": "Cloud Solution Architect - Cloud & AI Applications",
@@ -24046,6 +24053,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557075893": "Senior Solution Area Specialist - AI Business Process",
    "https://apply.careers.microsoft.com/careers/job/1970393557075894": "Security Researcher II /Senior Security Researcher - Microsoft Defender (Multiple Roles)",
    "https://apply.careers.microsoft.com/careers/job/1970393557075913": "Software Engineering - FDE",
+   "https://apply.careers.microsoft.com/careers/job/1970393557075940": "Senior Director - Experience Design Lead",
    "https://apply.careers.microsoft.com/careers/job/1970393557075975": "Strategic Account Technology IC5",
    "https://apply.careers.microsoft.com/careers/job/1970393557075976": "Partner Development Manager LATAM Lead",
    "https://apply.careers.microsoft.com/careers/job/1970393557075980": "Senior Software Engineer",
@@ -24457,6 +24465,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557114589": "Senior Critical Environment Platform Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557114597": "Legal Counsel",
    "https://apply.careers.microsoft.com/careers/job/1970393557114605": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+   "https://apply.careers.microsoft.com/careers/job/1970393557114610": "Finance Director",
    "https://apply.careers.microsoft.com/careers/job/1970393557114623": "Strategic Account Director, Healthcare",
    "https://apply.careers.microsoft.com/careers/job/1970393557114631": "Chief Of Staff",
    "https://apply.careers.microsoft.com/careers/job/1970393557114633": "Services Contract Manager",
