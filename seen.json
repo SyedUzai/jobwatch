@@ -1,6 +1,7 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -5811,6 +5812,7 @@
    "/job/Malaysia-Kulim/Package-Failure-Analysis-Engineer_JR0289630",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0285998",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288678",
+   "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288712",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289077",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289082",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289902",
@@ -13858,6 +13860,7 @@
    "https://careers.qualcomm.com/careers/job/446722996023",
    "https://careers.qualcomm.com/careers/job/446722999495",
    "https://careers.qualcomm.com/careers/job/446722999832",
+   "https://careers.qualcomm.com/careers/job/446723008190",
    "https://careers.qualcomm.com/careers/job/446723017934"
   ],
   "Rivian": [
@@ -21337,6 +21340,7 @@
    "/job/Malaysia-Kulim/Package-Failure-Analysis-Engineer_JR0289630": "Package Failure Analysis Engineer",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0285998": "Process and Equipment Engineer",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288678": "Process and Equipment Engineer",
+   "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0288712": "Process and Equipment Engineer",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289077": "Process and Equipment Engineer",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289082": "Process and Equipment Engineer",
    "/job/Malaysia-Kulim/Process-and-Equipment-Engineer_JR0289902": "Process and Equipment Engineer",
@@ -29263,6 +29267,7 @@
    "https://careers.qualcomm.com/careers/job/446722996023": "Synthesis Engineer, Senior",
    "https://careers.qualcomm.com/careers/job/446722999495": "System Validation Framework & Content Architect",
    "https://careers.qualcomm.com/careers/job/446722999832": "Graphics Driver Development Engineer, Senior",
+   "https://careers.qualcomm.com/careers/job/446723008190": "New Grad- Product & Test Engineer",
    "https://careers.qualcomm.com/careers/job/446723017934": "Automotive Infotainment and ADAS Hardware Applications Engineer"
   },
   "Rivian": {
@@ -30404,7 +30409,7 @@
    "5316935007": "Power Engineer \u2014 SoC Physical Design",
    "5317076007": "Physical Design Engineer, STA",
    "5317414007": "Field Application Engineering Manager",
-   "5319016007": "Staff Applied AI Engineer, Operations",
+   "5319016007": "Lead Applied AI Engineer, Operations",
    "5320547007": "Infrastructure Automation Engineer, Metal",
    "5320842007": "Senior Recruiter, Hardware",
    "5322917007": "Staff Engineer, Diagnostics Development ",
