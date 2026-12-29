@@ -2893,7 +2893,8 @@
    "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703155-2117/community-specialist-channel-retail?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200703227-0099/community-specialist-channel-retail?team=SLDEV"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -6777,6 +6778,8 @@
    "/job/Ottawa-Canada/Model-Correlation---SI-Intern--MS-PhD----Co-Op-2027_2604159",
    "/job/Ottawa-Canada/Package-Development--Signal-Integrity-and-Power-Integrity-Engineer_2605452",
    "/job/Ottawa-Canada/Principal-CAD-Engineer_2605798",
+   "/job/Ottawa-Canada/Principal-Design-Verification-Engineer_2605907",
+   "/job/Ottawa-Canada/Principal-Digital-Design-Engineer_2605906",
    "/job/Ottawa-Canada/Principal-Emulation-Engineer_2605863",
    "/job/Ottawa-Canada/Principal-High-Speed-Silicon-Photonics-Design-Engineer_2605474",
    "/job/Ottawa-Canada/Principal-Optical-Interconnect-Design-Engineer_2605280",
@@ -6784,6 +6787,7 @@
    "/job/Ottawa-Canada/Principal-Thermo-mechanical-Chiplet-Architect--AI-and-Data-Center_2605279",
    "/job/Ottawa-Canada/Senior-Principal-Analog-Mixed-Signal-Architect---Optical-Connectivity---Customer-Solutions_2605519",
    "/job/Ottawa-Canada/Senior-Principal-Optical-Chiplet-System-Integration-Engineer_2605281",
+   "/job/Ottawa-Canada/Senior-Staff-Engineer--SoC-Design---Implementation_2605865",
    "/job/Ottawa-Canada/Senior-Staff-Firmware-Engineer---Optical-Interconnect_2605909",
    "/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620",
    "/job/Ottawa-Canada/Staff-Design-Verification-Engineer_2605864",
@@ -14733,6 +14737,7 @@
    "/job/6625-Excellence-Way-Plano-TX-USA/New-Business-Development-Sr-Manager_R120603",
    "/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
    "/job/6625-Excellence-Way-Plano-TX-USA/Product-Marketing-Manager_R119773",
+   "/job/6625-Excellence-Way-Plano-TX-USA/Professional-III--Business-Performance-Management-for-Multiple-Positions_R123290",
    "/job/6625-Excellence-Way-Plano-TX-USA/Quality-Assurance-Engineer_R122618",
    "/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Category-Manager_R122745",
@@ -18629,7 +18634,8 @@
    "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV": "Data Architect",
    "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
    "https://jobs.apple.com/en-us/details/200703155-2117/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
-   "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR": "UI/UX Engineer"
+   "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR": "UI/UX Engineer",
+   "https://jobs.apple.com/en-us/details/200703227-0099/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
@@ -22349,6 +22355,8 @@
    "/job/Ottawa-Canada/Model-Correlation---SI-Intern--MS-PhD----Co-Op-2027_2604159": "Model Correlation & SI Intern (MS/PhD) \u2013 Co-Op 2027",
    "/job/Ottawa-Canada/Package-Development--Signal-Integrity-and-Power-Integrity-Engineer_2605452": "Package Development, Signal Integrity and Power Integrity Engineer",
    "/job/Ottawa-Canada/Principal-CAD-Engineer_2605798": "Principal CAD Engineer",
+   "/job/Ottawa-Canada/Principal-Design-Verification-Engineer_2605907": "Principal Design Verification Engineer",
+   "/job/Ottawa-Canada/Principal-Digital-Design-Engineer_2605906": "Principal Digital Design Engineer",
    "/job/Ottawa-Canada/Principal-Emulation-Engineer_2605863": "Principal Emulation Engineer",
    "/job/Ottawa-Canada/Principal-High-Speed-Silicon-Photonics-Design-Engineer_2605474": "Principal High-Speed Silicon Photonics Design Engineer",
    "/job/Ottawa-Canada/Principal-Optical-Interconnect-Design-Engineer_2605280": "Principal Optical Interconnect Design Engineer",
@@ -22356,6 +22364,7 @@
    "/job/Ottawa-Canada/Principal-Thermo-mechanical-Chiplet-Architect--AI-and-Data-Center_2605279": "Principal Thermo-mechanical Chiplet Architect, AI and Data Center",
    "/job/Ottawa-Canada/Senior-Principal-Analog-Mixed-Signal-Architect---Optical-Connectivity---Customer-Solutions_2605519": "Senior Principal Analog/Mixed-Signal Architect \u2013 Optical Connectivity & Customer Solutions",
    "/job/Ottawa-Canada/Senior-Principal-Optical-Chiplet-System-Integration-Engineer_2605281": "Senior Principal Optical Chiplet System Integration Engineer",
+   "/job/Ottawa-Canada/Senior-Staff-Engineer--SoC-Design---Implementation_2605865": "Senior Staff Engineer, SoC Design & Implementation",
    "/job/Ottawa-Canada/Senior-Staff-Firmware-Engineer---Optical-Interconnect_2605909": "Senior Staff Firmware Engineer - Optical Interconnect",
    "/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620": "Silicon Photonics & Validation Intern",
    "/job/Ottawa-Canada/Staff-Design-Verification-Engineer_2605864": "Staff Design Verification Engineer",
@@ -30178,6 +30187,7 @@
    "/job/6625-Excellence-Way-Plano-TX-USA/New-Business-Development-Sr-Manager_R120603": "Sr. Manager, Future Business Strategy & Planning",
    "/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859": "Product Management Intern",
    "/job/6625-Excellence-Way-Plano-TX-USA/Product-Marketing-Manager_R119773": "Product Marketing Manager",
+   "/job/6625-Excellence-Way-Plano-TX-USA/Professional-III--Business-Performance-Management-for-Multiple-Positions_R123290": "Professional III, Business Performance Management for Multiple Positions",
    "/job/6625-Excellence-Way-Plano-TX-USA/Quality-Assurance-Engineer_R122618": "Quality Assurance Engineer",
    "/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815": "Sales Data Analyst Intern",
    "/job/6625-Excellence-Way-Plano-TX-USA/Senior-Category-Manager_R122745": "Senior Category Manager",
