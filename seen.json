@@ -2884,7 +2884,8 @@
    "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR",
    "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV",
-   "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV"
+   "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -18547,7 +18548,8 @@
    "https://jobs.apple.com/en-us/details/200703042-1451/soc-architect?team=HRDWR": "SoC Architect",
    "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV": "Forward Deployed Engineer (Data)",
    "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV": "Data Architect",
-   "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail"
+   "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
+   "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR": "UI/UX Engineer"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
