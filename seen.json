@@ -15141,7 +15141,8 @@
    "5328566007",
    "5328900007",
    "5329018007",
-   "5334180007"
+   "5334180007",
+   "5339016007"
   ],
   "Waymo": [
    "6499165",
@@ -30585,7 +30586,8 @@
    "5328566007": "HR Generalist",
    "5328900007": "Engineer, Product ",
    "5329018007": "Staff Infrastructure Engineer, IT - Contractor",
-   "5334180007": "Trade Compliance Specialist"
+   "5334180007": "Trade Compliance Specialist",
+   "5339016007": "Senior Platform Engineer, RISC-V"
   },
   "Waymo": {
    "6499165": "Machine Learning Engineer, Simulation Realism",
