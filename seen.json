@@ -2892,6 +2892,7 @@
    "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV",
+   "https://jobs.apple.com/en-us/details/200703155-2117/community-specialist-channel-retail?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR"
   ],
   "Arm": [
@@ -4459,6 +4460,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/120522526093648582-network-operations-engineer-google-enterprise-network-operations",
    "https://www.google.com/about/careers/applications/jobs/results/120535930686579398-senior-silicon-validation-engineer-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/120537786112451270-staff-software-engineer",
+   "https://www.google.com/about/careers/applications/jobs/results/120550580820026054-senior-circuit-design-engineer-static-random-access-memory-google-cloud",
    "https://www.google.com/about/careers/applications/jobs/results/120877878802817734-industry-manager-video-automotive-large-customer-sales",
    "https://www.google.com/about/careers/applications/jobs/results/120909554186625734-senior-product-design-engineer-pixel-accessories",
    "https://www.google.com/about/careers/applications/jobs/results/121006234974200518-senior-technical-program-manager-ai-and-infrastructure-tpu",
@@ -14761,6 +14763,7 @@
    "/job/6625-Excellence-Way-Plano-TX-USA/Sr-Manager-of-SCM-Operations_R122326-1",
    "/job/6625-Excellence-Way-Plano-TX-USA/Sr-Specialist--Financial-Analyst_R122453",
    "/job/6625-Excellence-Way-Plano-TX-USA/Sr-Specialist-LED-PM_R123114",
+   "/job/6625-Excellence-Way-Plano-TX-USA/Staff-Engineer--RAN-Virtualization---EMS-OSS_R123280",
    "/job/6625-Excellence-Way-Plano-TX-USA/Strategic-Initiatives---Execution-Manager_R120604",
    "/job/6625-Excellence-Way-Plano-TX-USA/Supply-Chain-Specialist_R122474",
    "/job/6625-Excellence-Way-Plano-TX-USA/Systems-Structure-Design-Engineer---5G-Interface-Call-Processing_R121381",
@@ -18619,6 +18622,7 @@
    "https://jobs.apple.com/en-us/details/200703083-0351/forward-deployed-engineer-data?team=SLDEV": "Forward Deployed Engineer (Data)",
    "https://jobs.apple.com/en-us/details/200703084-0351/data-architect?team=SLDEV": "Data Architect",
    "https://jobs.apple.com/en-us/details/200703145-1354/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
+   "https://jobs.apple.com/en-us/details/200703155-2117/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
    "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR": "UI/UX Engineer"
   },
   "Arm": {
@@ -19488,7 +19492,7 @@
    "https://jobs.ashbyhq.com/cerebras/ada45357-f6bb-452c-a9db-acd9ec33f0aa": "Distributed Software Engineer",
    "https://jobs.ashbyhq.com/cerebras/ae958e4c-2f4b-43e6-bdbd-47ab32b80e03": "Developer Relations",
    "https://jobs.ashbyhq.com/cerebras/af87f29d-7ae1-4306-b6b0-61b21971b456": "AI Inference Core - Technical Lead Manager, Release Qual & Integration",
-   "https://jobs.ashbyhq.com/cerebras/b1026ed1-1134-48cc-a8ad-780241ca7651": "Sr. Network Development Engineer",
+   "https://jobs.ashbyhq.com/cerebras/b1026ed1-1134-48cc-a8ad-780241ca7651": "Sr. Network Provisioning Engineer",
    "https://jobs.ashbyhq.com/cerebras/b3473fe0-a30a-4205-8b9d-bfcfd051bd61": "Senior Manager, Service Operations & Enablement",
    "https://jobs.ashbyhq.com/cerebras/b418fbca-9a33-4ac5-adb3-24dd57b1c678": "Staff Software Engineer, GPU Inference",
    "https://jobs.ashbyhq.com/cerebras/ba24de32-d882-4e27-b398-90e6356297c5": "Senior Software Development Engineer in Test (SDET)  - AI Cluster Networking and Security",
@@ -20137,6 +20141,7 @@
    "https://www.google.com/about/careers/applications/jobs/results/120522526093648582-network-operations-engineer-google-enterprise-network-operations": "Network Operations Engineer, Google Enterprise Network Operations",
    "https://www.google.com/about/careers/applications/jobs/results/120535930686579398-senior-silicon-validation-engineer-google-cloud": "Senior Silicon Validation Engineer, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/120537786112451270-staff-software-engineer": "Staff Software Engineer",
+   "https://www.google.com/about/careers/applications/jobs/results/120550580820026054-senior-circuit-design-engineer-static-random-access-memory-google-cloud": "Senior Circuit Design Engineer, Static Random Access Memory, Google Cloud",
    "https://www.google.com/about/careers/applications/jobs/results/120877878802817734-industry-manager-video-automotive-large-customer-sales": "Industry Manager, Video, Automotive, Large Customer Sales",
    "https://www.google.com/about/careers/applications/jobs/results/120909554186625734-senior-product-design-engineer-pixel-accessories": "Senior Product Design Engineer, Pixel Accessories",
    "https://www.google.com/about/careers/applications/jobs/results/121006234974200518-senior-technical-program-manager-ai-and-infrastructure-tpu": "Senior Technical Program Manager, AI and Infrastructure, TPU",
@@ -30195,6 +30200,7 @@
    "/job/6625-Excellence-Way-Plano-TX-USA/Sr-Manager-of-SCM-Operations_R122326-1": "Sr. Manager of SCM Operations",
    "/job/6625-Excellence-Way-Plano-TX-USA/Sr-Specialist--Financial-Analyst_R122453": "Sr. Specialist, Financial Analyst",
    "/job/6625-Excellence-Way-Plano-TX-USA/Sr-Specialist-LED-PM_R123114": "Sr. Specialist LED PM",
+   "/job/6625-Excellence-Way-Plano-TX-USA/Staff-Engineer--RAN-Virtualization---EMS-OSS_R123280": "Staff Engineer, RAN Virtualization & EMS OSS",
    "/job/6625-Excellence-Way-Plano-TX-USA/Strategic-Initiatives---Execution-Manager_R120604": "Strategic Initiatives & Execution Manager",
    "/job/6625-Excellence-Way-Plano-TX-USA/Supply-Chain-Specialist_R122474": "Supply Chain Specialist",
    "/job/6625-Excellence-Way-Plano-TX-USA/Systems-Structure-Design-Engineer---5G-Interface-Call-Processing_R121381": "Systems Structure Design Engineer - 5G Interface Call Processing",
