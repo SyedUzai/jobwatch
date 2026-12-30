@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -13197,6 +13196,7 @@
    "https://careers.qualcomm.com/careers/job/446721358671",
    "https://careers.qualcomm.com/careers/job/446721361928",
    "https://careers.qualcomm.com/careers/job/446721362464",
+   "https://careers.qualcomm.com/careers/job/446721363334",
    "https://careers.qualcomm.com/careers/job/446721365051",
    "https://careers.qualcomm.com/careers/job/446721366354",
    "https://careers.qualcomm.com/careers/job/446721369977",
@@ -28861,6 +28861,7 @@
    "https://careers.qualcomm.com/careers/job/446721358671": "Staff Engineer \u2013 Wi-Fi MAC Firmware & Datapath",
    "https://careers.qualcomm.com/careers/job/446721361928": "GPU Validation and Emulation Engineer - Qualcomm - Cambridge, UK",
    "https://careers.qualcomm.com/careers/job/446721362464": "CPU Server Physical Design Engineer, Santa Clara",
+   "https://careers.qualcomm.com/careers/job/446721363334": "Principal CPU PPA Pathfinding Engineer",
    "https://careers.qualcomm.com/careers/job/446721365051": "Senior Product Manager, Networking CPU Platforms",
    "https://careers.qualcomm.com/careers/job/446721371953": "Test Manufacturing Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446721372798": "#Software Engineer",
