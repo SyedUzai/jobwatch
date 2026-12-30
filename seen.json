@@ -6276,6 +6276,7 @@
    "/job/US-California-Santa-Clara/AI-Solutions-Engineer_JR0290172-1",
    "/job/US-California-Santa-Clara/AI-Systems-and-Solutions-Engineering-Manager_JR0289428",
    "/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0285532",
+   "/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0290094",
    "/job/US-California-Santa-Clara/CDS-and-Network-Security-Engineer_JR0289994",
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288494",
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930",
@@ -13612,6 +13613,7 @@
    "https://careers.qualcomm.com/careers/job/446722428822",
    "https://careers.qualcomm.com/careers/job/446722430334",
    "https://careers.qualcomm.com/careers/job/446722431289",
+   "https://careers.qualcomm.com/careers/job/446722432446",
    "https://careers.qualcomm.com/careers/job/446722433802",
    "https://careers.qualcomm.com/careers/job/446722434801",
    "https://careers.qualcomm.com/careers/job/446722434953",
@@ -13965,7 +13967,8 @@
    "https://careers.qualcomm.com/careers/job/446723020961",
    "https://careers.qualcomm.com/careers/job/446723020969",
    "https://careers.qualcomm.com/careers/job/446723020970",
-   "https://careers.qualcomm.com/careers/job/446723037891"
+   "https://careers.qualcomm.com/careers/job/446723037891",
+   "https://careers.qualcomm.com/careers/job/446723041129"
   ],
   "Rivian": [
    "https://ca-careers-rivian.icims.com/jobs/38660/login",
@@ -21923,6 +21926,7 @@
    "/job/US-California-Santa-Clara/AI-Solutions-Engineer_JR0290172-1": "AI Solutions Engineer",
    "/job/US-California-Santa-Clara/AI-Systems-and-Solutions-Engineering-Manager_JR0289428": "AI Systems and Solutions Engineering Manager",
    "/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0285532": "Analog Circuit Design Engineer",
+   "/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0290094": "Analog Circuit Design Engineer",
    "/job/US-California-Santa-Clara/CDS-and-Network-Security-Engineer_JR0289994": "CDS and Network Security Engineer",
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288494": "Design Verification Engineer",
    "/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930": "Design Verification Engineer",
@@ -29156,6 +29160,7 @@
    "https://careers.qualcomm.com/careers/job/446722428822": "Principal Engineer / Engineering Manager, Data Center CPU Software",
    "https://careers.qualcomm.com/careers/job/446722430334": "Senior Technical Program Manager, Power, Performance & Thermal",
    "https://careers.qualcomm.com/careers/job/446722431289": "Functional Safety Engineering Lead (FuSA) - Cork, Ireland",
+   "https://careers.qualcomm.com/careers/job/446722432446": "Heterogeneous Integration Process Engineer, Staff",
    "https://careers.qualcomm.com/careers/job/446722433802": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
    "https://careers.qualcomm.com/careers/job/446722434801": "Principal /Mgr Software Engineer: Automotive Developer- RTOS",
    "https://careers.qualcomm.com/careers/job/446722434953": "Machine Learning / Computer Vision Engineer",
@@ -29509,7 +29514,8 @@
    "https://careers.qualcomm.com/careers/job/446723020961": "Software Networking Engineer Staff",
    "https://careers.qualcomm.com/careers/job/446723020969": "Software Networking Engineer Senior",
    "https://careers.qualcomm.com/careers/job/446723020970": "Software Networking Lead Engineer Senior",
-   "https://careers.qualcomm.com/careers/job/446723037891": "Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUI"
+   "https://careers.qualcomm.com/careers/job/446723037891": "Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUI",
+   "https://careers.qualcomm.com/careers/job/446723041129": "FE Senior Process Integration Engineer"
   },
   "Rivian": {
    "https://ca-careers-rivian.icims.com/jobs/38660/login": "Sr. Field Service Technician - Vaughan, ON",
