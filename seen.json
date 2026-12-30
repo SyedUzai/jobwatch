@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -8963,6 +8962,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557106316",
    "https://apply.careers.microsoft.com/careers/job/1970393557106390",
    "https://apply.careers.microsoft.com/careers/job/1970393557106743",
+   "https://apply.careers.microsoft.com/careers/job/1970393557106745",
    "https://apply.careers.microsoft.com/careers/job/1970393557106748",
    "https://apply.careers.microsoft.com/careers/job/1970393557106759",
    "https://apply.careers.microsoft.com/careers/job/1970393557106765",
@@ -24607,6 +24607,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557106316": "Solution Engineer-Digital Native",
    "https://apply.careers.microsoft.com/careers/job/1970393557106390": "Cloud Solution Architecture - Security",
    "https://apply.careers.microsoft.com/careers/job/1970393557106743": "Senior Software Engineering Github - Billing",
+   "https://apply.careers.microsoft.com/careers/job/1970393557106745": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557106748": "Solution Area Specialists INTERN",
    "https://apply.careers.microsoft.com/careers/job/1970393557106759": "Technical Program Managers - AI Safety Monitoring",
    "https://apply.careers.microsoft.com/careers/job/1970393557106765": "Senior Lease Telecom Engineer",
