@@ -3357,6 +3357,10 @@
    "/job/Singapore-Senoko/Equipment-Associate-Engineer_R028174-1",
    "/job/Singapore-Senoko/Equipment-Technician_R028167-3",
    "/job/Singapore-Senoko/Fab-Assistant_R026594",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028501-5",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028502-4",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028504-5",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028505-6",
    "/job/Singapore-Senoko/Fab-Quality-Assurance--QA--Engineer_R028334",
    "/job/Singapore-Senoko/Facilities-Technical-Specialist_R028308-2",
    "/job/Singapore-Senoko/Manufacturing-Engineer-Fab_R028409",
@@ -9445,7 +9449,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557158183",
    "https://apply.careers.microsoft.com/careers/job/1970393557159042",
    "https://apply.careers.microsoft.com/careers/job/1970393557160828",
-   "https://apply.careers.microsoft.com/careers/job/1970393557162210"
+   "https://apply.careers.microsoft.com/careers/job/1970393557162210",
+   "https://apply.careers.microsoft.com/careers/job/1970393557168050"
   ],
   "Nvidia": [
    "893375056870",
@@ -19139,6 +19144,10 @@
    "/job/Singapore-Senoko/Equipment-Associate-Engineer_R028174-1": "Equipment Associate Engineer",
    "/job/Singapore-Senoko/Equipment-Technician_R028167-3": "Equipment Technician",
    "/job/Singapore-Senoko/Fab-Assistant_R026594": "Fab Assistant",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028501-5": "Fab Equipment Engineer",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028502-4": "Fab Equipment Engineer",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028504-5": "Fab Equipment Engineer",
+   "/job/Singapore-Senoko/Fab-Equipment-Engineer_R028505-6": "Fab Equipment Engineer",
    "/job/Singapore-Senoko/Fab-Quality-Assurance--QA--Engineer_R028334": "Fab Quality Assurance (QA) Engineer",
    "/job/Singapore-Senoko/Facilities-Technical-Specialist_R028308-2": "Facilities Technical Specialist",
    "/job/Singapore-Senoko/Manufacturing-Engineer-Fab_R028409": "Manufacturing Engineer Fab",
@@ -25020,7 +25029,8 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557158183": "Senior Silicon Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557159042": "Principal Platform Systems Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557160828": "Senior Design for Test (DFT) Engineer",
-   "https://apply.careers.microsoft.com/careers/job/1970393557162210": "Principal Customer Experience Engineer Manager"
+   "https://apply.careers.microsoft.com/careers/job/1970393557162210": "Principal Customer Experience Engineer Manager",
+   "https://apply.careers.microsoft.com/careers/job/1970393557168050": "Senior Security Operations Engineer"
   },
   "Nvidia": {
    "893375056870": "Software Engineering Manager - GPU Communications Libraries",
