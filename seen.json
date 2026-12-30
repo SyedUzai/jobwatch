@@ -1,6 +1,7 @@
 {
  "failures": {
   "AMD": 6,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -23754,7 +23755,7 @@
    "https://apply.careers.microsoft.com/careers/job/1970393557051008": "Senior Security Engineer Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557051010": "Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557051017": "Pursuit Lead",
-   "https://apply.careers.microsoft.com/careers/job/1970393557051029": "Consulting Project Management",
+   "https://apply.careers.microsoft.com/careers/job/1970393557051029": "Principal Project Manager",
    "https://apply.careers.microsoft.com/careers/job/1970393557051042": "Digital Solution Specialists",
    "https://apply.careers.microsoft.com/careers/job/1970393557051068": "Principal Software Engineer",
    "https://apply.careers.microsoft.com/careers/job/1970393557051130": "Business Planner, Azure Container Services and Developer Innovation",
