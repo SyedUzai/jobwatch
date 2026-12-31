@@ -1,7 +1,6 @@
 {
  "failures": {
   "AMD": 6,
-  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
   "Tesla": 6,
@@ -2901,7 +2900,8 @@
    "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR",
    "https://jobs.apple.com/en-us/details/200703227-0099/community-specialist-channel-retail?team=SLDEV",
    "https://jobs.apple.com/en-us/details/200703294-0836/sr-data-engineer-services-special-projects?team=SFTWR",
-   "https://jobs.apple.com/en-us/details/200703379-3278/full-stack-java-engineer?team=SFTWR"
+   "https://jobs.apple.com/en-us/details/200703379-3278/full-stack-java-engineer?team=SFTWR",
+   "https://jobs.apple.com/en-us/details/200703391-1731/soc-physical-design-engineer-m-f-d?team=HRDWR"
   ],
   "Arm": [
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
@@ -18860,7 +18860,8 @@
    "https://jobs.apple.com/en-us/details/200703175-3278/ui-ux-engineer?team=SFTWR": "UI/UX Engineer",
    "https://jobs.apple.com/en-us/details/200703227-0099/community-specialist-channel-retail?team=SLDEV": "Community Specialist, Channel Retail",
    "https://jobs.apple.com/en-us/details/200703294-0836/sr-data-engineer-services-special-projects?team=SFTWR": "Sr. Data Engineer - Services Special Projects",
-   "https://jobs.apple.com/en-us/details/200703379-3278/full-stack-java-engineer?team=SFTWR": "Full Stack Java Engineer"
+   "https://jobs.apple.com/en-us/details/200703379-3278/full-stack-java-engineer?team=SFTWR": "Full Stack Java Engineer",
+   "https://jobs.apple.com/en-us/details/200703391-1731/soc-physical-design-engineer-m-f-d?team=HRDWR": "SoC Physical Design Engineer (M, F, D)"
   },
   "Arm": {
    "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
