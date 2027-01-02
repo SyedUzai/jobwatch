@@ -1,11 +1,9 @@
 {
  "failures": {
   "AMD": 6,
-  "Broadcom": 1,
-  "Marvell": 1,
+  "Apple": 1,
   "Rivian": 6,
   "SambaNova": 6,
-  "Samsung": 1,
   "Tesla": 6,
   "xAI": 6
  },
@@ -31953,11 +31951,8 @@
  "version": 2,
  "warned": {
   "AMD": true,
-  "Broadcom": true,
-  "Marvell": true,
   "Rivian": true,
   "SambaNova": true,
-  "Samsung": true,
   "Tesla": true,
   "xAI": true
  }
